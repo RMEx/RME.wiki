@@ -185,3 +185,62 @@ class Fixnum
 end
 # On peut maintenant utiliser Fixnum.square(x) qui renverra x*x
 ``` 
+Concrètement, dans RME, généralement, on ne se sert des externalisations que pour séparer les constantes qui pointent vers des appels de `Win32API` et produire une conversion en méthode.
+
+## Libération du code
+Voici la portion de code correspondante à l'insertion des Délégations et des Externalizations, il suffit de l'insérer dans un projet pour bénéficier de ces outils. (Si vous travaillez sur RME, ils sont déjà inclus et il n'est pas nécéssaire de les répéter):
+
+```ruby
+
+#==============================================================================
+# ** Object
+#------------------------------------------------------------------------------
+#  The superclass of all classes. Defines the general behavior of objects.
+#==============================================================================
+
+class Object
+
+  #--------------------------------------------------------------------------
+  # * Eigenclass
+  #--------------------------------------------------------------------------
+  class << self
+
+    #--------------------------------------------------------------------------
+    # * Dynamic definition
+    #--------------------------------------------------------------------------
+    def dynlink(name, &block); send(:define_method, name, block); end
+    private :dynlink
+
+    #--------------------------------------------------------------------------
+    # * Define method as delegator instance method with an optional alias name 
+    # * m_alias. Method calls to alias will be delegated to accessor.method.
+    #--------------------------------------------------------------------------
+    def delegate(obj, method, m_alias = method)
+      dynlink(m_alias) do |*args|
+        instance = (obj[0] == "@") ? 
+          instance_variable_get(obj) :
+          send(obj)
+        instance.send(method, *args)
+      end
+    end
+
+    #--------------------------------------------------------------------------
+    # * Delegate attr_accessor
+    #--------------------------------------------------------------------------
+    def delegate_accessor(obj, field)
+      delegate(obj, field)
+      delegate(obj, "#{field}=")
+    end
+
+    #--------------------------------------------------------------------------
+    # * Import Callable as a method
+    #--------------------------------------------------------------------------
+    def externalize(obj, m_alias)
+      dynlink(m_alias) do |*args|
+        obj.call(*args)
+      end
+    end
+
+  end # End of Object.self
+end
+```
