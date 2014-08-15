@@ -115,3 +115,47 @@ end
 ```
 
 #### Aperçu général
+
+```ruby
+# Extension de la classe Viewport
+
+# Sans les délégates (et encore, là je fais tout en une seule ligne ;) )
+class Viewport
+  def x;          rect.x;           end
+  def y;          rect.y;           end 
+  def width;      rect.width;       end
+  def height;     rect.height;      end 
+  def x=(v);      rect.x = v;       end
+  def y=(v);      rect.y = v;       end
+  def width=(v);  rect.width = v;   end
+  def height=(v); rect.height = v;  end
+  def 
+end
+
+# Avec délégate
+class Viewport 
+  delegate :rect, :x
+  delegate :rect, :x=
+  delegate :rect, :y
+  delegate :rect, :y=
+  delegate :rect, :width
+  delegate :rect, :width=
+  delegate :rect, :height
+  delegate :rect, :height=
+end
+
+# Avec délégate_accessor
+class Viewport 
+  delegate_accessor :rect, :x
+  delegate_accessor :rect, :y
+  delegate_accessor :rect, :width
+  delegate_accessor :rect, :height
+end
+
+# De manière très courte
+class Viewport 
+  [:x, :y, :width, :height].each do |attr|
+    delegate_accessor attr
+  end
+end
+```
