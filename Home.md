@@ -1,4 +1,11 @@
 # RME : RPG Maker EXTENDER
+RME est une extension pour le logiciel RPGMaker VXAce (développé par Enterbrain) qui a pour vocation de faciliter la construction de systèmes personnalisés au moyen d'utilitaires. (Par exemple, une syntaxe d'extension des commandes par défaut des évènements, dôtés de plus d'expressivité et de liberté). Il s'agit d'une amélioreration de l'EventExtender 4 de Grim.
 
-## Liens
-[Accès à la documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
+## Ressources
+
+###Pour les utilisateurs
+
+###Pour scripteurs
+Cette partie des ressources concerne surtout les programmeurs désireux d'étendre ou de contribuer au code du projet.
+*    [Accès à la documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
+*    Explication des délégations et des externalisations
