@@ -187,7 +187,7 @@ end
 ``` 
 Concrètement, dans RME, généralement, on ne se sert des externalisations que pour séparer les constantes qui pointent vers des appels de `Win32API` et produire une conversion en méthode.
 
-## Libération du code
+## Isolation du code
 Voici la portion de code correspondante à l'insertion des Délégations et des Externalizations, il suffit de l'insérer dans un projet pour bénéficier de ces outils. (Si vous travaillez sur RME, ils sont déjà inclus et il n'est pas nécéssaire de les répéter):
 
 ```ruby
@@ -244,3 +244,4 @@ class Object
   end # End of Object.self
 end
 ```
+Ce code est évidemment libre d'usage.
