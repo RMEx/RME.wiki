@@ -61,4 +61,18 @@ class Conducteur
   end
 end
 ```
-Qui s'utilisera de cette manière : `instanceDeConducteur.faire_pouetpouet`. 
+Qui s'utilisera de cette manière : `instanceDeConducteur.faire_pouetpouet`.  
+Bien sûr, il est possible de pointer vers une méthode plutôt qu'un attribut. Par exemple, ce code est aussi valide : 
+
+```ruby
+# Humain conduisant 
+class Conducteur 
+  attr_reader :vehicule
+  delegate :vehicule, :klaxonner
+  def initialize
+    @vehicule = Vehicule.new
+  end
+end
+```
+
+### Déléguer les accesseurs et les mutateurs
