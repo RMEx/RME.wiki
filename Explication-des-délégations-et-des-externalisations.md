@@ -158,3 +158,5 @@ class Viewport
   end
 end
 ```
+
+## Externalisation
