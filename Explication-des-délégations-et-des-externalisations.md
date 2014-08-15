@@ -109,7 +109,7 @@ Cette méthode délègue la méthode `attribut` et `attribut=`. Pour ceux qui tr
 # Extension de la classe Viewport
 class Viewport 
   [:x, :y, :width, :height].each do |attr|
-    delegate_accessor attr
+    delegate_accessor :rect, attr
   end
 end
 ```
