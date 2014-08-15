@@ -35,7 +35,7 @@ class Conducteur
   end
 end
 ```
-### Usage des délégate
+### Usage des delegates
 Le SDK de RME propose une alternative tout de même plus élégante. Il s'agira de spécifier, directement dans la classe que l'on délègue la méthode klaxonner à une instance pointée. Sa forme est :  
 `delegate :attribut, :methode_pointée`
 
