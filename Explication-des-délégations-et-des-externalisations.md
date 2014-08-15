@@ -35,3 +35,30 @@ class Conducteur
   end
 end
 ```
+### Usage des délégate
+Le SDK de RME propose une alternative tout de même plus élégante. Il s'agira de spécifier, directement dans la classe que l'on délègue la méthode klaxonner à une instance pointée. Sa forme est :  
+`delegate :attribut, :methode_pointée`
+
+```ruby
+# Humain conduisant 
+class Conducteur 
+  delegate :@vehicule, :klaxonner
+  def initialize
+    @vehicule = Vehicule.new
+  end
+end
+```
+A l'usage, il est possible de faire : `instanceDeConducteur.klaxonner`.
+Il est possible d'ajouter un paramètre à la méthode `delegate` qui changera le nom de la méthode au moment de la délégation. Par exemple : 
+
+
+```ruby
+# Humain conduisant 
+class Conducteur 
+  delegate :@vehicule, :klaxonner, :faire_pouetpouet
+  def initialize
+    @vehicule = Vehicule.new
+  end
+end
+```
+Qui s'utilisera de cette manière : `instanceDeConducteur.faire_pouetpouet`. 
