@@ -21,6 +21,7 @@ end
 ```
 
 > Comment faire pour que le conducteur puisse klaxonner? 
+
 Il existe plusieurs manière. La première serait de rendre l'attribut `@vehicule` accessible, au moyen de `attr_reader`. Et il suffirait de faire `monInstanceDeConducteur.vehicule.klaxonner`. Ou alors créer une méthode qui appellerait la méthode klaxonner du véhicule. Par exemple : 
 
 ```ruby
