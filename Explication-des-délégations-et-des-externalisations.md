@@ -154,7 +154,7 @@ end
 # De manière très courte
 class Viewport 
   [:x, :y, :width, :height].each do |attr|
-    delegate_accessor attr
+    delegate_accessor :rect, attr
   end
 end
 ```
