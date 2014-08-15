@@ -129,7 +129,6 @@ class Viewport
   def y=(v);      rect.y = v;       end
   def width=(v);  rect.width = v;   end
   def height=(v); rect.height = v;  end
-  def 
 end
 
 # Avec délégate
