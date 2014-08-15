@@ -76,3 +76,42 @@ end
 ```
 
 ### Déléguer les accesseurs et les mutateurs
+Il arrive que parfois, il faille déléguer les accesseurs et les mutateurs. C'est le cas, notamment pour une extension de la classe Viewport. 
+> Imaginons que nous voulions accéder directement aux propriétés du `Rect` qui positionne un Viewport, sans passer par l'attribut `rect`. Pour qu'il soit plus facile à manipuler. Avec ce que nous venons de voir, nous pourrions facilement proposer ceci : 
+
+```ruby
+# Extension de la classe Viewport
+class Viewport 
+  delegate :rect, :x
+  delegate :rect, :x=
+  delegate :rect, :y
+  delegate :rect, :y=
+  delegate :rect, :width
+  delegate :rect, :width=
+  delegate :rect, :height
+  delegate :rect, :height=
+end
+```
+Cependant, c'est un peu trop redondant à mon goût, c'est pour ça que RME est dôté d'une généralisation sur les accesseurs et les mutateurs : 
+
+```ruby
+# Extension de la classe Viewport
+class Viewport 
+  delegate_accessor :rect, :x
+  delegate_accessor :rect, :y
+  delegate_accessor :rect, :width
+  delegate_accessor :rect, :height
+end
+```
+Cette méthode délègue la méthode `attribut` et `attribut=`. Pour ceux qui trouvent encore ceci trop redondant, vous pouvez vous servir des tableaux pour raccourcir encore plus ce code (cependant, je trouve ça trop illisible) : 
+
+```ruby
+# Extension de la classe Viewport
+class Viewport 
+  [:x, :y, :width, :height].each do |attr|
+    delegate_accessor attr
+  end
+end
+```
+
+#### Aperçu général
