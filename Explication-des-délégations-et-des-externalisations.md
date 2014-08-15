@@ -160,3 +160,28 @@ end
 ```
 
 ## Externalisation
+L'externalisation est moins pratique (ou en tout cas moins utilisée) que la délégation. Elle consiste à transformer un objet qui peut être appelé au moyen de `call`, soit les `lambdas`, les `Procs` et les `Methods` en une méthode de la classe qui l'externalise. Voici quelques exemples : 
+
+```ruby
+module Win32API 
+  # Méthode pour renvoyer la position x, y dans un buffer
+  # de la souris 
+  GetCursorPos = self.new('user32', 'GetCursorPos', 'p',  'i')
+end
+
+# Classe qui importe cette méthode 
+class Souris
+  # Importation de la méthode
+  externalize Win32API::GetCursorPos, :get_cursor_position
+  # La classe Souris possède maintenant une méthode get_cursor_position
+end
+
+# Autre exemple avec une lambda qui renvoie le carré d'un nombre
+TEST = lambda{|x| x*x}
+class Fixnum
+  class << self
+    externalize TEST, :square
+  end
+end
+# On peut maintenant utiliser Fixnum.square(x) qui renverra x*x
+``` 
