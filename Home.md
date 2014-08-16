@@ -11,8 +11,8 @@ RME est une extension pour le logiciel RPGMaker VXAce (développé par Enterbrai
 Cette partie concerne la liste des ressources pour les makers soucieux d'aller plus loins avec RPGMaker.
 
 *    **Syntaxe revisitée**
-     *  Variables et interupteurs
-     *  Interupteurs locaux et variables locales
+     *  [https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs](Variables et interrupteurs)
+     *  Interrupteurs locaux et variables locales
 *    **Commandes**
      *  Principe des commandes
      *  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
