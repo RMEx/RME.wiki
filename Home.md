@@ -1,4 +1,3 @@
-# RME : RPG Maker EXTENDER
 ![BanDraft](https://raw.githubusercontent.com/funkywork/RME/master/ban.png)
 
 
