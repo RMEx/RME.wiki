@@ -4,6 +4,9 @@ RME est une extension pour le logiciel RPGMaker VXAce (développé par Enterbrai
 ## Ressources
 
 ###Pour les utilisateurs
+Cette partie concerne la liste des ressources pour les makers soucieux d'aller plus loins avec RPGMaker.
+
+*    [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
 
 ###Pour scripteurs
 Cette partie des ressources concerne surtout les programmeurs désireux d'étendre ou de contribuer au code du projet.
