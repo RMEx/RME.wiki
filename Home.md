@@ -11,7 +11,9 @@ Cette partie concerne la liste des ressources pour les makers soucieux d'aller p
 *    Syntaxe revisitée
      *  Variables et interupteurs
      *  Interupteurs locaux et variables locales
-*    [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
+*    Commandes
+     *  Principe des commandes
+     *  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
 
 ###Pour les scripteurs
 Cette partie des ressources concerne surtout les programmeurs désireux d'étendre ou de contribuer au code du projet.
