@@ -9,3 +9,19 @@ Validée par _Pseudonyme_
 **Command.apply_percent**  
 Validée par _Hiino_
 ***
+
+**Command.caps_lock?**  
+Validée par _Grim_
+***
+
+**Command.maj?**  
+Validée par _Grim_
+***
+
+**Command.key_time**  
+Validée par _Grim_
+***
+
+**Command.click_time**  
+Validée par _Grim_
+***
