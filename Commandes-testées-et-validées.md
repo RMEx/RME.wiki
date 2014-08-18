@@ -41,3 +41,7 @@ Validée par _Hiino_
 **Command.include_page**  
 Validée par _Hiino_
 ***
+
+**Command.invoke_event**  
+Validée par _Hiino_
+***
