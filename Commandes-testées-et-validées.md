@@ -25,3 +25,7 @@ Validée par _Grim_
 **Command.click_time**  
 Validée par _Grim_
 ***
+
+**Command.ctrl?**  
+Validée par _Hiino_
+***
