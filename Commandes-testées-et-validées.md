@@ -29,3 +29,7 @@ Validée par _Grim_
 **Command.ctrl?**  
 Validée par _Hiino_
 ***
+
+**Command.fresh_event_id**  
+Validée par _Hiino_
+***
