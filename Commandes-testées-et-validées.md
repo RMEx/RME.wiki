@@ -2,7 +2,10 @@ Cette page sert principalement le développement interne de RME. Elle présente 
 
 **Sémantique d'ajout**
 ```
-**Commande.name**
+**Command.name**  
 Validée par _Pseudonyme_
 ***
 ```
+**Command.apply_percent**  
+Validée par _Hiino_
+***
