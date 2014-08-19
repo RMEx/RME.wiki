@@ -40,6 +40,7 @@ Validée par _Hiino_
 
 **Command.include_page**  
 Validée par _Hiino_
+Revérifiée par _Nuki_
 ***
 
 **Command.invoke_event**  
