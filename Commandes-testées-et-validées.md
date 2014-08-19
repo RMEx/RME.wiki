@@ -39,7 +39,7 @@ Validée par _Hiino_
 ***
 
 **Command.include_page**  
-Validée par _Hiino_
+Validée par _Hiino_  
 Revérifiée par _Nuki_
 ***
 
