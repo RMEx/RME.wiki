@@ -50,3 +50,31 @@ Validée par _Hiino_
 **Command.page_runnable?**  
 Validée par _Hiino_
 ***
+
+**Command.key_current**  
+Validée par _Hiino_ et _Nuki_
+***
+
+**Command.key_current_rgss**  
+Validée par _Hiino_ et _Nuki_
+***
+
+**Command.key_press?**  
+Validée par _Hiino_ et _Nuki_
+***
+
+**Command.key_release?**  
+Validée par _Hiino_ et _Nuki_
+***
+
+**Command.key_repeat?**  
+Validée par _Hiino_ et _Nuki_
+***
+
+**Command.key_time**  
+Validée par _Hiino_ et _Nuki_
+***
+
+**Command.key_trigger?**  
+Validée par _Hiino_ et _Nuki_
+***
