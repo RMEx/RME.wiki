@@ -46,3 +46,7 @@ Revérifiée par _Nuki_
 **Command.invoke_event**  
 Validée par _Hiino_
 ***
+
+**Command.page_runnable?**  
+Validée par _Hiino_
+***
