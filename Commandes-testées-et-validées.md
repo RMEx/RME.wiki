@@ -90,3 +90,7 @@ Validée par _Hiino_
 **Command.map_id**  
 Validée par _Hiino_
 ***
+
+**Command.map_name**  
+Validée par _Hiino_
+***
