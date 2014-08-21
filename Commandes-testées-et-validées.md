@@ -98,3 +98,7 @@ Validée par _Hiino_
 **Command.max_event_id**  
 Validée par _Hiino_
 ***
+
+**Command.percent**  
+Validée par _Hiino_
+***
