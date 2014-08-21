@@ -78,3 +78,11 @@ Validée par _Hiino_ et _Nuki_
 **Command.key_trigger?**  
 Validée par _Hiino_ et _Nuki_
 ***
+
+**Command.keyboard_all?**  
+Validée par _Hiino_
+***
+
+**Command.keyboard_any?**  
+Validée par _Hiino_
+***
