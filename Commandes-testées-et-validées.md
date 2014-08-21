@@ -94,3 +94,7 @@ Validée par _Hiino_
 **Command.map_name**  
 Validée par _Hiino_
 ***
+
+**Command.max_event_id**  
+Validée par _Hiino_
+***
