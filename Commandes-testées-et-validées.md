@@ -86,3 +86,7 @@ Validée par _Hiino_
 **Command.keyboard_any?**  
 Validée par _Hiino_
 ***
+
+**Command.map_id**  
+Validée par _Hiino_
+***
