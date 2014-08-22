@@ -102,3 +102,11 @@ Validée par _Hiino_
 **Command.percent**  
 Validée par _Hiino_
 ***
+
+**Command.random**  
+Validée par _Hiino_
+***
+
+**Command.random_figures**  
+Validée par _Hiino_
+***
