@@ -110,3 +110,19 @@ Validée par _Hiino_
 **Command.random_figures**  
 Validée par _Hiino_
 ***
+
+**Command.picture_origin**  
+Validée par _Hiino_
+***
+
+**Command.picture_show**  
+Validée par _Hiino_
+***
+
+**Command.picture_x**  
+Validée par _Hiino_
+***
+
+**Command.picture_y**  
+Validée par _Hiino_
+***
