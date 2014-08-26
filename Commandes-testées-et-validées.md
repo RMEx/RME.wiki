@@ -130,3 +130,40 @@ Validée par _Hiino_
 **Command.scroll_lock?**  
 Validée par _Hiino_
 ***
+
+**Command.mouse_all?**  
+Validée par _Hiino_
+***
+**Command.mouse_any?**  
+Validée par _Hiino_
+***
+**Command.mouse_current_key**  
+Validée par _Hiino_
+***
+**Command.mouse_point**  
+Validée par _Hiino_
+***
+**Command.mouse_press?**  
+Validée par _Hiino_
+***
+**Command.mouse_release?**  
+Validée par _Hiino_
+***
+**Command.mouse_repeat?**  
+Validée par _Hiino_
+***
+**Command.mouse_square_x**  
+Validée par _Hiino_
+***
+**Command.mouse_square_y**  
+Validée par _Hiino_
+***
+**Command.mouse_trigger?**  
+Validée par _Hiino_
+***
+**Command.mouse_x**  
+Validée par _Hiino_
+***
+**Command.mouse_y**  
+Validée par _Hiino_
+***
