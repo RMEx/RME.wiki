@@ -126,3 +126,7 @@ Validée par _Hiino_
 **Command.picture_y**  
 Validée par _Hiino_
 ***
+
+**Command.scroll_lock?**  
+Validée par _Hiino_
+***
