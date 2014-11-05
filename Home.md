@@ -12,6 +12,9 @@ Cette partie concerne la liste des ressources pour les makers soucieux d'aller p
      *  [Variables et interrupteurs](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs) 
      *  Interrupteurs locaux et variables locales
      *  Labels et labels locaux
+     *  Déclencheurs personnalisés 
+     *  Evènements anonymes 
+     *  Selecteurs d'évènements
 *    **Commandes**
      *  Principe des commandes
      *  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
