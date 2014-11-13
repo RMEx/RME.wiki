@@ -45,3 +45,9 @@ Même si cette extension peut sembler superflue, elle permet de gagner un temps 
 Comme pour les variables, les interrupteurs sont accessibles via un raccourci, `S[ID]`. On ne peut donner que deux valeurs à des interrupteurs, `true`, signifiant que l'interrupteur est activé ou `false`, indiquant que l'interrupteur est désactivé. Voici quelques expressions : 
 *   `S[1] = true` : active l'interrupteur 1
 *   `S[2] = false` : désactive l'interrupteur 2
+*   `S[3] = S[1]` : donne à l'interrupteur 3, la valeur de l'interrupteur 1
+
+### Opérations logiques
+Alors que les variables étaient munies d'opérations arithmétiques, les interrupteurs sont liés d'opérations logiques. On peut donc combiner des interrupteurs: 
+*    `S[1] or S[2]`, pouvant s'écrire aussi `S[1] || S[2]` renverra une expression vraie si l'un des deux est vrai
+*    `S[1] and S[2]`, pouvant s'écrire aussi `S[1] && S[2]` renverra une expression vraie si les deux sont vrais
