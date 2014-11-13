@@ -39,3 +39,8 @@ Cette notation peut être évidemment plus complexe. Par exemple : `V[1] += (10 
 Comme pour les opérations arithmétique classique, les parenthèses permettent de changer les priorités des opérations.
 
 Même si cette extension peut sembler superflue, elle permet de gagner un temps incroyable. Je vous invite à essayer de faire l'expression précédente (`V[1] += (10 * (V[2] ** 2))`) en Event Making classique, vous verrez que ça prendra beaucoup plus de lignes et de temps.
+
+## Les interrupteurs
+Comme pour les variables, les interrupteurs sont accessibles via un raccourci, `S[ID]`. On ne peut donner que deux valeurs à des interrupteurs, `true`, signifiant que l'interrupteur est activé ou `false`, indiquant que l'interrupteur est désactivé. Voici quelques expressions : 
+*   `S[1] = true` : active l'interrupteur 1
+*   `S[2] = false` : désactive l'interrupteur 2
