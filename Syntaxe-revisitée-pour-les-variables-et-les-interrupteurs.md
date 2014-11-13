@@ -21,9 +21,21 @@ Il existe une série d'opérateur en plus de `+` et `*`, voici une liste rapide 
 
 ### Opérations arithmétiques
 
-*    `+` Addition
-*    `-` Soustraction
-*    `*` Multiplication
-*    `/` Division entière (5/2 = 2)
-*    `**` Puissance (3 ** 2 = 9)
-*    `%` Modulo, le reste de la division entière 
+*    `+` Addition, par exemple `V[1] = V[2] + V[3]`
+*    `-` Soustraction, par exemple `V[5] = V[3] - 3`
+*    `*` Multiplication, par exemple `V[10] = 7 * V[9]`
+*    `/` Division entière (5/2 = 2), par exemple `V[8] = 2/4 + (V[11] / 3)`
+*    `**` Puissance (3 ** 2 = 9), par exemple `V[6] = V[1] ** V[2]`
+*    `%` Modulo, le reste de la division entière, par exemple `V[1] = V[2] % 4`
+
+### Simplification syntaxique 
+Il existe un petit raccourcis syntaxique pour compresser certaines expressions : 
+*     `x += y` : `x = x + y`
+*     `x -= y` : `x = x - y`
+*     `x /= y` : `x = x / y`
+*     `x *= y` : `x = x * y`
+*     `x %= y` : `x = x % y`
+Cette notation peut être évidemment plus complexe. Par exemple : `V[1] += (10 * (V[2] ** 2))`. 
+Comme pour les opérations arithmétique classique, les parenthèses permettent de changer les priorités des opérations.
+
+Même si cette extension peut sembler superflue, elle permet de gagner un temps incroyable. Je vous invite à essayer de faire l'expression précédente (`V[1] += (10 * (V[2] ** 2))`) en Event Making classique, vous verrez que ça prendra beaucoup plus de lignes et de temps.
