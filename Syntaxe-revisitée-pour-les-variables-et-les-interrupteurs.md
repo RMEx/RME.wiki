@@ -59,3 +59,12 @@ Comme pour les opérations arithmétiques, les opérations logiques peuvent êtr
 Dans RPGMaker, on a tendance à ne faire que "activer" ou "désactiver" des interrupteurs. Pour activer (ou désactiver) un interrupteur on utilise en général une condition. Par exemple : `Si ma variable 5 est plus grande que 6, alors j'active l'interrupteur 3, sinon je le désactive". 
 C'est assez verbeux et long, alors que concrètement, l'expression `ma variable 5 est plus grande que 6` est déjà une expression qui vaut `true` ou `false`. Donc on pourrait simplifier ce genre de comportement par : `S[3] = ma variable 5 est plus grande que 6?`. 
 Nous allons survoler, dans cette section, comment produire des valeurs valide pour un interrupteur. Combinés avec des opérateurs logiques, vous verrez qu'il sera possible de représenter énormément de cas de figure et donc d'économiser des conditions !
+
+####Opérateurs de comparaison
+Il existe, dans Ruby, des opérateurs permettant la comparaison de valeur. Nous allons en survoler quelques un.
+*   `x == y` : renvoie `true` si est x égal à y, `false` sinon.
+*   `x != y` : renvoie `true` si est x différent de y, `false` sinon. (Donc `x != y` est identique à !(x == y)`
+*   `x > y` : renvoie `true` si est  x est strictement superieur à y, `false` sinon.
+*   `x < y` : renvoie `true` si est  x est strictement inférieur à y, `false` sinon.
+*   `x >= y` : renvoie `true` si est  x est superieur ou égal à y, `false` sinon.
+*   `x <= y` : renvoie `true` si est  x est inférieur ou égal à y, `false` sinon.
