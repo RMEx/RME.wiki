@@ -10,6 +10,7 @@ Cette partie concerne la liste des ressources pour les makers soucieux d'aller p
 
 ####Fondamentaux
 >Dans cette rubrique se trouve l'intégralité des ressources fondamentales à la bonne compréhension de RME. Ne pas les lire, entrainerait beaucoup de difficultés à la compréhension de fonctionnalités plus avancées. Je vous recommande donc une lecture (méticuleuse, de préférence).
+Cependant, les utilisateurs de l'EventExtender y verront de très grandes similitudes avec ce qu'ils connaissent déjà.
 
 *    **Syntaxe revisitée**
      *  [Variables et interrupteurs](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs) 
