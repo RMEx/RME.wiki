@@ -1,3 +1,5 @@
+[https://github.com/funkywork/RME/wiki/](Retourner à l'index du Wiki)
+
 ## Une syntaxe plus légère
 Les variables et les interrupteurs sont très utilisés dans la création de jeu RPG Maker. En général, les fenêtres du logiciel permettent d'affecter des variables à certaines valeurs (par exemple la position x et y d'une image ou encore les coordonnées de téléportation du héros), cependant, leur utilisation dans un appel de script est long. Pour appeler une variable et un interrupteur, la syntaxe est comme ceci :
 
