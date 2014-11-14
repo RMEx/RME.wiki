@@ -62,9 +62,22 @@ Nous allons survoler, dans cette section, comment produire des valeurs valide po
 
 ####Opérateurs de comparaison
 Il existe, dans Ruby, des opérateurs permettant la comparaison de valeur. Nous allons en survoler quelques un.
-*   `x == y` : renvoie `true` si est x égal à y, `false` sinon.
+*   `x == y` : renvoie `true` si est x égal à y, `false` sinon
 *   `x != y` : renvoie `true` si est x différent de y, `false` sinon. (Donc `x != y` est identique à !(x == y)`
-*   `x > y` : renvoie `true` si est  x est strictement superieur à y, `false` sinon.
-*   `x < y` : renvoie `true` si est  x est strictement inférieur à y, `false` sinon.
-*   `x >= y` : renvoie `true` si est  x est superieur ou égal à y, `false` sinon.
+*   `x > y` : renvoie `true` si est  x est strictement superieur à y, `false` sinon
+*   `x < y` : renvoie `true` si est  x est strictement inférieur à y, `false` sinon
+*   `x >= y` : renvoie `true` si est  x est superieur ou égal à y, `false` sinon
 *   `x <= y` : renvoie `true` si est  x est inférieur ou égal à y, `false` sinon.
+
+Au travers de ces opérateurs il est possible de composer des expressions plus complexe. Par exemple, si je veux activer un interrupteur si ma variable 13 est plus grande que ma variable 12, et que la somme de ma variable 7 et de ma variable 8 donne un multiple de deux ou simplement que l'interrupteur est déjà activé, je pourrais simplement écrire ça : `S[1] = S[1] or ((V[13] > V[12]) and (V[7] + V[8])%2 == 0)`. 
+Comme vous pouvez le voir, le parenthèsage me permet de m'en sortir lors de la rédaction d'expressions complexes.
+
+###Note sur les conditions
+Une condition (en Ruby ou dans un évènement) n'est exécutée que si son entrée vaut `true`. Sinon, elle rentre dans le `Sinon`, le `else`. Donc comme un interrupteur est, en amont, toujours égal à `true` ou `false`, la condition ne s'exécutant que si un interrupteur est activé peut se limiter à : 
+```ruby
+Si Script > S[1] alors
+     code si l'interrupteur est acitvé 
+Sinon 
+     code si l'interrupteur n'est pas activé
+fin condition
+```
