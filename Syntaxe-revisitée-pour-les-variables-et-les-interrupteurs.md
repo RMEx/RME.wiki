@@ -77,7 +77,7 @@ Comme vous pouvez le voir, le parenthèsage me permet de m'en sortir lors de la 
 ###Note sur les conditions
 Une condition (en Ruby ou dans un évènement) n'est exécutée que si son entrée vaut `true`. Sinon, elle rentre dans le `Sinon`, le `else`. Donc comme un interrupteur est, en amont, toujours égal à `true` ou `false`, la condition ne s'exécutant que si un interrupteur est activé peut se limiter à : 
 ```
-Si Script > S[1] alors
+Si Script : S[1] alors
      code si l'interrupteur est acitvé 
 Sinon 
      code si l'interrupteur n'est pas activé
