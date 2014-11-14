@@ -51,3 +51,6 @@ Comme pour les variables, les interrupteurs sont accessibles via un raccourci, `
 Alors que les variables étaient munies d'opérations arithmétiques, les interrupteurs sont liés d'opérations logiques. On peut donc combiner des interrupteurs: 
 *    `S[1] or S[2]`, pouvant s'écrire aussi `S[1] || S[2]` renverra une expression vraie si l'un des deux est vrai
 *    `S[1] and S[2]`, pouvant s'écrire aussi `S[1] && S[2]` renverra une expression vraie si les deux sont vrais
+*    `!S[1]`, pouvant s'écrire aussi `not S[1]` renverra l'inverse de l'expression.
+
+Comme pour les opérations arithmétiques, les opérations logiques peuvent être composées. Par exemple une expression tel que : `(S[1] and S[2]) or (not S[3])` (strictement équivalente à `(S[1] && S[2]) || (!S[3])`) est parfaitement valide.
