@@ -54,3 +54,8 @@ Alors que les variables étaient munies d'opérations arithmétiques, les interr
 *    `!S[1]`, pouvant s'écrire aussi `not S[1]` renverra l'inverse de l'expression.
 
 Comme pour les opérations arithmétiques, les opérations logiques peuvent être composées. Par exemple une expression tel que : `(S[1] and S[2]) or (not S[3])` (strictement équivalente à `(S[1] && S[2]) || (!S[3])`) est parfaitement valide.
+
+###Constructions de valeur pour les interrupteurs
+Dans RPGMaker, on a tendance à ne faire que "activer" ou "désactiver" des interrupteurs. Pour activer (ou désactiver) un interrupteur on utilise en général une condition. Par exemple : `Si ma variable 5 est plus grande que 6, alors j'active l'interrupteur 3, sinon je le désactive". 
+C'est assez verbeux et long, alors que concrètement, l'expression `ma variable 5 est plus grande que 6` est déjà une expression qui vaut `true` ou `false`. Donc on pourrait simplifier ce genre de comportement par : `S[3] = ma variable 5 est plus grande que 6?`. 
+Nous allons survoler, dans cette section, comment produire des valeurs valide pour un interrupteur. Combinés avec des opérateurs logiques, vous verrez qu'il sera possible de représenter énormément de cas de figure et donc d'économiser des conditions !
