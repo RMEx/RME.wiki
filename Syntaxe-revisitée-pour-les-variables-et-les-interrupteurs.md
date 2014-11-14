@@ -90,3 +90,8 @@ Qui en Français, correspondrait à "Si la variable 1 est égal à 10 et que la 
 ##Pointeurs
 On peut spécifier n'importe quelle expression Ruby valide qui retourne un entier comme index de variable ou d'interrupteur. Par exemple `S[1+2+3]` désigne l'interrupteur 6. Ou encore `S[V[10]]` qui désigne l'interrupteur dont l'index est défini par la valeur de la variable 10 ou encore `V[(V[10]+V[11])*3]` qui désignera la variable dont le numéro est la somme de la variable 10 et de la variable 11 multiplié par trois. 
 Quand nous verrons les commandes, dans une section suivante, vous verrez que certaines des commandes renvoient des entiers, il serait donc très original, mais possible, en utilisant, par exemple, la commande `mouse_x`, qui renvoie la position X de la souris sur l'écran, de faire une expression de cette sorte : V[mouse_x], mais je ne connais pas de cas de figure où ce serait utile !
+
+##Jutsus complémentaires
+Nous allons voir quelques petites techniques particulières, capable de faire gagner du temps dans des cas précis. Ces techniques ne sont pas primordiales, mais permettent de comprendre quelques petits points servant l'expressivité de RME (les exemples sont donnés pour les variables et les interrupteurs mais fonctionnent toujours que ce soit pour les variables ou pour les interrupteurs).
+*   `V[1], V[2] = V[2], V[1]` intervertit les valeurs de la variable 1 et 2
+*   `S[7..29] = true` active du 7ème interrupteur au 29ème interrupteur
