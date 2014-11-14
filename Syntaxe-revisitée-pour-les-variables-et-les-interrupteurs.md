@@ -81,3 +81,10 @@ Sinon
      code si l'interrupteur n'est pas activé
 fin condition
 ```
+Tout ce qui a été survolé précédemment est donc toujours d'actualité dans les conditions. Par exemple, je peux tout a fait formuler une question de cette forme : 
+`Si Script > V[1] == 10 and (V[3] + 4 > V[10]) and (not S[5])`
+Qui en Français, correspondrait à "Si la variable 1 est égal à 10 et que la somme de la valeur de la variable 3 et 4 est plus grand que la valeur de la variable 10 et que l'interrupteur 5 est désactivé".
+
+##Pointeurs
+On peut spécifier n'importe quelle expression Ruby valide qui retourne un entier comme index de variable ou d'interrupteur. Par exemple `S[1+2+3]` désigne l'interrupteur 6. Ou encore `S[V[10]]` qui désigne l'interrupteur dont l'index est défini par la valeur de la variable 10 ou encore `V[(V[10]+V[11])*3]` qui désignera la variable dont le numéro est la somme de la variable 10 et de la variable 11 multiplié par trois. 
+Quand nous verrons les commandes, dans une section suivante, vous verrez que certaines des commandes renvoient des entiers, il serait donc très original, mais possible, en utilisant, par exemple, la commande `mouse_x`, qui renvoie la position X de la souris sur l'écran, de faire une expression de cette sorte : V[mouse_x], mais je ne connais pas de cas de figure où ce serait utile !
