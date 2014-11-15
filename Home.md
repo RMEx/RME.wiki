@@ -17,8 +17,8 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      *  [Interrupteurs locaux et variables locales](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-interrupteurs-locaux-ajout-des-variables-locales)
      *  Labels et labels locaux
      *  Déclencheurs personnalisés 
-     *  Evènements anonymes 
-     *  Selecteurs d'évènements
+     *  Sélecteurs
+     *  Micro évènements 
 *    **Commandes**
      *  Principe des commandes
      *  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
