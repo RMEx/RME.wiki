@@ -30,4 +30,5 @@ Tous les opérateurs présentés dans [la section sur les variables](https://git
 
 >*Attention!*, l'utilisation des intervalles (`V[1...10]`, par exemple)ne fonctionnent pas pour les variables locales.
 
-### Quelques cas d'usages 
+### Quand faut-il privilégier les variables locales
+A priori, les variables locales peuvent faire *tout* ce que permettent de faire les variables normales. Cependant, je conseille de ne s'en servir que pour des variables propre à un seul évènement. Par exemple, les points de vies des ennemis dans un ARPG, ou encore pour les points de réputations pour les rendre propres à chaque évènements.
