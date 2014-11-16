@@ -3,3 +3,7 @@
 RME est un projet dont la vocation est de remplacer [l'EventExtender](http://funkywork.github.io/EE) en offrant encore plus d'outils. RME signifie **RPG Maker Extender**. C'est une suite de logiciel complète se greffant au logiciel **RPG Maker VX Ace** (et intégrant la dernière version de l'EventExtender).
 
 ## Principe général
+L'idée reposant derrière RME (et avant derrière l'EventExtender) est d'utiliser la commande `appeler Script` pour étendre les fonctionnalités offertes par les outils d'évènements. Le fait de passer par l'appel de script permet plus de flexibilité dans les commandes, par exemple, le fait de pouvoir passer des variables à la place de tous les arguments.  
+Une collection d'outils complémentaires se greffent au logiciel, et ils seront tous évoqué sur ce site. 
+
+### Pourquoi passer de EE à RME 
