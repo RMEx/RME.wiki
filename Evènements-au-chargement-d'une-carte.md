@@ -52,4 +52,4 @@ map_onload(1) do
    parallaxes_clear
 end
 ```
-Cependant, c'est **toujours** le premier onload défini qui sera exécuté en premier. Par contre les sélections universelles seront toujours appelées après les sélections par carte.
+Cependant, c'est **toujours** le premier onload défini qui sera exécuté en premier. Par contre les sélections universelles seront toujours appelées **en tout premier**.
