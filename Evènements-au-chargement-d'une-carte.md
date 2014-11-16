@@ -31,4 +31,13 @@ map_onload(1,2,3,4,5) do
 end
 ```
 Cette commande fera que chaque fois que les maps1, 2, 3, 4, et 5 seront chargées, les variables 2 et 3 prendront les coordonnées du joueur.
+
 ### Sélection universelle
+Il existe un sélecteur un peu particulier, `:all` qui permet de pointer toutes les maps. Par exemple : 
+```ruby
+map_onload(:all) do 
+   pictures_clear
+   parallaxes_clear
+end
+```
+Cette commande efface toutes les images et les panoramas au chargement d'une nouvelle carte.
