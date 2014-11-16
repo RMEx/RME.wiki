@@ -15,7 +15,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
 *    **Syntaxe revisitée**
      *  [Variables et interrupteurs](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs) 
      *  [Interrupteurs locaux et variables locales](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-interrupteurs-locaux-ajout-des-variables-locales)
-     *  Labels et labels locaux
+     *  [Labels et labels locaux](https://github.com/funkywork/RME/wiki/Les-labels-et-les-labels-locaux)
 *    **Commandes**
 
      > Cette partie est probablement le cœur de RME
