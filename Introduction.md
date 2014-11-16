@@ -19,3 +19,5 @@ Contrairement à l'EventExtender, RME est un produit issu de la collaboration :
 *    **Zangther**: Aide ponctuelle (+développement potentiel du RMEPackage)
 *    **Joke**: Aide rédactionnelle + aide ponctuelle (développement de la GUI)
 *    **Zeus81**: Aide inestimable 
+
+Sans oublier la participation plus externe de Fabien, Siegfried, Ulis, Testament, Ralph, Lidenvice, Syporjojo, Avygeil, Roys, Gaetz, Amalrich Von Monesser. Désolé pour les personnes oubliées, n'hésitez pas à nous faire un signe pour étayer cette liste !
