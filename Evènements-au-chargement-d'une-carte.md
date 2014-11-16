@@ -22,7 +22,7 @@ map_onload(3) do
 end
 ```
 
-### Sélection multiple de carte
+### Sélection multiple de cartes
 Il est possible de généraliser un comportement pour plusieurs cartes. Par exemple : 
 ```ruby
 map_onload(1,2,3,4,5) do 
@@ -41,3 +41,15 @@ map_onload(:all) do
 end
 ```
 Cette commande efface toutes les images et les panoramas au chargement d'une nouvelle carte.
+
+### Note sur les priorités
+On peut appeler autant de onload que l'on désire. Donc cette succession de commandes est parfaitement valide: 
+```ruby
+map_onload(1) do 
+   pictures_clear
+end
+map_onload(1) do
+   parallaxes_clear
+end
+```
+Cependant, c'est **toujours** le premier onload défini qui sera exécuté en premier. Par contre les sélections universelles seront toujours appelées après les sélections par carte.
