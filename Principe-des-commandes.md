@@ -75,3 +75,6 @@ En général, l'annotation de type d'un argument donne une information limitée.
 *    Lorsqu'un `blend(_mode/type)` est attendu, la valeur peut être 0 (normal), 1(addition) ou 2(soustraction).
 *    Lorsqu'un `zoom` est attendu, la valeur doit être comprise entre 0 et 100.
 *    Lorsqu'une `speed` est attendu, le nombre au négatif correspondra au sens opposé (par exemple pour une rotation dans le sens des aiguilles d'une montre la vitesse sera positive et pour tourner dans l'autre sens, la vitesse sera négative).
+
+### Commande renvoyant des valeurs
+Il existe un certains nombre de commande qui renvoie des valeurs (par exemple, `mouse_x` et `mouse_y`), ces commandes peuvent être liées à une variable (ou une variable locale, ou aux labels), de même qu'ils peuvent tout de suite construire des expressions. Par exemple : `V[1] = mouse_x`. Ou encore `Si script : mouse_x > 3`. Les commandes qui renvoie des booléens (true ou false) peuvent directement être utilisées dans une expression ou être liées à des interrupteurs (ou interrupteurs locaux), par exemple `S[1] = pixel_in_picture?(1, mouse_x, mouse_y)` ou encore `Si script : pixel_in_picture?(1, mouse_x, mouse_y)`.
