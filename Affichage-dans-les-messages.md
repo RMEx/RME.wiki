@@ -5,3 +5,5 @@ Comme les variables sont affichables dans les messages, il est aussi possible d'
 Afficher_message "Bonjour, la variable locale 1,2,5 = \SV[1,2,5] et 
                   le label :salut vaut : \L[:salut]"
 ```
+
+Comme dans un appel de script, vous pouvez spécifier partiellement les arguments pour les éléments locaux. 
