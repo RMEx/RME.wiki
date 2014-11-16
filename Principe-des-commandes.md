@@ -41,3 +41,23 @@ Lorsque dans la documentation, un argument est précédé de `*` c'est qu'il pos
 *    `une_commande(truc, trac, troc, tric, trec, tryc)` et aucun argument par défaut ne sera utilisé.
 
 Il est strictement impossible de jouir de l'argument e par défaut si on veut spécifier f. Cependant pas de panique, la documentation spécifie chaque fois la valeur de ces arguments par défaut.
+
+##### Exemple de lecture de la documentation pour une commande
+Prenons la commande `picture_show` comme exemple (parce qu'elle est longue !) et utilise plusieurs type d'arguments!
+
+##### picture_show(id, name, *x, *y, *origin, *zoom_x, *zoom_y, *opacity, *blend_type)
+
+> Affiche une image à l'écran
+
+  
+> Nom|Type|Description  
+--- | --- | ---  
+`id`|`Fixnum`|ID de l'image  
+`name`|`String`|Nom de l'image (sans l'extension)  
+`*x`|`Fixnum`|Position en X de l'image (par défaut 0)  
+`*y`|`Fixnum`|Position en X de l'image (par défaut 0)  
+`*origin`|`Fixnum`|Origine de l'image, 0 = Haut gauche, 1 = centré, [x,y] = orienté autours de X,Y, par défaut, zéro  
+`*zoom_x`|`Fixnum`|Zoom sur la largeur de l'image par défaut 100 (pour 100%)  
+`*zoom_y`|`Fixnum`|Zoom sur la hauteur de l'image par défaut 100 (pour 100%)  
+`*opacity`|`Fixnum`|Opacité de l'image, par défaut 255 (de 0 à 255)  
+`*blend_type`|`Fixnum`|Mode de fusion, par défaut 0, 0=Normal, 1=Addition, 2=Soustraction  
