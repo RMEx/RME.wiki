@@ -21,3 +21,14 @@ map_onload(3) do
    V[19] = 27
 end
 ```
+
+### Sélection multiple de carte
+Il est possible de généraliser un comportement pour plusieurs cartes. Par exemple : 
+```ruby
+map_onload(1,2,3,4,5) do 
+   V[2] = player_x
+   V[3] = player_y
+end
+```
+Cette commande fera que chaque fois que les maps1, 2, 3, 4, et 5 seront chargées, les variables 2 et 3 prendront les coordonnées du joueur.
+### Sélection universelle
