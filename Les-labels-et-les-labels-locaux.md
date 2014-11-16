@@ -11,3 +11,6 @@ Les labels et les labels locaux **fonctionnent exactement** comme les variables 
 
 > De mon point de vue, les symboles ne servent vraiment à rien mais c'est un ajout de **Raho**, donc blâmez le lui pour cette features parfaitement *useless*.
 
+**Note de Raho**
+> Dis ce que tu veux, mais reconnais que SL, ça n'a pas de prix... genre imagine la phrase "Nan mec, ton implémentation dans RME... les SL, puent !
+
