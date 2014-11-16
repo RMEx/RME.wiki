@@ -34,3 +34,10 @@ Les arguments ont des types de données différents et ces types sont référenc
 *    `:Color`:il s'agit d'une couleur, on conseillera d'utiliser la commande `color(r, v, b, a)` qui génère une couleur pour la passer en argument.
 
 ##### Arguments par défaut
+Lorsque dans la documentation, un argument est précédé de `*` c'est qu'il possède une valeur par défaut qu'il ne faut pas spécialement spécifier. Cependant, lorsqu'une commande possède plusieurs arguments par défaut, pour en spécifier un, il faut que tous les arguments "par défaut", situé à sa gauche soit spécifiés. Par exemple imaginons cette commande : `une_commande(a, b, c, *d, *e, *f)`, je peux l'utiliser de ces manières : 
+*    `une_commande(truc, trac, troc)` et les arguments de d, e, f seront ceux par défaut
+*    `une_commande(truc, trac, troc, tric)` et les arguments de e, f seront ceux par défaut
+*    `une_commande(truc, trac, troc, tric, trec)` et l'argument f sera celui par défaut
+*    `une_commande(truc, trac, troc, tric, trec, tryc)` et aucun argument par défaut ne sera utilisé.
+
+Il est strictement impossible de jouir de l'argument e par défaut si on veut spécifier f. Cependant pas de panique, la documentation spécifie chaque fois la valeur de ces arguments par défaut.
