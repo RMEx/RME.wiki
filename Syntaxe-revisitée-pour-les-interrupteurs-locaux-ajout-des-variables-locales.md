@@ -32,3 +32,10 @@ Tous les opérateurs présentés dans [la section sur les variables](https://git
 
 ### Quand faut-il privilégier les variables locales
 A priori, les variables locales peuvent faire *tout* ce que permettent de faire les variables normales. Cependant, je conseille de ne s'en servir que pour des variables propre à un seul évènement. Par exemple, les points de vies des ennemis dans un ARPG, ou encore pour les points de réputations pour les rendre propres à chaque évènements.
+
+## Les interrupteurs locaux
+Les interrupteurs locaux fonctionnent comme les interrupteurs normaux avec le même système d'adressage que les variables locales. La seule différence est qu'ils sont limités à 4. Et on y accède via une lettre (`A`, `B`, `C` ou `D`) ou via un entier, `1`, `2`, `3` ou `4` (`1 = A` , `2 = B` etc.) et qu'on utilise la primitive `SS` (pour self switches) pour y accéder par exemple : `SS["A"]` (le `A` doit bien être entre guillemet) ou alors `SS[1]`. Son système d'adressage fonctionne exactement de la même manière que les variables locales donc il est possible d'accéder aux interrupteurs locaux d'autres évènements.  
+Comme pour les variables locales, les opérateurs logiques et la négation sont compatibles avec les interrupteurs locaux.
+
+### Conclusion 
+Qu'il s'agisse des variables locales ou des interrupteurs locaux, ils sont très pratiques parce qu'ils permettent de créer des évènements génériques et copiables/collables sans détruire tout la logique d'un système.
