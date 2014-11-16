@@ -22,3 +22,13 @@ Les premières formes permettent aux commandes d'être accessible de partout (si
 Toutes les commandes sont référencée dans la documentation ([disponible ici](https://github.com/funkywork/RME/blob/master/doc/__command_list.md) ) et sont organisées par catégories. Chaque commande est décrite formellement. 
 
 #### Arguments d'une commande
+Une commande peut prendre plusieurs arguments (ou aucun). Si une commande ne prend aucun argument, il n'est pas nécessaire d'utiliser `()` en fin de commande. Par exemple la commande `mouse_x`, qui renvoie la position X de la souris n'en demande aucun, je peux donc tout à fait faire `V[1] = mouse_x` pour attribuer la position X de la souris au moment de l'appel à la variable 1.  
+L'action d'attribuer une valeur à un argument est souvent nommée "passer x en argument".
+Les arguments ont des types de données différents et ces types sont référencés dans la documentation. Voici les types que l'on peut trouver : 
+*    `:Fixnum` : il s'agit d'un entier soit n'importe quel nombre entier de - l'infini à + l'infi. (1, 10, -7000 par exemple)
+*    `:Float`: il s'agit de n'importe quel nombre à virgule
+*    `:String`: il s'agit d'une chaine de caractères. Les chaines de caractères doivent toujours être placées entre guillemets ou entre apostrophe. (Par exemple `"chien"` est valide, mais `'chat'` aussi).
+*    `:Boolean`: il s'agit de `true` (pour vrai, ou activé) ou `false` (pour faux ou désactivé). Une commande attendant un booléen peut donc prendre un interrupteur (local) à la place de `true` ou `false`
+*    `:Symbol`: il s'agit d'un mot préfixé de `:`, par exemple `:chien` ou `:chat`. En général, quand une commande attend ce genre de paramètre, la liste des symboles autorisés est spécifiés dans la documentation.
+*    `:Tone`: il s'agit d'une teinte, on conseillera d'utiliser la commande `tone(r, v, b, g)` qui génère une teinte pour la passer en argument.
+*    `:Color`:il s'agit d'une couleur, on conseillera d'utiliser la commande `color(r, v, b, a)` qui génère une couleur pour la passer en argument.
