@@ -97,7 +97,7 @@ Affichera l'image 1, le fichier "lol", à 10 pixel de la gauche et 20 pixel du h
 La même chose, sauf que l'image sera positionnée par rapport à son centre (origine : 1 = centré)
 *    `picture_show(1, "lol", 10, 20, [10, 10])`  
 Cette fois ci, l'origine de l'image ne sera ni le point Haut/gauche, ni le centre, mais précisément le point de coordonnée [10, 10].  
-Si la taille de l'image fait 30*40 px, le point Bas/gauche aura la coordonnée [0,40], le point Haut/droite aura la coordonnée [30,0], etc. ...très pratique !
+Si la taille de l'image fait 30*40 px, il est possible de prendre comme origine le point Bas/gauche : [0,40], le point Haut/droite : [30,0], ou typiquement... n'importe quel point. Très pratique !
 *    `picture_show(1, "lol", 10, 20, 0, 100, 84, 220, 1)`  
 Cette fois on utilise tous les paramètres : l'origine de l'image sera son point Haut Gauche (0), elle fera toute sa largeur (zoom_x = 100) mais seulement 84% de sa hauteur (zoom_y = 84), elle aura une opacité de 220 (donc sera légèrement transparente) et son mode de fusion sera l'addition (blend_type = 1).
 
