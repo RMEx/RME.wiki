@@ -7,3 +7,4 @@ L'idée reposant derrière RME (et avant derrière l'EventExtender) est d'utilis
 Une collection d'outils complémentaires se greffent au logiciel, et ils seront tous évoqué sur ce site. 
 
 ### Pourquoi passer de EE à RME 
+Le véritable problème était que le nom EventExtender n'était plus tout à fait pertinent car il étendait plus que la simple couche d'évènement. Suite à une discussion interne, nous avons décidé de limiter l'EventExtender à une simple couche dans un logiciel plus ambitieux.
