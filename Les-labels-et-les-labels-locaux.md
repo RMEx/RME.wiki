@@ -21,3 +21,6 @@ Je propose que cette page deviennent un espace de polémique et de grève ! Ou t
 
 **Note de Raho**
 > J'ai trouvé ta maman [ICI](https://www.youtube.com/watch?v=HYTkQOhv1DE)
+
+**Note de S4suk4**
+> Et ici c'est la tienne [là lààà](http://ogi.rebillon.fr/media/fck/image/rebillonFR/monuments-funeraires/Collections/Classiques%20simples/Simulations/stele-funeraire-pierre-tombale-granit-fonce-stele-papillon-classique-simple.jpg)
