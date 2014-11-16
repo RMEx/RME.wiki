@@ -1,1 +1,19 @@
 [Retourner à l'index du Wiki](home)
+
+Il est très courant de vouloir exécuter un évènement au chargement de certaines cartes. RME possède un système assez simple à utiliser pour exécuter une série de commandes RME dès qu'une carte est chargée.  
+Il suffit de créer un emplacement vide dans l'éditeur de scripts, en dessous de RME, que vous pouvez par exemple nommer `Map Onload Events`. C'est dans cet emplacement que vous pourrez écrire des évènements à exécuter au déclenchement d'une carte. Par exemple : 
+
+```ruby
+map_onload(1) do 
+   # Ici vous pouvez mettre toutes les commandes RME
+end
+```
+
+Au chargement de la carte 1, toutes les commandes présentes entre `do` et `end` seront exécutées.  Vous pouvez placer autant de onload que vous le désirez.   
+Admettons que je désire, pour la map2, charger le panorama de la map2 et afficher un effet de lumière au chargement de cette dernière : 
+```ruby
+map_onload(2) do 
+   parallax_show(1, "panorama_map2", 100)
+   picture_show(10, "effet_lumiere", 0, 0)
+end
+```
