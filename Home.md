@@ -20,7 +20,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      *  Principe des commandes
      *  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
 *    **Evènements enrichis**
-     *  Evènements au chargement d'une map
+     *  [Evènements au chargement d'une map](https://github.com/funkywork/RME/wiki/Ev%C3%A8nements-au-chargement-d'une-carte)
      *  Déclencheurs personnalisés 
      *  Sélecteurs
      *  Micro évènements 
