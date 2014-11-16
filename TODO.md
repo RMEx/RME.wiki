@@ -1,5 +1,8 @@
 Ensemble des outils à réaliser: 
 *    Base de données étendues
+*    Gestion du displayText
+*    Buzzer
+*    Dessiner des lignes à l'écran
 *    Commandes des évènements
 *    Commandes de la gestion du temps
 *    Gestion des sauvegardes
