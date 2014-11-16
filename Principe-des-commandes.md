@@ -78,3 +78,6 @@ En général, l'annotation de type d'un argument donne une information limitée.
 
 ### Commande renvoyant des valeurs
 Il existe un certains nombre de commande qui renvoie des valeurs (par exemple, `mouse_x` et `mouse_y`), ces commandes peuvent être liées à une variable (ou une variable locale, ou aux labels), de même qu'ils peuvent tout de suite construire des expressions. Par exemple : `V[1] = mouse_x`. Ou encore `Si script : mouse_x > 3`. Les commandes qui renvoie des booléens (true ou false) peuvent directement être utilisées dans une expression ou être liées à des interrupteurs (ou interrupteurs locaux), par exemple `S[1] = pixel_in_picture?(1, mouse_x, mouse_y)` ou encore `Si script : pixel_in_picture?(1, mouse_x, mouse_y)`.
+
+## Conclusion
+Les commandes constituent la brique centrale de RME, elles permettent des actions très complexes en Event Making classique. Pour en voir certains usages, je vous invite à vous rendre sur la page [Biloucorp](http://www.biloucorp.com) qui en présente quelques usages au travers de tutoriels ludiques :) (Ces tutoriels ont étés rédigés pour l'Event Extender mais sont à priori compatible avec RME).
