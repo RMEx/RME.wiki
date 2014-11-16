@@ -68,3 +68,10 @@ Maintenant voyons plusieurs cas de figure :
 *    `picture_show(1, "lol", 10, 20, 1)` : Comme ci dessus sauf qu'elle sera orientée en fonction de son centre. C'est donc le centre de l'image qui sera sur les coordonnées [10, 20]
 *    `picture_show(1, "lol", 10, 20, [10, 10])` : Cette fois l'origine de l'image sera le point [10, 10] et c'est ce point qui sera à la coordonnées [10, 20]
 *    `picture_show(1, "lol", 10, 20, 0, 100, 84, 220, 1)` : Cette fois on utilise tous les paramètres, l'origine de l'image sera son point Haut Gauche (0), elle fera toute sa largeur mais seulement 84% de sa hauteur, elle aura une opacité de 220 (donc sera légèrement transparente) et son mode de fusion sera l'addition.
+
+##### Arguments particuliers
+En général, l'annotation de type d'un argument donne une information limitée. C'est très visible dans le cas des arguments `:Fixnum`. Donc voici une spécification sur certains arguments entiers : 
+*    Lorsqu'une `opacity` est attendue, la valeur doit être comprise en 0 (transparent) et 255 (totalement opaque).
+*    Lorsqu'un `blend(_mode/type)` est attendu, la valeur peut être 0 (normal), 1(addition) ou 2(soustraction).
+*    Lorsqu'un `zoom` est attendu, la valeur doit être comprise entre 0 et 100.
+*    Lorsqu'une `speed` est attendu, le nombre au négatif correspondra au sens opposé (par exemple pour une rotation dans le sens des aiguilles d'une montre la vitesse sera positive et pour tourner dans l'autre sens, la vitesse sera négative).
