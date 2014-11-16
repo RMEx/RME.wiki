@@ -15,3 +15,6 @@ Les labels et les labels locaux **fonctionnent exactement** comme les variables 
 **Note de Raho**
 > Dis ce que tu veux, mais reconnais que SL, ça n'a pas de prix... genre TOI ! TU VAS ME DIRE QUE MES SL PUENT? 
 Je propose que cette page deviennent un espace de polémique et de grève ! Ou tout le monde pourra s'exprimer pour râler ou jouir pour des sujets rigolos ou pas. Et après on verra ça quand TU auras fini RME et on rigolera en mangeant des biscotte.
+
+**Note de S4suk3**
+> Je vote pour aussi. (T'es pas censé pieuter Nuki?) Sinon ça fait quoi de se taper la doc tout seul :P ? (par contre je suppose que vous m'interdisez d'être raciste ici?)
