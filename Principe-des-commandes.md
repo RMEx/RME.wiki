@@ -61,3 +61,10 @@ Prenons la commande `picture_show` comme exemple (parce qu'elle est longue !) et
 `*zoom_y`|`Fixnum`|Zoom sur la hauteur de l'image par défaut 100 (pour 100%)  
 `*opacity`|`Fixnum`|Opacité de l'image, par défaut 255 (de 0 à 255)  
 `*blend_type`|`Fixnum`|Mode de fusion, par défaut 0, 0=Normal, 1=Addition, 2=Soustraction  
+
+On voit que ses arguments minimes sont `id` et `name`. Donc pour afficher l'image "lol.png", en tant qu'image 1, il me suffit de faire : `picture_show(1, "lol")`.   
+Maintenant voyons plusieurs cas de figure : 
+*    `picture_show(1, "lol", 10, 20)` : Affichera l'image 1, lol, à 10 pixel de la gauche et 20 pixel du haut
+*    `picture_show(1, "lol", 10, 20, 1)` : Comme ci dessus sauf qu'elle sera orientée en fonction de son centre. C'est donc le centre de l'image qui sera sur les coordonnées [10, 20]
+*    `picture_show(1, "lol", 10, 20, [10, 10])` : Cette fois l'origine de l'image sera le point [10, 10] et c'est ce point qui sera à la coordonnées [10, 20]
+*    `picture_show(1, "lol", 10, 20, 0, 100, 84, 220, 1)` : Cette fois on utilise tous les paramètres, l'origine de l'image sera son point Haut Gauche (0), elle fera toute sa largeur mais seulement 84% de sa hauteur, elle aura une opacité de 220 (donc sera légèrement transparente) et son mode de fusion sera l'addition.
