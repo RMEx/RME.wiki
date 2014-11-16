@@ -25,4 +25,6 @@ Je propose que cette page deviennent un espace de polémique et de grève ! Ou t
 **Note de S4suk4**
 > Et ici c'est la tienne [là lààà](http://ogi.rebillon.fr/media/fck/image/rebillonFR/monuments-funeraires/Collections/Classiques%20simples/Simulations/stele-funeraire-pierre-tombale-granit-fonce-stele-papillon-classique-simple.jpg)
 
-**Nuki a dit, sévèrement:**  ![hmmm](http://auto.img.v4.skyrock.net/3777/79823777/pics/3045137287_1_3_FiM8nKtu.jpg)
+**Nuki a dit, sévèrement:** 
+
+ ![hmmm](http://auto.img.v4.skyrock.net/3777/79823777/pics/3045137287_1_3_FiM8nKtu.jpg)
