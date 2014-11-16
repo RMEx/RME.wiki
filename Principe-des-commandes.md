@@ -51,11 +51,9 @@ Type|Description
 Un argument facultatif est un argument qui possède une **valeur par défaut**.
 Par conséquent, il n'est pas obligatoire de spécifier cet argument, si on ne veut pas le modifier.
 
-Dans la documentation, les arguments facultatifs sont précédés d'un "`*`". (Exemple : `*opacity`)
+Dans la documentation, les arguments facultatifs sont précédés d'un "`*`".
 
-Cependant, lorsqu'une commande possède plusieurs arguments facultatifs, pour en spécifier un, il faut que tous les arguments facultatifs, situé à sa gauche soient spécifiés.
-
-Par exemple imaginons cette commande : 
+Par exemple, imaginons cette commande : 
 > `une_commande(a, b, c, *d, *e, *f)`
 
 `a`, `b` et `c` sont des arguments obligatoires.  
