@@ -42,9 +42,10 @@ Type|Description
 `:Float` | il s'agit de n'importe quel nombre à virgule
 `:String` | il s'agit d'une chaine de caractères. Les chaines de caractères doivent toujours être placées entre guillemets ou entre apostrophe. (Par exemple `"chien"` est valide, mais `'chat'` aussi).
 `:Boolean` | il s'agit de `true` (pour vrai, ou activé) ou `false` (pour faux ou désactivé). Une commande attendant un booléen peut donc prendre un interrupteur (local) à la place de `true` ou `false`
-`:Symbol` | il s'agit d'un mot préfixé de `:`, par exemple `:chien` ou `:chat`. En général, quand une commande attend ce genre de paramètre, la liste des symboles autorisés est spécifiés dans la documentation.
+`:Symbol` | il s'agit d'un mot préfixé de `:`, par exemple `:chien` ou `:chat`. En général, quand une commande attend ce genre de paramètre, la liste des symboles autorisés est spécifiés dans la documentation. Les symboles sont aussi très souvent utilisé pour référencer une touche du clavier ou de la souris.
 `:Tone` | il s'agit d'une teinte, on conseillera d'utiliser la commande `tone(r, v, b, g)` qui génère une teinte pour la passer en argument.
 `:Color` | il s'agit d'une couleur, on conseillera d'utiliser la commande `color(r, v, b, a)` qui génère une couleur pour la passer en argument.
+`:Selector` | il s'agit d'une construction pour sélectionner plusieurs évènements d'un coup, les sélecteurs sont décrit précisément [ici](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
 
 
 #### Arguments facultatifs
