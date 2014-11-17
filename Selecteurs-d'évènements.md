@@ -36,3 +36,13 @@ La fonction `not` peut aussi exclure avec un générateur d'exclusion. Par exemp
 Et comme pour les générateurs simple, il est possible de combiner l'énumération et le générateur. Par exemple : `all_events.not(0){|id| id > 13}`. (Je ne pense pas que je doive vous expliquer ce dernier sélecteur ! Si oui, je vous invite à relire toute cette page).
 
 ### Astuce pratique
+En général, il arrive que les sélecteurs deviennent gros, je n'hésite donc pas à les stocker dans des variables. Par exemple : 
+```ruby
+# Un sélecteur pour tous les évènements se trouvant 
+# sur le même axe vertical que le héros et dont 
+# l'identifiant est impair
+V[1] = events{ |id|
+   (event_y(id) == player_y) 
+   and (id%2 != 0)
+}.not(0)
+```
