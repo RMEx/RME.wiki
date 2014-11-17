@@ -23,3 +23,6 @@ Le sélecteur simple oblige de connaitre tous les ID's. Il est possible d'utilis
 
 #### Utilisation des commandes RME
 Il est évident, comme un générateur connait l'ID d'un évènement de faire preuve de plus d'originalité en utilisant directement, dans le générateur, des commandes RME. Par exemple : `events{|id| event_x(id) > 14 and event_y(id) > player_y}`, qui produira le sélecteur des évènements dont la position en X est superieur à 14 et qui se trouvent en dessous du héros.
+
+#### Combinaisons d'un sélecteur simple et d'un générateur
+Il est possible de sélectionner et de générer, par exemple : `events(1,2,3){|id| event_x(id) > 15}`, qui produira un sélecteur contenant les évènement 1, 2 et 3 mais aussi tous les évènements dont la coordonnées X est superieur à 15.
