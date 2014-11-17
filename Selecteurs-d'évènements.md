@@ -26,3 +26,6 @@ Il est évident, comme un générateur connait l'ID d'un évènement de faire pr
 
 #### Combinaisons d'un sélecteur simple et d'un générateur
 Il est possible de sélectionner et de générer, par exemple : `events(1,2,3){|id| event_x(id) > 15}`, qui produira un sélecteur contenant les évènement 1, 2 et 3 mais aussi tous les évènements dont la coordonnées X est superieur à 15.
+
+### Sélecteur universel
+Il est aussi possible, très simplement, de créer un sélecteur qui comprend l'intégralité des évènements et du héros. Une manière d'écrire ce sélecteur serait : `events{|id| id >= 0}` par exemple, pour dire "prend tous les évènements dont l'ID est positif". Cependant, il existe un sélecteur plus simple : `all_events` ou (en fonction de votre préférence) `events(:all_events)`. J'ai une petite préférence pour la première version.
