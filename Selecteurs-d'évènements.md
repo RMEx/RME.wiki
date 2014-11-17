@@ -12,3 +12,7 @@ Prenons par exemple la commande :
     `events`|`Selectors`|Selecteur d'évènements  
 
 Cette commande renvoie `true` si au moment de son appel, la souris clique sur un évènement passé en argument. Donc cette expression est tout à fait valide : `mouse_click_event?(1)` et renverra `true` si la souris clique sur l'évènement 1. (`false` sinon).
+
+Admettons maintenant que je veuilles effectuer la même action, donc savoir, si je clique sur l'évènement 1, 2 et 3? Vous me direz que ça facile et qu'il suffit que je me serve d'un `OR` (oui, cette commande renvoie bien une valeur booléenne, soit `true` ou `false`), cependant, reconnaissez que ce n'est pas très efficace? Pour ce faire, il est possible de passer à l'argument `events`, qui attend un sélecteur, bien plus qu'un simple entier. (Oui l'entier est le sélecteur le plus primitif).
+
+### Composer un sélecteur simple
