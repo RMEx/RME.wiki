@@ -28,7 +28,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      > Une grande partie des ces composantes n'est pas existante dans l'EventExtender
      *  [Evènements au chargement d'une map](https://github.com/funkywork/RME/wiki/Ev%C3%A8nements-au-chargement-d'une-carte)
      *  [Déclencheurs personnalisés](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-personnalis%C3%A9s)
-     *  Sélecteurs
+     *  [Sélecteurs](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
      *  Micro évènements 
 
 ###Pour les scripteurs
