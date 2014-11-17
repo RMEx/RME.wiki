@@ -11,3 +11,4 @@ Prenons par exemple la commande :
      --- | --- | ---  
     `events`|`Selectors`|Selecteur d'évènements  
 
+Cette commande renvoie `true` si au moment de son appel, la souris clique sur un évènement passé en argument. Donc cette expression est tout à fait valide : `mouse_click_event?(1)` et renverra `true` si la souris clique sur l'évènement 1. (`false` sinon).
