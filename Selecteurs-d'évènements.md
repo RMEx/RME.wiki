@@ -17,3 +17,8 @@ Admettons maintenant que je veuilles effectuer la même action, donc savoir, si 
 
 ### Composer un sélecteur simple
 Au delà du simple entier pour référencer un évènement, nous avons le sélecteur "Produit". Qui permet de sélectionner une liste d'évènements: `events(id1, id2, etc.)`. On peut lui donner une infinité d'ID d'évènements et il ne prendra que ceux existant. Dès lors, pour reprendre l'exemple précédent, soit effectuer la même action pour les évènements 1, 2 et 3, et ajoutons le héros (qui est toujours référencé par l'ID 0), nous pourrions nous servir de ce sélecteur : `events(1,2,3,0)`, ce qui donnerait : `mouse_click_event?(events(1,2,3,0))`.
+
+### Générer un sélecteur
+Le sélecteur simple oblige de connaitre tous les ID's. Il est possible d'utiliser de générer un sélecteur de cette manière : `events{|id| générateur}`. Par exemple, pour générer un sélecteurs possédant tous les évènements dont l'ID est superieur à 10 : `events{|id| id > 10}`. Il est possible de lier la condition du générateur avec les opérateurs logiques par exemple `events{|id| id > 15 and id < 100}` fournira le sélecteur des évènements dont l'id est strictement superieur à 15 et strictement inférieur à 100. 
+
+#### Utilisation des commandes RME
