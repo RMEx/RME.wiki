@@ -29,7 +29,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      *  [Evènements au chargement d'une map](https://github.com/funkywork/RME/wiki/Ev%C3%A8nements-au-chargement-d'une-carte)
      *  [Déclencheurs personnalisés](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-personnalis%C3%A9s)
      *  [Sélecteurs](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
-     *  [Micro évènements](https://github.com/funkywork/RME/wiki/Micro-Events) 
+     *  [Micro évènements](https://github.com/funkywork/RME/wiki/Micro-Ev%C3%A8nements) 
 
 ###Pour les scripteurs
 Cette partie des ressources concerne surtout les programmeurs désireux d'étendre ou de contribuer au code du projet.
