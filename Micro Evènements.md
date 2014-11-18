@@ -9,4 +9,5 @@ L'idée qui ressort d'un Micro-évènement est de permettre de n'exécuter des p
 Concrètement, la commande `bind` permet d'associer à des évènements (au moyen d'un sélecteur), une condition de déclenchement et une portion d'évènement à exécuter si la condition de déclenchement est respectée. Par exemple, pour reprendre l'exemple cité dans l'introduction, on utilisera cette commande : `bind(0, :click){|id| p "lol"}`. Une fois que cette commande sera exécutée, chaque fois que je cliquerai sur le héros, la console affichera le message "lol". 
 
 #### Taxinomie de bind
-Nous allons voir maintenant quelle est la forme de cette commande un peut particulière. 
+Nous allons voir maintenant quelle est la forme de cette commande un peut particulière. Concrètement, là voici : 
+`bind(SELECTEUR, TRIGGER){|id| CODE A EXECUTER}`
