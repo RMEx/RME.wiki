@@ -4,3 +4,5 @@ Si je devais donner mon avis sur la plus grosse et la plus cool des nouveautés 
 
 ## Exécuter des portions d'évènements dans certains contextes
 L'idée qui ressort d'un Micro-évènement est de permettre de n'exécuter des portions d'évènements que sous certaines conditions ! Par exemple, je voudrais que chaque fois que je clique sur un évènement, on affiche (au moyen de `p "lol"`) "lol" dans la console. Une solution serait de faire un évènement en processus parallèle avec une boucle etc. Et il faudrait répéter ce code si on voudrait ce comportement pour plusieurs évènements. Avouez que ce n'est pas très commode ? 
+
+### La commande bind
