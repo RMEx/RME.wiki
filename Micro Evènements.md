@@ -25,3 +25,6 @@ Déclencheur|Description
 `:trigger`|Vérifie que la souris clique une fois sur un des événements référencés par le sélecteur.
 `:release`|Vérifie que la souris est relâché sur un des événements référencés par le sélecteur.
 `:repeat`|Vérifie que la souris clique de manière répétée sur un des événements référencés par le sélecteur.
+
+##### Exemple d'utilisation
+Par exemple, si nous désirerions connaitre le dernier évènement sur laquelle la souris à cliqué, il suffirait de créer un écouteur si tous les évènements : `bind(all_events, :click){|id| V[5] = id}`. Chaque fois qu'un évènement sera cliqué, la variable 5 prendra l'ID de l'évènement cliqué.
