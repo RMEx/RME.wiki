@@ -6,3 +6,7 @@ Si je devais donner mon avis sur la plus grosse et la plus cool des nouveautés 
 L'idée qui ressort d'un Micro-évènement est de permettre de n'exécuter des portions d'évènements que sous certaines conditions ! Par exemple, je voudrais que chaque fois que je clique sur un évènement, on affiche (au moyen de `p "lol"`) "lol" dans la console. Une solution serait de faire un évènement en processus parallèle avec une boucle etc. Et il faudrait répéter ce code si on voudrait ce comportement pour plusieurs évènements. Avouez que ce n'est pas très commode ? 
 
 ### La commande bind
+Concrètement, la commande `bind` permet d'associer à des évènements (au moyen d'un sélecteur), une condition de déclenchement et une portion d'évènement à exécuter si la condition de déclenchement est respectée. Par exemple, pour reprendre l'exemple cité dans l'introduction, on utilisera cette commande : `bind(0, :click){|id| p "lol"}`. Une fois que cette commande sera exécutée, chaque fois que je cliquerai sur le héros, la console affichera le message "lol". 
+
+#### Taxinomie de bind
+Nous allons voir maintenant quelle est la forme de cette commande un peut particulière. 
