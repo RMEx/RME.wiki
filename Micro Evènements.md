@@ -14,7 +14,7 @@ Nous allons voir maintenant quelle est la forme de cette commande un peut partic
 
 *    Le sélecteur n'a rien de complexe, vous pouvez vous référer à [cette section](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
 *    Le déclencheur est la condition de déclenchement. Pour cet exemple nous utilisons un déclencheur pré-enregistré. Vous trouverez les déclencheurs pré-enregistré dans la section suivante. (Et nous verrons plus bas comment construire son propre déclencheur)
-*    Le code a exécuter situés entre `{|id|` et `}`. Au sein de cette environnement, on peut utiliser la variable `id` pour récupérer l'identifiant de l'évènement qui a exécuté le déclencheur. Ce qui permet de n'exécuter la commande que dans le contexte du déclencheur.
+*    Le code a exécuter situés entre `{|id|` et `}`. Au sein de cette environnement, on peut utiliser la variable `id` pour récupérer l'identifiant de l'évènement qui a exécuté le déclencheur. Ce qui permet de n'exécuter la commande que dans le contexte du déclencheur. Vous pouvez mettre autant d'action que vous le désirez dans un Micro-évènement !
 
 ##### Liste des déclencheurs pré-enregistrés
 Déclencheur|Description
@@ -28,3 +28,5 @@ Déclencheur|Description
 
 ##### Exemple d'utilisation
 Par exemple, si nous désirerions connaitre le dernier évènement sur laquelle la souris à cliqué, il suffirait de créer un écouteur si tous les évènements : `bind(all_events, :click){|id| V[5] = id}`. Chaque fois qu'un évènement sera cliqué, la variable 5 prendra l'ID de l'évènement cliqué.
+
+Un autre exemple (un peu étrange), serait : Chaque fois que je clique sur un évènement, je veux que l'image 1 reçoive un effet miroir : `bind(:all_events, :click){|id| picture_flip(1)}.
