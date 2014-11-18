@@ -14,7 +14,7 @@ Nous allons voir maintenant quelle est la forme de cette commande un peut partic
 
 *    Le sélecteur n'a rien de complexe, vous pouvez vous référer à [cette section](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
 *    Le déclencheur est la condition de déclenchement. Pour cet exemple nous utilisons un déclencheur pré-enregistré. Vous trouverez les déclencheurs pré-enregistré dans la section suivante. (Et nous verrons plus bas comment construire son propre déclencheur)
-
+*    Le code a exécuter situés entre `{|id|` et `}`. Au sein de cette environnement, on peut utiliser la variable `id` pour récupérer l'identifiant de l'évènement qui a exécuté le déclencheur. Ce qui permet de n'exécuter la commande que dans le contexte du déclencheur.
 
 ##### Liste des déclencheurs pré-enregistrés
 Déclencheur|Description
