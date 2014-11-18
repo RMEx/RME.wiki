@@ -14,6 +14,8 @@ Nous allons voir maintenant quelle est la forme de cette commande un peut partic
 
 *    Le sélecteur n'a rien de complexe, vous pouvez vous référer à [cette section](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
 *    Le déclencheur est la condition de déclenchement. Pour cet exemple nous utilisons un déclencheur pré-enregistré. Les déclencheur pré-enregistré sont : 
+Type|Description
+--- | ---  
 `:hover`|Vérifie que la souris se trouve sur un des événements référencés par le sélecteur.
 `:press`|Vérifie que la souris clique en continu sur un des événements référencés par le sélecteur.
 `:click`|Vérifie que la souris clique un des événements référencés par le sélecteur.
