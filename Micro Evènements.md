@@ -10,4 +10,13 @@ Concrètement, la commande `bind` permet d'associer à des évènements (au moye
 
 #### Taxinomie de bind
 Nous allons voir maintenant quelle est la forme de cette commande un peut particulière. Concrètement, là voici : 
-`bind(SELECTEUR, TRIGGER){|id| CODE A EXECUTER}`
+`bind(SELECTEUR, TRIGGER){|id| CODE A EXECUTER}`. 
+
+*    Le sélecteur n'a rien de complexe, vous pouvez vous référer à [cette section](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
+*    Le déclencheur est la condition de déclenchement. Pour cet exemple nous utilisons un déclencheur pré-enregistré. Les déclencheur pré-enregistré sont : 
+     *    `:hover` : Vérifie que la souris se trouve sur un des événements référencés par le sélecteur.
+     *    `:press` : Vérifie que la souris clique en continu sur un des événements référencés par le sélecteur.
+     *    `:click` : Vérifie que la souris clique un des événements référencés par le sélecteur.
+     *    `:trigger` : Vérifie que la souris clique une fois sur un des événements référencés par le sélecteur.
+     *    `:release` : Vérifie que la souris est relâché sur un des événements référencés par le sélecteur.
+     *    `:repeat` : Vérifie que la souris clique de manière répétée sur un des événements référencés par le sélecteur.
