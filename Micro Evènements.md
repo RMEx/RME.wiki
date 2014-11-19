@@ -39,3 +39,21 @@ On ne peut lier qu'un seul Micro-évènement à un déclencheur pré-enregistré
 
 ### La commande unbind
 Il est évident que la commande `unbind` permet de délier un Micro-évènement. En effet `unbind(SELECTOR)` déliera tous les Micro-évènements de tous les évènements pointés par le sélecteur. Cependant, il est possible de spécifier quel Micro-évènement délier en passant en second argument le nom du sélecteur à délier. Par exemple `unibind(selector, :press)` déliera de tous les évènements pointés par le sélecteur, le Micro-évènement `:press`.
+
+### Construire vos propres déclencheurs
+Il est évident que si les déclencheurs étaient limités à ceux pré-enregistrés, cette fonctionnalité serait fortement peu intéressante car il faudrait tout de même abuser des évènements en processus parallèle pour faire des choses plus complexes. C'est pour ça qu'il est possible de décrire son propre déclencheur. Pour ce faire, la forme de `bind` peut être comme ceci : `bind(SELECTEUR, NOM_DECLENCHEUR, trigger{|id| CONDITION}){|id| CODE A EXECUTER}`.
+
+*    Le nom de déclencheur est obligatoire pour pouvoir supprimer l'évènement via la commande `unbind`. 
+*    Le `trigger` est identique aux [déclencheurs personnalisés](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-personnalis%C3%A9s), si ce n'est que la variable `id` permet de travailler sur l'évènement courant. 
+
+#### Exemple d'utilisation
+Imaginons que nous voudrions que chaque fois qu'un évènement, autre que le héros, se trouve sur la case 12x14, on affiche dans la console le message "l'évènement X est dans la case MAGIQUE". Je propose : 
+`bind(all_events.not(0), :is_on_magic_square, trigger{|id| event_x(id) == 12 and event_y(id) == 14}){|id| p "l'évent #{id} est dans la case MAGIQUE"}`. 
+Je reconnais que c'est un peu long, alors je propose une solution fragmentée : 
+```ruby
+no_heroes = all_events.not(0)
+onsquare  = trigger{|id| event_x(id) == 12 and event_y(id) == 14}
+bind(no_heroes, :is_on_magic_square, onsquare){|id|
+   p "l'évent #{id} est dans la case MAGIQUE"
+}
+```
