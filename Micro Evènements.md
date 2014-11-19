@@ -68,3 +68,8 @@ bind(no_heroes, :is_on_magic_square, onsquare, limit){|id|
 }
 ```
 Pour limiter notre Micro-évènement à 10 usage par évènement sélectionné. 
+
+## Conclusion
+Même si l'usage des Micro-évènements peut paraître très complexe, je suis intimement convaincu qu'ils sont un véritable plus pour faciliter l'Event-Making, tout en proposant un véritable gain de performance (car ils sont plus légers à exécuter que des évènements en processus parallèles).  
+Ils peuvent être déclarés dans les `map_onload` ou dans un évènement en processus parallèle qui se supprime après. Et peuvent réellement faire gagner beaucoup de temps.  
+De mon point de vue, c'est la fonctionnalité la plus novatrice de RME.
