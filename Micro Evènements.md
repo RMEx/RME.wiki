@@ -57,3 +57,14 @@ bind(no_heroes, :is_on_magic_square, onsquare){|id|
    p "l'évent #{id} est dans la case MAGIQUE"
 }
 ```
+
+Comme pour les déclencheurs pré-enregistré, il est possible de restreindre leur durée de vie en ajoutant un nombre d'exécution. Par exemple : 
+```ruby
+no_heroes = all_events.not(0)
+limit     = 10
+onsquare  = trigger{|id| event_x(id) == 12 and event_y(id) == 14}
+bind(no_heroes, :is_on_magic_square, onsquare, limit){|id|
+   p "l'évent #{id} est dans la case MAGIQUE"
+}
+```
+Pour limiter notre Micro-évènement à 10 usage par évènement sélectionné. 
