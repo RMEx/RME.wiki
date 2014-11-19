@@ -31,4 +31,8 @@ Par exemple, si nous désirerions connaitre le dernier évènement sur laquelle 
 
 Un autre exemple (un peu étrange), serait : Chaque fois que je clique sur un évènement, je veux que l'image 1 reçoive un effet miroir : `bind(:all_events, :click){|id| picture_flip(1)}`.
 
-#### Restreindre le nombre d'appels
+#### Durée de vie 
+Lorsqu'un Micro-évènement est lié, sa durée de vie est limité à la carte appelante. **Sauf pour l'évènement lié au héros, qui lui dure jusqu'à ce que l'on décide de l'interrompre. Cependant, il est possible de restreindre le nombre d'usage d'un Micro-évènement. Par exemple pour limiter le nombre d'appel de l'évènement précédent (celui qui applique un effet miroir à une image) à 3 usages, il suffirait de faire : `bind(:all_events, :click, 3){|id| picture_flip(1)}`. La forme d'un évènement à usage limité est donc : `bind(SELECTEUR, TRIGGER, LIMITE){|id| CODE A EXECUTER}`. La limite n'est pas générale mais liée par évènement. 
+
+#### Limite d'usage
+On ne peut lier qu'un seul Micro-évènement à un déclencheur pré-enregistré par évènement. Donc si on associe un Micro-évènement `:trigger` (par exemple) à un évènement qui en possède déjà un, ce dernier écrasera le déjà existant. Nous verrons, quand nous apprendrons à créer notre propre déclencheurs que cette limite peu très facilement être contournée.
