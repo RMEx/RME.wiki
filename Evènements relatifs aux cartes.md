@@ -53,3 +53,17 @@ map_onload(1) do
 end
 ```
 Cependant, c'est **toujours** le premier onload défini qui sera exécuté en premier. Par contre les sélections universelles seront toujours appelées **en tout premier**.
+
+### Evènements continu
+Au delà de pouvoir exécuter une succession de commandes au démarrage de la carte. Il est aussi possible d'exécuter une succession de commande en parallèle, durant l'exécution d'une carte. Par exemple : 
+```ruby
+map_onload(:all){
+   picture_show(20, "cursor")
+}
+map_onprogress(:all){
+   V[1] = mouse_x 
+   V[2] = mouse_y
+   picture_move(20, V[1], V[2], 100, 100, 1, false)
+}
+```
+Affichera l'image "cursor" en chargement de carte, puis en parallèle, les coordonnées de la souris seront placées dans les variables 1 et 2, et l'image cursor sera déplacée au coordonnées de la souris.
