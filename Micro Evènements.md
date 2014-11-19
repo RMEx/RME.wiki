@@ -36,3 +36,6 @@ Lorsqu'un Micro-évènement est lié, sa durée de vie est limité à la carte a
 
 #### Limite d'usage
 On ne peut lier qu'un seul Micro-évènement à un déclencheur pré-enregistré par évènement. Donc si on associe un Micro-évènement `:trigger` (par exemple) à un évènement qui en possède déjà un, ce dernier écrasera le déjà existant. Nous verrons, quand nous apprendrons à créer notre propre déclencheurs que cette limite peu très facilement être contournée.
+
+### La commande unbind
+Il est évident que la commande `unbind` permet de délier un Micro-évènement. En effet `unbind(SELECTOR)` déliera tous les Micro-évènements de tous les évènements pointés par le sélecteur. Cependant, il est possible de spécifier quel Micro-évènement délier en passant en second argument le nom du sélecteur à délier. Par exemple `unibind(selector, :press)` déliera de tous les évènements pointés par le sélecteur, le Micro-évènement `:press`.
