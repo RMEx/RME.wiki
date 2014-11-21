@@ -25,14 +25,14 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      *  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
 *    **Evènements enrichis**
 
-     > Une grande partie des ces composantes n'est pas existante dans l'EventExtender
+     > Une grande partie de ces composantes n'est pas existante dans l'EventExtender
      *  [Evènements internes aux cartes](https://github.com/funkywork/RME/wiki/Ev%C3%A8nements-relatifs-aux-cartes)
      *  [Déclencheurs personnalisés](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-personnalis%C3%A9s)
      *  [Sélecteurs](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
      *  [Micro évènements](https://github.com/funkywork/RME/wiki/Micro-Ev%C3%A8nements) 
 
 *    **Etudes de cas**
-     > Petits cas de figures, associés à leurs tutoriels, sur des usages directes de RME
+     > Petits cas de figure, associés à leurs tutoriels, sur des usages directs de RME
 
      * [Créer des jauges](https://github.com/funkywork/RME/wiki/jauges)
 
