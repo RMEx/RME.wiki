@@ -70,5 +70,20 @@ Une teinte est paramétrée par une valeur de rouge, de vert, de bleu et de gris
 ### Principe général
 Pour que notre teinte ait la bonne couleur, il faut que la valeur de vert soit égal au nombre de pourcentage de point de vie et que notre valeur de rouge soit égal au maximum (en l'occurence, 255), moins un pourcentage de point de vie.  
 Donc on calcul le pourcentage de point de vie. Cependant, les teintes de ne vont pas de zéro à 100, comme les zooms, mais de 0 à 255 (on n'aura pas besoin d'aller dans les négatifs ici). Donc il faut faire un rapport. Pour ça, RME possède une commande `apply_percent(pourcentage, max)`, qui va transformer un pourcentage en une valeur par rapport à un maximum.  
-Donc la valeur de vert sera égal à `apply_percent(pourcentage, 255)` et la valeur de rouge sera égal à `255 - apply_percent(pourcentage, 255)`. Si le héros à 100% de sa vie, le vert vaut 255 et le rouge vaut 255-255, donc zéro. Si le héros à 0% de sa vie, le vert vaut zéro et le rouge vaut 255. Voyons tout de suite ça en image : 
+Donc la valeur de vert sera égal à `apply_percent(pourcentage, 255)` et la valeur de rouge sera égal à `255 - apply_percent(pourcentage, 255)`. Si le héros à 100% de sa vie, le vert vaut 255 et le rouge vaut 255-255, donc zéro. Si le héros à 0% de sa vie, le vert vaut zéro et le rouge vaut 255.  
+Les calculs nécessaires sont : 
+```ruby
+pourcent = percent(actor_hp(1), actor_max_hp(1)) # On calcul le pourcentage de vie
+valeur_vert = apply_percent(pourcent, 255) # On applique ce pourcentage à 255 ce qui donne la valeur de vert
+valeur_rouge = 255 - valeur_vert # La valeur de rouge est égal à 255 moins la valeur de vert
+picture_zoom_x(2, pourcent) # On applique le changement de zoom
+picture_tone(2, tone(valeur_rouge, valeur_vert, 0)) # On change la teinte !
+```
+Ce qui donne : 
+![Code évènementiel](http://www.biloucorp.com/BCW/Nuki/RME/codeJaugeC.png)  
+et pour lequel nous pouvons avoir ce petit aperçu : 
 
+![Rendu](http://www.biloucorp.com/BCW/Nuki/RME/renderJauge2.gif)
+
+## Conclusion
+Ce tutoriel sent un peu le réchauffé, cependant, il évoque certaines notions de passage d'arguments et prouve de la flexibilité héritée (de l'EE) de RME pour le traitement d'image. Je vous invite, pour l'exercice à essayer de reproduire ces jauges sans RME (ou sans l'EE) et vous verrez que c'est tout de suite moins rigolo :) 
