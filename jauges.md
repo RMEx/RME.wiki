@@ -43,3 +43,19 @@ Ou alors en utilisant "plus" de commandes évènementiels et en ne passant pas p
 Personnellement, voici le résultat que j'obtiens avec ce code : 
 
 ![Rendu](http://www.biloucorp.com/BCW/Nuki/RME/renderJauge.gif)
+
+### Utilisation des évènements de cartes
+Il est possible de se servir [des évènements](https://github.com/funkywork/RME/wiki/Ev%C3%A8nements-relatifs-aux-cartes) de cartes pour construire les jauges de manières plus automatiques, pour ne pas avoir a répéter les évènements sur toutes les cartes nécessitant l'affichage de jauges (et que ce soit moins gourmand qu'un des évènements communs en processus parallèle). Par exemple, dans un script situé en dessous des scripts de RME, vous pouvez créer un script vierge "Map Events" dans le quel vous pourriez mettre : 
+```ruby 
+map_onload(5, 6, 7, 8, 9, 39){
+  picture_show(1, "jaugeB", 10, 10) # On affiche le fond de la jauge
+  picture_show(2, "jaugeA", 10, 10) # On affiche le contenu de la jauge
+}
+
+map_onprogress(5, 6, 7, 8, 9, 39){
+  # Modification du pourcentage de la jauge
+  picture_zoom_x(2, percent(actor_hp(1), actor_max_hp(1)))
+}
+```
+
+Pour activer les jauges sur les maps 5, 6, 7, 8, 9 et 39 ;) 
