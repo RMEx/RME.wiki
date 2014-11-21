@@ -1,14 +1,14 @@
 # RPGMaker Extender
-> Attention, RME n'est pas encore sortit en version beta. Tout ce qui est lisible ici est susceptible de changer dans les jours, semaines à venir.
+> Attention, RME n'est pas encore sorti en version beta. Tout ce qui est lisible ici est susceptible de changer dans les jours, semaines à venir.
 
 
 ## Ressources
 
 ###Pour les utilisateurs
-Cette partie concerne la liste des ressources pour les makers soucieux d'aller plus loins avec RPGMaker VXAce.
+Cette partie concerne la liste des ressources pour les makers soucieux d'aller plus loin avec RPGMaker VXAce.
 
 ####Fondamentaux
->Dans cette rubrique se trouve l'intégralité des ressources fondamentales à la bonne compréhension de RME. Ne pas les lire, entrainerait beaucoup de difficultés à la compréhension de fonctionnalités plus avancées. Je vous recommande donc une lecture (méticuleuse, de préférence).
+>Dans cette rubrique se trouve l'intégralité des ressources fondamentales à la bonne compréhension de RME. Ne pas les lire entraînerait beaucoup de difficultés à la compréhension de fonctionnalités plus avancées. Je vous recommande donc une lecture (méticuleuse, de préférence).
 Cependant, les utilisateurs de l'EventExtender y verront de très grandes similitudes avec ce qu'ils connaissent déjà.
 
 *    **[Introduction](https://github.com/funkywork/RME/wiki/Introduction)**
