@@ -89,6 +89,6 @@ et pour lequel nous pouvons avoir ce petit aperçu :
 Ce tutoriel sent un peu le réchauffé, cependant, il évoque certaines notions de passage d'arguments et prouve de la flexibilité héritée (de l'EE) de RME pour le traitement d'image. Je vous invite, pour l'exercice à essayer de reproduire ces jauges sans RME (ou sans l'EE) et vous verrez que c'est tout de suite moins rigolo :)  
 Avec un peu d'originalité et en se servant de ce que RME offre pour le traitement d'image, vous pouvez faire des choses assez dynamiques. Comme par exemple... ceci : 
 
-![Rendu](http://www.biloucorp.com/BCW/Nuki/RME/renderJauge3.gif)
+![Rendu](http://www.biloucorp.com/BCW/Nuki/RME/renderJauge34.gif)
 
 (Normalement ça tremble !!! mais le gif ne le rend pas très bien :D)
