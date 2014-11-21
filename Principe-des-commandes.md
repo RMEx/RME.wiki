@@ -116,6 +116,12 @@ Par exemple : `V[1] = mouse_x`. Ou encore `Si script : mouse_x > 3`.
 
 Les commandes qui renvoie des booléens (true ou false) peuvent directement être utilisées dans une expression ou être liées à des interrupteurs (ou interrupteurs locaux), par exemple `S[1] = pixel_in_picture?(1, mouse_x, mouse_y)` ou encore `Si script : pixel_in_picture?(1, mouse_x, mouse_y)`.
 
+#### Commandes renvoyant des tableaux 
+Il existe certaines commandes qui renvoient des tableaux. Ces commandes sont un peu particulières à manipuler. Par exemple, la commande `actor_armors(acteur_id)`, renverra un tableau de toutes les indexes des armures équipées par un héro. On peut connaitre la taille d'un tableau au moyen de la commande standard `length(tableau)`. Et accéder à une cellule particulière au moyen de la commande standard `get(tableau, index_de_la_cellule)`.  
+Imaginons que nous voudrions que le héros 1 dise toutes les armures qui lui sont équipées, voici le code évènement : 
+![Image de l'évènement](http://www.biloucorp.com/BCW/Nuki/RME/iterateur.png)
+
+
 ## Conclusion
 Les commandes constituent la brique centrale de RME, elles permettent des actions très complexes en Event Making classique.
 Pour en voir certains usages, je vous invite à vous rendre sur la page [Biloucorp](http://www.biloucorp.com) qui en présente quelques usages au travers de tutoriels ludiques :) (Ces tutoriels ont étés rédigés pour l'Event Extender mais sont à priori compatible avec RME).
