@@ -8,6 +8,6 @@ En *EventMaking* classique, c'est souvent très loooong car on ne peut pas modif
 
 ### Images utilisées 
 Pour représenter une jauge, nous allons nous servir de deux images : 
-![jauge_content](http://www.biloucorp.com/BCW/Nuki/RME/jaugeA.png) et ![jauge_bg](http://www.biloucorp.com/BCW/Nuki/RME/jaugeB.png)
-Une fois superposées, ces deux images donnent une image comme ceci : 
+![jauge_content](http://www.biloucorp.com/BCW/Nuki/RME/jaugeA.png) et ![jauge_bg](http://www.biloucorp.com/BCW/Nuki/RME/jaugeB.png)  
+Une fois superposées, ces deux images donnent une image comme ceci :   
 ![jauge_content](http://www.biloucorp.com/BCW/Nuki/RME/jaugeFull.png) 
