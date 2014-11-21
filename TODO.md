@@ -9,7 +9,12 @@ Ensemble des outils à réaliser:
 *    Gestion du presse papier
 *    Gestion des manettes
 *    Gestion réseau
-*    Commandes de lecture de la base de données de RM (+ troop)
+*    Commandes de lecture de la base de données de RM
+     * Ennemis 
+     * Troupe 
+     * Skills 
+     * Status 
+     * Classes
 *    Picture Show Enemy
 *    Zones 
 *    GUI + tone Manager + eval ingame 
