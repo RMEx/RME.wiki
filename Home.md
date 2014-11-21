@@ -19,7 +19,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      *  [Affichage dans les messages](https://github.com/funkywork/RME/wiki/Affichage-dans-les-messages)
 
 *    **Commandes**
-     > Cette partie est probablement le cœur de RME
+     > Cette partie est probablement le cœur de RME, il est réellement conseillé de survoler, au moins une fois, toutes les commandes disponibles dans RME, pour savoir laquelle utiliser dans quel contexte.
 
      *  [Principe des commandes](https://github.com/funkywork/RME/wiki/Principe-des-commandes)
      *  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
