@@ -31,8 +31,8 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      *  [Sélecteurs](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
      *  [Micro évènements](https://github.com/funkywork/RME/wiki/Micro-Ev%C3%A8nements) 
 
-*    **Petits cas de figures**
-     > Petits cas de figures (tutoriels) sur des usages directes de RME
+*    **Etudes de cas**
+     > Petits cas de figures, associés à leurs tutoriels, sur des usages directes de RME
 
      * [Créer des jauges](https://github.com/funkywork/RME/wiki/jauges)
 
