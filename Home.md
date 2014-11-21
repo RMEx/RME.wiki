@@ -34,7 +34,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
 *    **Petits cas de figures**
      > Petits cas de figures (tutoriels) sur des usages directes de RME
 
-     * Créer des jauges
+     * [Créer des jauges](https://github.com/funkywork/RME/wiki/jauges)
 
 ###Pour les scripteurs
 Cette partie des ressources concerne surtout les programmeurs désireux d'étendre ou de contribuer au code du projet.
