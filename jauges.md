@@ -67,5 +67,8 @@ Pour commencer, il faut que le corps de jauge (le fond peut rester identique) so
 ### Principe des teintes
 Une teinte est paramétrée par une valeur de rouge, de vert, de bleu et de gris (le gris à une valeur par défaut, ici nous ne nous servirons pas du gris). Les valeur des teintes vont de -255 à +255 (sauf la valeur de gris, qui elle va de 0 à 255). Typiquement, une image à qui on donnerait la teinte `tone(0, 0, 0)` (le gris vaut par défaut 0), ne changera pas de couleur. 
 
-### Principe 
-Pour que notre teinte ait la bonne couleur, il faut que la valeur de vert soit égal au nombre de pourcentage de point de vie et que notre valeur de rouge soit égal au maximum (en l'occurence, 255), moins un pourcentage de point de vie. 
+### Principe général
+Pour que notre teinte ait la bonne couleur, il faut que la valeur de vert soit égal au nombre de pourcentage de point de vie et que notre valeur de rouge soit égal au maximum (en l'occurence, 255), moins un pourcentage de point de vie.  
+Donc on calcul le pourcentage de point de vie. Cependant, les teintes de ne vont pas de zéro à 100, comme les zooms, mais de 0 à 255 (on n'aura pas besoin d'aller dans les négatifs ici). Donc il faut faire un rapport. Pour ça, RME possède une commande `apply_percent(pourcentage, max)`, qui va transformer un pourcentage en une valeur par rapport à un maximum.  
+Donc la valeur de vert sera égal à `apply_percent(pourcentage, 255)` et la valeur de rouge sera égal à `255 - apply_percent(pourcentage, 255)`. Si le héros à 100% de sa vie, le vert vaut 255 et le rouge vaut 255-255, donc zéro. Si le héros à 0% de sa vie, le vert vaut zéro et le rouge vaut 255. Voyons tout de suite ça en image : 
+
