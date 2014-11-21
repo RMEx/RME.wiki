@@ -63,3 +63,9 @@ Pour activer les jauges sur les maps 5, 6, 7, 8, 9 et 39 ;)
 ## Jouer sur la couleur
 Nous avons vu comment créer très simplement une jauge simple. Ce que je vous propose, c'est maintenant de voir comment faire une jauge qui commence verte et qui au moins l'on possède de points de vie, au plus elle devient rouge. Pour ça, nous jouerons sur la teinte de la jauge. Au moyen de la commande `picture_tone` (et de la commande `tone(r, v, b, a)` pour créer une teinte.   
 Pour commencer, il faut que le corps de jauge (le fond peut rester identique) soit en noir et blanc pour que la teinte s'applique bien. Nous utiliserons donc : ![Rendu](http://www.biloucorp.com/BCW/Nuki/RME/jaugeNB.png) comme corps de jauge.
+
+### Principe des teintes
+Une teinte est paramétrée par une valeur de rouge, de vert, de bleu et de gris (le gris à une valeur par défaut, ici nous ne nous servirons pas du gris). Les valeur des teintes vont de -255 à +255 (sauf la valeur de gris, qui elle va de 0 à 255). Typiquement, une image à qui on donnerait la teinte `tone(0, 0, 0)` (le gris vaut par défaut 0), ne changera pas de couleur. 
+
+### Principe 
+Pour que notre teinte ait la bonne couleur, il faut que la valeur de vert soit égal au nombre de pourcentage de point de vie et que notre valeur de rouge soit égal au maximum (en l'occurence, 255), moins un pourcentage de point de vie. 
