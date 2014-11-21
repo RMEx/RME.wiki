@@ -25,3 +25,6 @@ Boucle
 fin boucle 
 ```
  C'est très simple. Au début de l'évènement en processus parallèle, on initialise les image. Ensuite vient une boucle (qui s'exécute plus vite encore qu'un évènement en processus parallèle) dans lequel le `attendre 1` évite simplement les lags. La boucle permet aussi de ne jamais ré-afficher les images, une autre solution aurait été d'afficher les images sur une première page, ensuite d'activer l'interrupteur local A, et sur la seconde page, elle aussi en processus parallèle, calculer le pourcentage et modifier le `zoom_x`. Cependant, j'ai l'habitude de choisir la boucle, surtout pour de si petits évènements.
+
+#### Calculer le pourcentage de point de vie
+Avant de calculer le pourcentage, il faut savoir de quelles valeurs on va parler. Dans notre cas, notre jauge affichera les points de vies du héros n°1. Pour ça il nous faut ses points de vies, accessibles via la commande `actor_hp(ID)` et ses points de vies maximum, accessibles via la commande `actor_hp_max(ID)`.
