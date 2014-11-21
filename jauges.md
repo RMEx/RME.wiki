@@ -36,3 +36,10 @@ Le calcul de pourcentage peut se faire manuellement : `(actor_hp(1) / actor_hp_m
 Nous pouvons récapituler notre évènement : 
 
 ![Code évènementiel](http://www.biloucorp.com/BCW/Nuki/RME/codeJaugeA.png)
+
+Ou alors en utilisant "plus" de commandes évènementiels et en ne passant pas par une variable temporaire pour stocker le pourcentage : 
+![Code évènementiel](http://www.biloucorp.com/BCW/Nuki/RME/codeJaugeB.png)
+
+Personnellement, voici le résultat que j'obtiens avec ce code : 
+
+![Rendu](http://www.biloucorp.com/BCW/Nuki/RME/renderJauge.gif)
