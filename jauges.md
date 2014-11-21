@@ -31,4 +31,8 @@ Avant de calculer le pourcentage, il faut savoir de quelles valeurs on va parler
 
 Le calcul de pourcentage peut se faire manuellement : `(actor_hp(1) / actor_hp_max(1)) * 100`. Cependant, RME possède une commande pour directement produire un pourcentage. La commande `percent(valeur, max)`. Dans notre cas, le pourcentage de point de vie s'obtient donc comme ceci : `percent(actor_hp(1), actor_hp_max(1))`. 
 
-> J'aurais pu créer des variables pour `actor_hp` et `actor_hp_max`, mais ici je pense que ce n'est pas nécéssaire car le code est assez claire.
+> J'aurais pu créer des variables pour `actor_hp` et `actor_hp_max`, mais ici je pense que ce n'est pas nécessaire car le code est assez claire.
+
+Nous pouvons récapituler notre évènement : 
+
+![Code évènementiel](http://www.biloucorp.com/BCW/Nuki/RME/codeJaugeA.png)
