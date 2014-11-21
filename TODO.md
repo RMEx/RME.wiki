@@ -13,5 +13,4 @@ Ensemble des outils à réaliser:
 *    Picture Show Enemy
 *    Zones 
 *    GUI + tone Manager + eval ingame 
-*    Micro events
 *    API sur la souris et les images
