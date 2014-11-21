@@ -31,6 +31,9 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      *  [Sélecteurs](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
      *  [Micro évènements](https://github.com/funkywork/RME/wiki/Micro-Ev%C3%A8nements) 
 
+*    **Petits cas de figures**
+     > Petits cas de figures (tutoriels) sur des usages directes de RME
+
 ###Pour les scripteurs
 Cette partie des ressources concerne surtout les programmeurs désireux d'étendre ou de contribuer au code du projet.
 *    [RMEBuilder : automatisation des procédures de compilation](#BIENTOT_REDIGE)
