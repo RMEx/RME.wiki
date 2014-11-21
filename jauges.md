@@ -90,3 +90,4 @@ Ce tutoriel sent un peu le réchauffé, cependant, il évoque certaines notions 
 Avec un peu d'originalité et en se servant de ce que RME offre pour le traitement d'image, vous pouvez faire des choses assez dynamiques. Comme par exemple... ceci : 
 
 ![Rendu](http://www.biloucorp.com/BCW/Nuki/RME/renderJauge3.gif)
+(Normalement ça tremble !!! mais le gif ne le rend pas très bien :D)
