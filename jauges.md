@@ -2,7 +2,7 @@
 
 > Avant toute chose, je m'excuse d'avance du peu d'originalité de ce premier tutoriel (honteusement plagié de l'Event Extender). Cependant, pour ceux ne connaissant pas le tutoriel original et aussi dans l'objectif de le réécrire en plus complet, j'ai pensé qu'évoquer l'usage des images dans RME était une bonne chose !
 
-## Créer des jauges
+## Créer des jauges simples
 Il existe plusieurs manières de créer des Jauges. Sur cette page nous n'évoquerons qu'une seule des manière. Celle qui consiste à changer la largeur (ou la hauteur pour une jauge verticale) d'une image.  
 En *EventMaking* classique, c'est souvent très loooong car on ne peut pas modifier le zoom d'une image en fonction de variables. Donc en général, il faut faire cent conditions (une par pourcentage). RME rajoute des commandes pour modifier le `zoom_x` (horizontal) et le `zoom_y`. Comme ces commandes sont des appels de scripts, on peut leur donner en argument des variables (locales ou non) sans aucun soucis. 
 
@@ -59,3 +59,7 @@ map_onprogress(5, 6, 7, 8, 9, 39){
 ```
 
 Pour activer les jauges sur les maps 5, 6, 7, 8, 9 et 39 ;) 
+
+## Jouer sur la couleur
+Nous avons vu comment créer très simplement une jauge simple. Ce que je vous propose, c'est maintenant de voir comment faire une jauge qui commence verte et qui au moins l'on possède de points de vie, au plus elle devient rouge. Pour ça, nous jouerons sur la teinte de la jauge. Au moyen de la commande `picture_tone` (et de la commande `tone(r, v, b, a)` pour créer une teinte.   
+Pour commencer, il faut que le corps de jauge (le fond peut rester identique) soit en noir et blanc pour que la teinte s'applique bien. Nous utiliserons donc : ![Rendu](http://www.biloucorp.com/BCW/Nuki/RME/jaugeNB.png) comme corps de jauge.
