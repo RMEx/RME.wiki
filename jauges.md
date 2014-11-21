@@ -5,3 +5,7 @@
 ## Créer des jauges
 Il existe plusieurs manières de créer des Jauges. Sur cette page nous n'évoquerons qu'une seule des manière. Celle qui consiste à changer la largeur (ou la hauteur pour une jauge verticale) d'une image.  
 En *EventMaking* classique, c'est souvent très loooong car on ne peut pas modifier le zoom d'une image en fonction de variables. Donc en général, il faut faire cent conditions (une par pourcentage). RME rajoute des commandes pour modifier le `zoom_x` (horizontal) et le `zoom_y`. Comme ces commandes sont des appels de scripts, on peut leur donner en argument des variables (locales ou non) sans aucun soucis. 
+
+### Images utilisées 
+Pour représenter une jauge, nous allons nous servir de deux images : 
+![jauge_content](http://www.biloucorp.com/BCW/Nuki/RME/jaugeA.png) et ![jauge_bg](http://www.biloucorp.com/BCW/Nuki/RME/jaugeB.png).
