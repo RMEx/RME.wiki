@@ -121,6 +121,8 @@ Il existe certaines commandes qui renvoient des tableaux. Ces commandes sont un 
 Imaginons que nous voudrions que le héros 1 dise toutes les armures qui lui sont équipées, voici le code évènement : 
 ![Image de l'évènement](http://www.biloucorp.com/BCW/Nuki/RME/iterateur.png)
 
+Concrètement, on initialise les variables. La variable 1 récupère le tableau de toutes les ID's d'armures équipées. La variable 2 sa taille. La variable 3 initialise un compteur (qui va nous servir à récupérer toutes les armures une par une). Ensuite il suffit de boucler tant que le compteur n'est pas égal à la taille. Et récupérer les éléments un par un au moyen de la commande `get`. (Les index des tableaux commencent à zéro). Ensuite il suffit de se servir des commandes relatives aux armures pour avoir les informations désirées.
+
 
 ## Conclusion
 Les commandes constituent la brique centrale de RME, elles permettent des actions très complexes en Event Making classique.
