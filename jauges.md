@@ -10,4 +10,5 @@ En *EventMaking* classique, c'est souvent très loooong car on ne peut pas modif
 Pour représenter une jauge, nous allons nous servir de deux images : 
 ![jauge_content](http://www.biloucorp.com/BCW/Nuki/RME/jaugeA.png) et ![jauge_bg](http://www.biloucorp.com/BCW/Nuki/RME/jaugeB.png)  
 Une fois superposées, ces deux images donnent une image comme ceci :   
-![jauge_content](http://www.biloucorp.com/BCW/Nuki/RME/jaugeFull.png) 
+![jauge_content](http://www.biloucorp.com/BCW/Nuki/RME/jaugeFull.png)  
+Les deux images ont la même tailles. La première correspond au contenu de la jauge. C'est elle qui se rétrécira en fonction des points de vies. La seconde est le fond et elle gardera toujours la même taille. 
