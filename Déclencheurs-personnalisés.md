@@ -12,3 +12,6 @@ Comme on ne peut mettre qu'un seul déclencheur personnalisé par page, il est �
 
 #### Relation avec les conditions d'enclenchement initiales
 Si il existe déjà une condition d'enclenchement initiale de RPGMaker, elle se combinera avec la condition personnalisées. Elles seront reliées par un `and`.
+
+#### Ignorer la condition initiale
+Par défaut, un déclencheur personnalisé complète le déclencheur initial. Il est possible d'occulter le déclencheur initial en utilisant `ignore_left{condition}`, à la place de `trigger`. Dans les évènements classiques, ce n'est absolument pas utile, cependant, plus tard dans ce didacticiel, vous en comprendrez l'utilité.
