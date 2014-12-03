@@ -1,4 +1,6 @@
 [Retourner à l'index du Wiki](Home)
+
+
 Une commande peut être une `Action`, par exemple `picture_show`, qui se contente d'afficher une image, mais peut aussi renvoyer une information. Par exemple `mouse_x`, qui renverra la position `x` de la souris.
 
 ## Une commande peut être liable
@@ -7,3 +9,23 @@ Ils peuvent aussi être directement lié à une condition. Par exemple : `Si Scr
 Par convention, une commande renvoyant `true` ou `false` termine par un point d'interrogation. 
 
 ### Commandes renvoyant des tableaux
+Il arrive qu'un commande renvoie une structure de données un peu plus complexe qu'une valeur simple. En effet, il 
+est possible de renvoyer un tableau de données. Un tableau données est, comme son nom l'indique, une valeur qui 
+en contient plusieurs autres, indexée par un entier. Un tableau commence toujours à l'indice zéro et fini à l'indice de la taille - 1. Il existe plusieurs manière d'accéder à des informations sur les tableaux. 
+
+#### Renvoyer la taille d'un tableau
+Il existe deux manière de renvoyer la taille d'un tableau. La première est via la commande `length(tableau)`, qui renvoi la taille d'un tableau passé en argument. La seconde est propre à Ruby : `tableau.length`. Vous êtes libre 
+de choisir la manière de récupérer la taille. 
+
+#### Accéder à un élément d'un tableau 
+Comme pour la taille, il est possible d'accéder à un indice en particulier. Soit en utilisant la commande `get(tableau, n)` qui renvoi la `n-ième` valeur du tableau (n'oublions pas que le tableau commence à 0, la première est donc 0), soit la méthode ruby : `tableau[n]`. Par exemple, imaginons la commande `actor_armors(ID)` renvoi la liste des armes équipées par le héros référencé par son ID : `SV[1] = actor_armors(1)` renverra dans 
+la variable locale 1 toutes les armes du héros 1, voici quelques égalités : 
+*    `SV[1].length` = `length(SV[1])` = `length(actor_armors(1))` = `actor_armors(1).length`
+*    `SV[1][0]` = `get(SV[1], 0)` = `actor_armors(1)[0]` = `get(actor_armors(1), 0)`
+
+#### Exemple concret 
+Imaginons que nous voudrions que le héros 1 dise toutes les armures qui lui sont équipées, voici le code évènement :
+
+ ![Image de l'évènement](http://www.biloucorp.com/BCW/Nuki/RME/iterateur.png)
+
+Concrètement, on initialise les variables. La variable 1 récupère le tableau de toutes les ID's d'armures équipées. La variable 2 sa taille. La variable 3 initialise un compteur (qui va nous servir à récupérer toutes les armures une par une). Ensuite il suffit de boucler tant que le compteur n'est pas égal à la taille. Et récupérer les éléments un par un au moyen de la commande `get`. (Les index des tableaux commencent à zéro). Ensuite il suffit de se servir des commandes relatives aux armures pour avoir les informations désirées.
