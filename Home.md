@@ -14,6 +14,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
 *    **[Introduction](https://github.com/funkywork/RME/wiki/Introduction)**
      * Installation avec RMEBuilder
      * Installation manuelle
+     * Démarrer avec un projet pré-RMEizé
 *    **Syntaxe revisitée**
      *  [Variables et interrupteurs](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs) 
      *  [Interrupteurs locaux et variables locales](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-interrupteurs-locaux-ajout-des-variables-locales)
