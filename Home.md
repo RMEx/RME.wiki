@@ -12,6 +12,8 @@ Cette partie concerne la liste des ressources pour les makers soucieux d'aller p
 Cependant, les utilisateurs de l'EventExtender y verront de très grandes similitudes avec ce qu'ils connaissent déjà.
 
 *    **[Introduction](https://github.com/funkywork/RME/wiki/Introduction)**
+     * Installation avec RMEBuilder
+     * Installation manuelle
 *    **Syntaxe revisitée**
      *  [Variables et interrupteurs](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs) 
      *  [Interrupteurs locaux et variables locales](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-interrupteurs-locaux-ajout-des-variables-locales)
@@ -40,6 +42,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
 
 ###Pour les scripteurs
 Cette partie des ressources concerne surtout les programmeurs désireux d'étendre ou de contribuer au code du projet.
-*    [RMEBuilder : automatisation des procédures de compilation](#BIENTOT_REDIGE)
-*    [Accès à la documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
+*    > La documentation des composantes de RME tente d'être exhaustive, cependant, c'est beaucoup de travail, c'est pour ça que lorsque nous implémentons quelque chose de cool, comme les délégate par exemple, nous lui déduirons une page !
+
+     [Accès à la documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
 *    [Explication des délégations et des externalisations](https://github.com/funkywork/RME/wiki/Explication-des-d%C3%A9l%C3%A9gations-et-des-externalisations)
