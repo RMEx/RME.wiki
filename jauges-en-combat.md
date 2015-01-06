@@ -54,3 +54,12 @@ Fin_boucle
 ```
 
 Le label `L[:iterator]` sera toujours compris entre zéro et le nombre d'ennemi (-1, car on commence à zéro). Cet itérateur nous permettra donc de faire des boucles qui ne se focaliserons que sur les ennemi, étape par étape.
+
+## Afficher les jauges
+L'enjeu de cette partie est assez important car elle va permettre de comprendre l'intérêt de l'itérateur. Ici nous allons devoir afficher toutes les jauges pleines au dessus des monstres.  Pour ça, il va falloir boucler sur tous les monstres du groupe que l'on combat dans un évènement commun `[BattleGauge]DisplayGauges`: 
+
+![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJD.png)
+
+Cette partie n'est pas vraiment complexe (même si elle le parait). Concrètement, on calcul les positions des jauges. Comme vous pouvez le voir, on se sert d'une addition d'un offset avec l'itérateur pour récupérer le bon identifiant d'image. Il ya quelques ajustements pour positionner correctement les jauges. le `-33` est pour centrer la jauges au dessus de l'ennemi (la jauges fait 66pixels de large). L'usage de `max` permet de garantir que la jauge sera toujours visible, si un ennemi est trop grand et qu'elle doit sortir, elle sera affiché collé contre le haut de l'écran. 
+
+Comme l'itérateur est incrémenté via l'évènement commun, il faut lui demander explicitement de sortir de la boucle quand on a parcouru tous les monstres. Soit quand l'itérateur est égal à la taille du groupe - 1.
