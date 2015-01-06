@@ -24,7 +24,10 @@ La première étape de ce tutoriel sera de créer un évènement commun (que nou
 
 Le code est volontairement commenté à foison, nous allons détailler le rôle des variables que nous définissons.
 
-*  `L[:troop_id]` est assez simple, c'est juste une variable pour avoir rapidement accès à 
+*  `L[:troop_id]` est assez simple, c'est juste une variable pour avoir rapidement accès à l'id du groupe que l'on combat. 
+*  `L[:troop_size]` est le nombre d'ennemi que l'équipe doit combattre. 
+
+Ces commandes sont trouvables dans la documentation, dans la section [En Combat](https://github.com/funkywork/RME/blob/master/doc/command_in_battle.md)
 
 
 
