@@ -1,2 +1,22 @@
 [Retourner à l'index du Wiki](Home)
 
+Dans ce tutoriel, nous allons voir étape par étape comment personnaliser le système de combat de base de RPG Maker VXAce, au moyen des évènements de combats, [les court-circuits](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-en-combat). Nous avions vu dans la [section juste au dessus](https://github.com/funkywork/RME/wiki/jauges) comment créer une jauge, nous allons mettre en pratique ce que nous avons étudié dans l'ajout des jauges en combat.
+
+## Première difficulté
+Quand on programme un système en évènement relatif au système de combat, on ne connait généralement pas le nombre d'ennemi. Il faudra donc travailler avec des `offsets`. Qui seront des variables qui donneront le premier index. Pour "plus de lisibilité", j'utiliserai des [labels](https://github.com/funkywork/RME/wiki/Les-labels-et-les-labels-locaux). Par exemple, comme je ne sais pas à l'avance (et que ça change d'un combat à l'autre) le nombre de jauges à afficher, je décrirai un label pour le premier ID d'image de la jauge. 
+
+De même que pour travailler sur chaque monstre individuellement, il me faudra ce qu'on appelle un itérateur, qui sera un simple compteur qui bouclera pour chaque monstre.
+
+## Structure générale du projet 
+Nous n'utiliserons qu'un seul évènement commun, nommé `BattleGauge` qui appellera plusieurs évènements communs que nous aurons créés. Le seul évènement qui sera `in_battle` sera `BattleGauge`.
+
+## Première étape : Initialiser les valeurs
+La première étape de ce tutoriel sera de créer un évènement commun (que nous nommerons `[BattleGauge]Initialize` dont le rôle sera d'initialiser les labels que nous utiliserons. 
+
+![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJ1.png)
+
+Le code est volontairement commenté à foison :)
+
+
+
+
