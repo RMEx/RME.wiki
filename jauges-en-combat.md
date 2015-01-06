@@ -62,4 +62,14 @@ L'enjeu de cette partie est assez important car elle va permettre de comprendre 
 
 Cette partie n'est pas vraiment complexe (même si elle le parait). Concrètement, on calcul les positions des jauges. Comme vous pouvez le voir, on se sert d'une addition d'un offset avec l'itérateur pour récupérer le bon identifiant d'image. Il ya quelques ajustements pour positionner correctement les jauges. le `-33` est pour centrer la jauges au dessus de l'ennemi (la jauges fait 66pixels de large). L'usage de `max` permet de garantir que la jauge sera toujours visible, si un ennemi est trop grand et qu'elle doit sortir, elle sera affiché collé contre le haut de l'écran. 
 
+On en profite aussi pour préparer les variables propres à chaque monstre qui stockent leurs points de vie. 
+
 Comme l'itérateur est incrémenté via l'évènement commun, il faut lui demander explicitement de sortir de la boucle quand on a parcouru tous les monstres. Soit quand l'itérateur est égal à la taille du groupe - 1.
+
+Donc on peut établir certains axiomes. Dans une boucle qui incrémente l'itérateur, partant de 0 :+1: 
+
+*   `L[:offset_bg] + L[:iterator]` : ID du fond de la jauge pour le monstre parcouru
+*   `L[:offset_fg] + L[:iterator]` : ID du corps de la jauge pour le monstre parcouru
+*   `V[L[:last_hp] + L[:iterator]]` : Variable contenant les derniers points de vies stockés du monstre parcouru.
+
+## Boucle générale
