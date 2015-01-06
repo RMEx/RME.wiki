@@ -66,7 +66,7 @@ On en profite aussi pour préparer les variables propres à chaque monstre qui s
 
 Comme l'itérateur est incrémenté via l'évènement commun, il faut lui demander explicitement de sortir de la boucle quand on a parcouru tous les monstres. Soit quand l'itérateur est égal à la taille du groupe - 1.
 
-Donc on peut établir certains axiomes. Dans une boucle qui incrémente l'itérateur, partant de 0 :+1: 
+Donc on peut établir certains axiomes. Dans une boucle qui incrémente l'itérateur, partant de 0 : 
 
 *   `L[:offset_bg] + L[:iterator]` : ID du fond de la jauge pour le monstre parcouru
 *   `L[:offset_fg] + L[:iterator]` : ID du corps de la jauge pour le monstre parcouru
