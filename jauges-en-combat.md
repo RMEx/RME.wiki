@@ -102,3 +102,19 @@ Nous avons vu un premier usage des hacks possible avec RME. N'hésitez pas à pr
 
 Ce qu'il faut retenir, c'est que la notion d'itérateur est très importante, pour la construction de systèmes complexes. Il ne faut pas hésiter à relire ce cours pour en comprendre l'intérêt et leur fonctionnement.
 
+### Pour aller plus loin 
+Notre système ne tient pas compte des monstres cachés et leur affiche tout de même une jauge. Je vous propose en exercice de recoder le système pour qu'il évite les monstres cachés en vous servant de cette commande : 
+
+
+##### enemy_hidden?(position)
+
+> renvoie true si l'ennemi en combat référencé par sa position en combat est invisble, false sinon
+
+  
+> Nom|Type|Description  
+--- | --- | ---  
+`position`|`Fixnum`|Position du monstre en combat (0 = premier) (attention ce n'est pas l'ID du monstre dans la base de données!!!)  
+
+
+Pour ça, il faut ne pas afficher sa jauge et ne pas l'itérer normalement. Bonne chance !
+
