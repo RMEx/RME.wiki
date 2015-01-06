@@ -100,3 +100,5 @@ Quand tout est bien fait, vous pouvez tester (via la base de données par exempl
 ## Conclusion
 Nous avons vu un premier usage des hacks possible avec RME. N'hésitez pas à proposer les vôtres :)
 
+Ce qu'il faut retenir, c'est que la notion d'itérateur est très importante, pour la construction de systèmes complexes. Il ne faut pas hésiter à relire ce cours pour en comprendre l'intérêt et leur fonctionnement.
+
