@@ -10,12 +10,21 @@ De même que pour travailler sur chaque monstre individuellement, il me faudra c
 ## Structure générale du projet 
 Nous n'utiliserons qu'un seul évènement commun, nommé `BattleGauge` qui appellera plusieurs évènements communs que nous aurons créés. Le seul évènement qui sera `in_battle` sera `BattleGauge`.
 
+### Image des jauges dont je me sers : 
+
+![miniA](http://www.biloucorp.com/BCW/Nuki/RME/miniA.png)
+![miniB](http://www.biloucorp.com/BCW/Nuki/RME/miniB.png)
+
+La première étant pour le fond et la seconde pour le corps de la jauge. Le fond est appelé `miniA.png` et le corps `miniB.png`.
+
 ## Première étape : Initialiser les valeurs
 La première étape de ce tutoriel sera de créer un évènement commun (que nous nommerons `[BattleGauge]Initialize` dont le rôle sera d'initialiser les labels que nous utiliserons. 
 
 ![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJA.png)
 
 Le code est volontairement commenté à foison, nous allons détailler le rôle des variables que nous définissons.
+
+*  `L[:troop_id]` est assez simple, c'est juste une variable pour avoir rapidement accès à 
 
 
 
