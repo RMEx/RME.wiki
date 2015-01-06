@@ -33,4 +33,24 @@ Ces commandes sont trouvables dans la documentation, dans la section [En Combat]
 *  `L[:last_hp]` est l'indice minimum des variables dans lesquels nous stockeront les points de vie des monstres. (Pour n'avoir à modifier la taille de la jauge que quand un monstre prend un dégat).
 
 ## L'itérateur
+L'itérateur est un label un peu particulier, il s'agit d'une variable qui commence par valoir zéro, et qui s'incrémente à chaque passage dans la boucle. Comme les ennemis dans un groupe sont référencé par un numéro, le premier étant zéro, l'itérateur permet d'attribuer un passage de boucle par ennemi. Par exemple, pour avoir l'identifiant de l'image de fond de la jauge d'un ennemi, il suffit de faire `L[:offset_bg] + iterator`. Pour manipuler l'itérateur, je crées deux évènements communs. Le premier sert à l'initialiser à zéro et s'appelle `[BattleGauge]IteratorToZero`:
 
+![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJB.png)
+
+Son rôle est simple, elle attribue zéro au label `L[:iterator]`. Si j'utilise un évènement commun, c'est parce que je m'en sers plusieurs fois. 
+
+Le second évènement, nommé `[BattleGauge]IteratorIncr` s'occupera d'incrémenter l'itérateur : 
+
+![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJC.png)
+
+Il se contente d'ajouter 1, et d'appliquer un modulo par la taille de l'équipe pour que la boucle ne dépasse jamais le nombre d'ennemi. Par exemple imaginons cet évènement : 
+
+```ruby 
+Evenement_commun("[BattleGauge]IteratorToZero")
+Boucle 
+  # Quelquechose
+  Evenement_commun("[BattleGauge]IteratorIncr")
+Fin_boucle
+```
+
+Le label `L[:iterator]` sera toujours compris entre zéro et le nombre d'ennemi (-1, car on commence à zéro). Cet itérateur nous permettra donc de faire des boucles qui ne se focaliserons que sur les ennemi, étape par étape.
