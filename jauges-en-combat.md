@@ -15,7 +15,7 @@ La première étape de ce tutoriel sera de créer un évènement commun (que nou
 
 ![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJ1.png)
 
-Le code est volontairement commenté à foison :)
+Le code est volontairement commenté à foison, nous allons détailler le rôle des variables que nous définissons.
 
 
 
