@@ -13,7 +13,7 @@ Nous n'utiliserons qu'un seul évènement commun, nommé `BattleGauge` qui appel
 ## Première étape : Initialiser les valeurs
 La première étape de ce tutoriel sera de créer un évènement commun (que nous nommerons `[BattleGauge]Initialize` dont le rôle sera d'initialiser les labels que nous utiliserons. 
 
-![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJ1.png)
+
 
 Le code est volontairement commenté à foison, nous allons détailler le rôle des variables que nous définissons.
 
