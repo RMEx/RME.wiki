@@ -40,6 +40,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      > Petits cas de figure, associés à leurs tutoriels, sur des usages directs de RME
 
      * [Créer des jauges](https://github.com/funkywork/RME/wiki/jauges)
+     * [Créer des jauges en combat](https://github.com/funkywork/RME/wiki/jauges-en-combat)
 
 ###Pour les scripteurs
 Cette partie des ressources concerne surtout les programmeurs désireux d'étendre ou de contribuer au code du projet.
