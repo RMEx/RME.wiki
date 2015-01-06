@@ -64,7 +64,7 @@ Cette partie n'est pas vraiment complexe (même si elle le parait). Concrètemen
 
 On en profite aussi pour préparer les variables propres à chaque monstre qui stockent leurs points de vie. 
 
-Comme l'itérateur est incrémenté via l'évènement commun, il faut lui demander explicitement de sortir de la boucle quand on a parcouru tous les monstres. Soit quand l'itérateur est égal à la taille du groupe - 1.
+Comme l'itérateur est incrémenté via l'évènement commun, il faut lui demander explicitement de sortir de la boucle quand on a parcouru tous les monstres. Soit quand l'itérateur est égal à la taille du groupe - 1. Ou alors il aurait été possible de faire cette condition après l'incrémentation, et là il aurait fallu vérifier que l'itérateur est égal à zéro pour sortir de la boucle.
 
 Donc on peut établir certains axiomes. Dans une boucle qui incrémente l'itérateur, partant de 0 : 
 
@@ -73,3 +73,30 @@ Donc on peut établir certains axiomes. Dans une boucle qui incrémente l'itéra
 *   `V[L[:last_hp] + L[:iterator]]` : Variable contenant les derniers points de vies stockés du monstre parcouru.
 
 ## Boucle générale
+Toutes les phases présentées précédemment concernaient l'initialisation. Maintenant, nous allons créer la boucle principale qui se répétera durant tout le combat. Pour cela on crée un évènement commun `[BattleGauge]GeneralLoop`. Son rôle est assez simple : 
+
+*  On remet l'itérateur à zéro et on boucle sur ce qui suit:
+*  On récupère les points de vie du monstre référencé par l'itérateur 
+*  Si le monstre est mort on va a la fin de la boucle (via une étiquette) et on supprime ses images de jauges
+*  Pour savoir si un monstre a été touché on vérifie que `V[L[:last_hp] + L[:iterator]]` est différent des points de vie que l'on a récupéré. 
+*  Si le monstre a été touché, on calcul son pourcentage de vie restante et on modifie l'image référencée par `L[:offset_fg] + L[:iterator]`.
+*  A la fin on incrémente l'itérateur
+
+Ce qui donne : 
+
+![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJE.png)
+
+Le code a l'air complexe, mais il est en vérité très simple. Chaque étape est assez explicite. 
+
+## Evènement principal 
+Maintenant que nous avons tous les ingrédients nécéssaire, il suffit, simplement de créer un évènement commun `BattleGauge` qui appellera chacun des évènements communs, dans le bon ordre, que nous avons créé et qui lui aura l'activation "en combat" : 
+
+![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJF.png)
+
+Quand tout est bien fait, vous pouvez tester (via la base de données par exemple), un combat avec un groupe de monstre et si vous avez bien respecté la démarche, vous devriez voir des jauges apparaitre et se mettre à jours en combat. Par exemple : 
+
+![example](http://www.biloucorp.com/BCW/Nuki/RME/jaugeCBSIII.gif)
+
+## Conclusion
+Nous avons vu un premier usage des hacks possible avec RME. N'hésitez pas à proposer les vôtres :)
+
