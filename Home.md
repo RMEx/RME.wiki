@@ -39,6 +39,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      > Cette partie propose les fonctionnalités avancées de RME, et donc, par extension, un peu plus complexe
 
      * [Base de données extensibles](https://github.com/funkywork/RME/wiki/Base-de-donn%C3%A9es-extensible)
+       *  [Afficheur de textes, profils et couleurs](https://github.com/funkywork/RME/wiki/afficheur-de-texte)
 
 *    **Etudes de cas**
      > Petits cas de figure, associés à leurs tutoriels, sur des usages directs de RME
