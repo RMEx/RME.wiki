@@ -32,7 +32,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      > Une grande partie de ces composantes n'est pas existante dans l'EventExtender
      *  [Evènements internes aux cartes](https://github.com/funkywork/RME/wiki/Ev%C3%A8nements-relatifs-aux-cartes)
      *  [Déclencheurs personnalisés](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-personnalis%C3%A9s)
-     *  [Déclencheurs en combat](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-en-combat) (court-circuitage)
+     *  [Déclencheurs en combat](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-en-combat)
      *  [Sélecteurs](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
      *  [Micro évènements](https://github.com/funkywork/RME/wiki/Micro-Ev%C3%A8nements) 
 *    **Outillage avancé**
