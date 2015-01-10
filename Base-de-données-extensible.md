@@ -114,3 +114,8 @@ end
 
 #####Connaitre le schéma d'une table
 InGame, il est possible de connaitre le schéma d'une table, sans devoir aller le lire dans l'éditeur de script. En effet, il suffit de faire : `Table.schema`, où Table est le nom de la table. Par exemple, pour notre exemple précédent, il faudrait faire `Table_Louche.schema`. 
+
+## Insertion dans la base de données dynamique
+Les insertions dans la base de données dynamique peuvent être effectués dans l'éditeur de script, ou dans un appel d'évènement. La syntaxe est : `LaTableOuInsererQuelqueChose.insert(ValeurDuChamp1, ValeurDuChamp2, ValeurDuChamp3 etc.)`. Aucun champ ne peut être ommis.
+
+## Fonctionnement de la base de données statique
