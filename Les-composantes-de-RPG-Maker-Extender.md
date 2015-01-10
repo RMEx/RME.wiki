@@ -10,22 +10,36 @@
 Dans le fichier : [/src/SDK.rb] (https://github.com/funkywork/RME/blob/master/src/SDK.rb)
 
 ### RME.Database 
+> Décrit les deux bases de données complémentaires à RPGMaker. Le fichier est situé si haut dans la hiérarchie car certains éléments internes sont décrits grâce à la base de données statique. 
+
 Dans le fichier : [/src/Database.rb] (https://github.com/funkywork/RME/blob/master/src/Database.rb)
 
 ### RME.Internal
+> Décrit les structures de données internes à RME, notamment les tables de la base de données statiques qui servent à la description d'éléments du système.
+
 Dans le fichier : [/src/Internal.rb] (https://github.com/funkywork/RME/blob/master/src/Internal.rb)
 
 ### RME.EvEx
+> L'Event Extender, une collection d'outils pour faciliter l'Event-Making.
+
 Dans le fichier : [/src/EvEx.rb] (https://github.com/funkywork/RME/blob/master/src/EvEx.rb)
 
 ### RME.Commands
+> Commandes Event Extender, soit les commandes utilisant l'Event Extender pour faciliter l'Event Making.
+
 Dans le fichier : [/src/Commands.rb] (https://github.com/funkywork/RME/blob/master/src/Commands.rb)
 
 ### RME.Incubator
+> L'incubateur permet est l'espace où sont écrits les scripts expérimentaux. Les éléments de ce fichiers sont susceptibles de changer en cours de développement.
+
 Dans le fichier : [/src/Incubator.rb] (https://github.com/funkywork/RME/blob/master/src/Incubator.rb)
 
 ### RME.DocGenerator 
+> Ce module sert à générer la documentation décrite dans le fichier Documentation. Il permet de générer une exportation de la documentation en HTML et en Markdown.
+
 Dans le fichier : [/src/DocGenerator.rb] (https://github.com/funkywork/RME/blob/master/src/DocGenerator.rb)
 
 ### RME.Documentation 
+> C'est dans ce module qu'est décrit la documentation, des classes, modules, méthodes mais aussi des commandes de l'Event Extender.
+
 Dans le fichier : [/src/Doc.rb] (https://github.com/funkywork/RME/blob/master/src/Doc.rb)
