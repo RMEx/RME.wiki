@@ -27,3 +27,5 @@ Cette table est dôté d'un champ de type chaine de caractère, correspondant au
 En exécutant votre projet (depuis l'éditeur) les deux couleurs auront étés ajoutés dans la liste des couleurs disponibles.
 
 ### Construction d'un profil
+
+![Un petit gif](http://biloucorp.com/BCW/Nuki/RME/exProfil.gif)
