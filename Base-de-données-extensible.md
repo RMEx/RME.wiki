@@ -55,3 +55,62 @@ end
 ```
 Où la clé primaire serait l'id de la Quête représenté statiquement.
 Chaque champ doit impérativement être typé pour qu'a chaque insertion, il y ait une conversion dans le bon type (si possible).
+
+####A propos de la clé primaire
+La clé primaire correspond à l'index d'un enregistrement. Elle doit donc toujours impérativement être définie (et a l'insertion nous verrons qu'elle doit toujours être unique!)
+
+####Survol des types possibles
+Les types sont une petite coquetterie (mise en place par éthique et moral !) qui permettent plus de fiabilité dans la réalisation d'une base de données. Avant de se lancer dans la création d'une table, il est donc nécéssaire de bien réfléchir à son système de type :)
+
+*    `integer` type qui représente les nombre entiers
+     * _Autre nom_ : `int` `natural` `fixnum`
+
+*    `float` type qui représente les nombre à virgule
+     * _Autre nom_ : `double` `real` `numeric`
+
+*    `string` type qui représente les textes
+     * _Autre nom_ : `text` `raw`
+
+*    `boolean` type qui représente les booléens (true ou false)
+     * _Autre nom_ : `bool` `switch`
+
+*    `poly` type qui une donnée RGSS quelconque (donc un affreux type qui peut prendre n'importe quel type... beurk)
+     * _Autre nom_ : `polymorphic` `script` `rgss`
+
+#####Types issu du RGSS
+Les types du RGSS sont un petit peu particulier, car il stocke juste l'ID d'un élément de la base de données originales et lorsque on les appellent, ils donnent l'objet Ruby s'y réferrant. (C'est un outil pratique pour faire des relations avec la base de données de RM de manière propre)
+
+*    `actor` type qui représente un actor (un héros)
+*    `klass` type qui représente les classes de personnages
+*    `item` type qui représente les objets
+*    `weapon` type qui représente les armes
+*    `armor` type qui représente les armures
+*    `enemy` type qui représente les enemis
+*    `troop` type qui représente les groupes d'ennemis
+*    `state` type qui représente les états
+*    `animation` type qui représente les animations
+*    `tileset` type qui représente les tileset
+*    `mapinfo` type qui représente les infos de map
+*    `map` type qui représente une map
+
+Comme dit dans l'introduction de cette section ces types permettent de faciliter l'accès à des données statique de RPG Maker. Ils ne peuvent pas être utilisés comme des clés primaires.
+
+#####Le type particulier, la Liste
+Il arrive parfois qu'un champ doive être une liste de données, pour ça il existe un constructeur de type qui prend une liste : 
+*    `list :type, :nom` : Il est aussi possible d'imbriquer les listes (de faire des listes de listes de listes d'entiers par exemple), mais pour ceux qui ne veulent pas s'embêter avec de la déduction de type, vous n'avez qu'a utiliser l'__affreux type polymorphe__ :)
+
+#####Un dernier exemple pour la route
+```ruby
+# Une table super cheloue
+class Table_Louche < Static::Table
+	pk integer :id
+	string :name
+	string :nickname
+	boolean :male
+	list :integer, :parents_ids
+	actor :heroes
+end
+```
+
+#####Connaitre le schéma d'une table
+InGame, il est possible de connaitre le schéma d'une table, sans devoir aller le lire dans l'éditeur de script. En effet, il suffit de faire : `Table.schema`, où Table est le nom de la table. Par exemple, pour notre exemple précédent, il faudrait faire `Table_Louche.schema`. 
