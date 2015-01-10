@@ -35,6 +35,10 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      *  [Déclencheurs en combat](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-en-combat) (court-circuitage)
      *  [Sélecteurs](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
      *  [Micro évènements](https://github.com/funkywork/RME/wiki/Micro-Ev%C3%A8nements) 
+*    ** Outillage avancé**
+     > Cette partie propose les fonctionnalités avancées de RME, et donc, par extension, un peu plus complexe
+
+     * [Base de données extensibles](https://github.com/funkywork/RME/wiki/Base-de-donn%C3%A9es-extensible)
 
 *    **Etudes de cas**
      > Petits cas de figure, associés à leurs tutoriels, sur des usages directs de RME
