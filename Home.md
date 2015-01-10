@@ -41,11 +41,11 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      * [Bases de données extensibles](https://github.com/funkywork/RME/wiki/Base-de-donn%C3%A9es-extensible)
        *  [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](https://github.com/funkywork/RME/wiki/afficheur-de-texte)
 
-*    **Etudes de cas**
+*    **Exemples d'utilisation de RME**
      > Petits cas de figure, associés à leurs tutoriels, sur des usages directs de RME
 
-     * [Créer des jauges](https://github.com/funkywork/RME/wiki/jauges)
-     * [Créer des jauges en combat](https://github.com/funkywork/RME/wiki/jauges-en-combat)
+     * [Créer des jauges simples](https://github.com/funkywork/RME/wiki/Exemple-d'utilisation-de-RME-:-Cr%C3%A9er-des-jauges-simples)
+     * [Créer des jauges en combat](https://github.com/funkywork/RME/wiki/Exemple-d'utilisation-de-RME-:-Cr%C3%A9er-des-jauges-en-combat)
 
 ###Pour les scripteurs
 Cette partie des ressources concerne surtout les programmeurs désireux d'étendre ou de contribuer au code du projet.
