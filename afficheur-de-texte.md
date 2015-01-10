@@ -23,3 +23,7 @@ end
 Cette table est dôté d'un champ de type chaine de caractère, correspondant au nom, qui est aussi la clé primaire, et de quatre champs entiers correspondant respectivement aux valeurs de rouge, vert, bleu et à la valeur de transparence (255 étant opaque, 0 étant invisible). Pour ajouter une couleur, il suffit donc de se rendre dans le fichier `Database/tables/IColor.csv` (en ouvrant le fichier, vous devriez voir que des couleurs ont déjà été enregistrées) et d'ajouter une ligne, de cette manière : 
 
 ![Un petit gif](http://biloucorp.com/BCW/Nuki/RME/exColor.gif)
+ 
+En exécutant votre projet (depuis l'éditeur) les deux couleurs auront étés ajoutés dans la liste des couleurs disponibles.
+
+### Construction d'un profile
