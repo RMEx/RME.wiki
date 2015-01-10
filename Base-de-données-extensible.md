@@ -74,7 +74,7 @@ Les types sont une petite coquetterie (mise en place par éthique et moral !) qu
 *    `boolean` type qui représente les booléens (true ou false)
      * _Autre nom_ : `bool` `switch`
 
-*    `poly` type qui une donnée RGSS quelconque (donc un affreux type qui peut prendre n'importe quel type... beurk)
+*    `poly` type qui représente une donnée RGSS/Ruby quelconque (donc un affreux type qui peut prendre n'importe quel type... beurk)
      * _Autre nom_ : `polymorphic` `script` `rgss`
 
 #####Types issu du RGSS
