@@ -130,4 +130,4 @@ Si une table est supprimée, son fichier `csv` est déplacé dans `Database/back
 
 ### Example de création de tables et de champs en image 
 
-![Un gros gif](http://biloucorp.com/BCW/Nuki/RME/exDB.png)
+![Un gros gif](http://biloucorp.com/BCW/Nuki/RME/exDB.gif)
