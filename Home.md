@@ -7,7 +7,7 @@
 ###Pour les utilisateurs
 Cette partie concerne la liste des ressources pour les makers soucieux d'aller plus loin avec RPGMaker VXAce.
 
-####Fondamentaux
+####Manuel d'utilisation
 >Dans cette rubrique se trouve l'intégralité des ressources fondamentales à la bonne compréhension de RME. Ne pas les lire entraînerait beaucoup de difficultés à la compréhension de fonctionnalités plus avancées. Je vous recommande donc une lecture (méticuleuse, de préférence).
 Cependant, les utilisateurs de l'EventExtender y verront de très grandes similitudes avec ce qu'ils connaissent déjà.
 
@@ -35,7 +35,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      *  [Déclencheurs en combat](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-en-combat) (court-circuitage)
      *  [Sélecteurs](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
      *  [Micro évènements](https://github.com/funkywork/RME/wiki/Micro-Ev%C3%A8nements) 
-*    ** Outillage avancé**
+*    **Outillage avancé**
      > Cette partie propose les fonctionnalités avancées de RME, et donc, par extension, un peu plus complexe
 
      * [Base de données extensibles](https://github.com/funkywork/RME/wiki/Base-de-donn%C3%A9es-extensible)
