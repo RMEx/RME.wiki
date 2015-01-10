@@ -25,12 +25,12 @@ Dans le fichier : [/src/Internal.rb] (https://github.com/funkywork/RME/blob/mast
 Dans le fichier : [/src/EvEx.rb] (https://github.com/funkywork/RME/blob/master/src/EvEx.rb)
 
 ### RME.Commands
-> Commandes Event Extender, soit les commandes utilisant l'Event Extender pour faciliter l'Event Making.
+> Les commandes Event Extender, soit les commandes utilisant l'Event Extender pour faciliter l'Event Making.
 
 Dans le fichier : [/src/Commands.rb] (https://github.com/funkywork/RME/blob/master/src/Commands.rb)
 
 ### RME.Incubator
-> L'incubateur permet est l'espace où sont écrits les scripts expérimentaux. Les éléments de ce fichiers sont susceptibles de changer en cours de développement.
+> L'incubateur est l'espace où sont écrits les scripts expérimentaux. Les éléments de ce fichiers sont susceptibles de changer en cours de développement.
 
 Dans le fichier : [/src/Incubator.rb] (https://github.com/funkywork/RME/blob/master/src/Incubator.rb)
 
@@ -40,6 +40,6 @@ Dans le fichier : [/src/Incubator.rb] (https://github.com/funkywork/RME/blob/mas
 Dans le fichier : [/src/DocGenerator.rb] (https://github.com/funkywork/RME/blob/master/src/DocGenerator.rb)
 
 ### RME.Documentation 
-> C'est dans ce module qu'est décrit la documentation, des classes, modules, méthodes mais aussi des commandes de l'Event Extender.
+> C'est dans ce module que sont documentés les classes, modules, méthodes de RME, mais aussi les commandes de l'Event Extender. Cette documentation est ensuite exportée en HTML ainsi qu'en Markdown avec le DocGenerator.
 
 Dans le fichier : [/src/Doc.rb] (https://github.com/funkywork/RME/blob/master/src/Doc.rb)
