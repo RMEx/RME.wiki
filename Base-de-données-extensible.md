@@ -18,4 +18,7 @@ Par exemple, dans la base de données de RPGMaker, voici un exemple de à quoi c
 Et comme vous pouvez le voir, alors que l'on peut ajouter autant d'enregistrement que l'on veut, on ne peut pas altérer la structure d'une table. 
 
 ## Deux types de base de données ajoutées 
+Deux bases de données ont étés ajoutées à RME, la première est un complément de la base de données native, elle permet de décrire des données statiques, qui ne changeront pas en cours de jeu. Et une base de données dynamique, qui elle est vide au lancement du jeu et est remplie en cours de jeu (et sauvegardée lors des sauvegarde). Typiquement, la base de données statique permet de décrire des nouvelles structures de données et la base de données dynamique des inventaires. La procédure de création de table est presque identique pour les deux bases de données.
+
+### Base de données statique
 
