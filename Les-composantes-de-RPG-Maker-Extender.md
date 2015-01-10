@@ -33,11 +33,11 @@ Dans le fichier : [/src/Commands.rb] (https://github.com/funkywork/RME/blob/mast
 Dans le fichier : [/src/Incubator.rb] (https://github.com/funkywork/RME/blob/master/src/Incubator.rb)
 
 ### RME.DocGenerator 
-> Ce module sert à générer la documentation décrite dans le fichier Documentation. Il permet de générer une exportation de la documentation en HTML et en Markdown.
+> Ce module sert à générer la documentation décrite dans **RME.Documentation** (Doc.rb). Il permet de générer une exportation de la documentation en HTML et en Markdown.
 
 Dans le fichier : [/src/DocGenerator.rb] (https://github.com/funkywork/RME/blob/master/src/DocGenerator.rb)
 
 ### RME.Documentation 
-> C'est dans ce module que sont documentés les classes, modules, méthodes de RME, mais aussi les commandes de l'Event Extender. Cette documentation est ensuite exportée en HTML ainsi qu'en Markdown avec le DocGenerator.
+> C'est dans ce module que sont documentés les classes, modules, méthodes de RME, mais aussi les commandes de l'Event Extender. Cette documentation est ensuite exportée en HTML ainsi qu'en Markdown avec **RME.DocGenerator**.
 
 Dans le fichier : [/src/Doc.rb] (https://github.com/funkywork/RME/blob/master/src/Doc.rb)
