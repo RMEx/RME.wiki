@@ -119,3 +119,4 @@ InGame, il est possible de connaitre le schéma d'une table, sans devoir aller l
 Les insertions dans la base de données dynamique peuvent être effectués dans l'éditeur de script, ou dans un appel d'évènement. La syntaxe est : `LaTableOuInsererQuelqueChose.insert(ValeurDuChamp1, ValeurDuChamp2, ValeurDuChamp3 etc.)`. Aucun champ ne peut être ommis.
 
 ## Fonctionnement de la base de données statique
+L'exécution du projet depuis l'éditeur génèrera les fichiers de remplissage de la base de données dans le dossier `Database/tables/` créé à la racine de votre projet. Une table statique est un fichier excel que l'on peut remplir. Chaque ligne correspondant à un nouvel enregistrement. L'exécution en mode tests crée aussi un fichier `Data/StaticDB.rvdata2` qui comprend une version compilée de la base de données statique. De ce fait, lorsque le jeu est fini, en compilant (et cryptant le projet), le répertoire `Database` peut être supprimé.
