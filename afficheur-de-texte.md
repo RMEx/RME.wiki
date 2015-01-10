@@ -26,4 +26,4 @@ Cette table est dôté d'un champ de type chaine de caractère, correspondant au
  
 En exécutant votre projet (depuis l'éditeur) les deux couleurs auront étés ajoutés dans la liste des couleurs disponibles.
 
-### Construction d'un profile
+### Construction d'un profil
