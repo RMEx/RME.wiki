@@ -52,4 +52,5 @@ Cette partie des ressources concerne surtout les programmeurs désireux d'étend
 *    > La documentation des composantes de RME tente d'être exhaustive, cependant, c'est beaucoup de travail, c'est pour ça que lorsque nous implémentons quelque chose de cool, comme les délégate par exemple, nous lui déduirons une page !
 
      [Accès à la documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
+*    [Les composantes de RPG Maker Extender](https://github.com/funkywork/RME/wiki/Les-composantes-de-RPG-Maker-Extender)
 *    [Explication des délégations et des externalisations](https://github.com/funkywork/RME/wiki/Explication-des-d%C3%A9l%C3%A9gations-et-des-externalisations)
