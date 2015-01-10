@@ -131,3 +131,61 @@ Si une table est supprimée, son fichier `csv` est déplacé dans `Database/back
 ### Example de création de tables et de champs en image 
 
 ![Un gros gif](http://biloucorp.com/BCW/Nuki/RME/exDB.gif)
+
+
+###Accès aux champs
+>Pour cette partie, une connaissance des `tableaux`/`hash` est fortemment conseillé ;)
+
+C'est bien mignon de pouvoir faire des insertion, mais si l'on ne peut récupérer des informations d'une table, ça ne sert pas à grand chose : 
+
+#####Nombre d'enregistrement dans une table
+Il est très facile de connaitre le nombre d'enregistrement d'une table, il suffit d'utiliser la méthode `count` sur cette table. Par exemple, pour avoir le nombre de quêtes sauvées : `Quest.count`. 
+
+#####Accéder à un record en particulier
+Pour cela, il suffit de faire : `Table[Sa clé primaire]`. Par exemple, `Quest[1]` renverra l'objet Quest `(1, "Tuer les slimes", "Il faut tuer 10 slimes", 100, 200)`. De même, pour accéder à un champ, il suffit de le faire suivre du champ. Si je veux le nom de la Quête 1, je n'ai qu'a faire `Quest[1].name`.
+
+#####Itération sur une table
+Il est possible d'effectuer une itération sur une table, au moyen de `Table.each{|pk, record| faite ce que vous voulez ici}`, par exemple, pour afficher le nom de toutes les quêtes via leur clé primaire, il suffit de faire : 
+```ruby
+Quest.each do |pk, record|
+	p "#{pk} -> #{record.name}"
+end
+```
+L'itération sur une table fonctionne comme l'itération sur un Hash, ou l'index est la clé primaire du record.
+
+#####Renvoyer tous les records
+Il suffit d'utiliser `Table.all`, par exemple : `Quest.all` renvoi tous les objets quests.
+
+###Cas particuliers dans le mode Dynamique
+Comme il a été dit dans les sections précédentes, la base de données __dynamique__ permet, a contrario de la base de données __statique__ de tenir en compte les changements en cours de jeu. Il est donc possible de modifier les enregistrements. Ajouter/Supprimer/Editer des records. La procédure d'insertion est la même que pour la base de données statique. Mais elle peut être utilisée partout et sauvegarde les changements.
+
+*    `Table.delete(Primary_key)` Supprimera de la table le record correspondant à la clée primaire passée en argument.
+*    `Table.delete_if{|pk, record| prédicat}` Supprimera de la table tous les records correspondant au prédicat passé en argument.
+
+Par exemple, pour supprimer toutes les quêtes (`Game_Quest` cette fois) dont l'or rapporté est superieur à 10 :  
+`Game_Quest.delete_if{|pk, rec| Quest[rec.quest_id].gold > 10}` (Il s'agit d'une requête composée qui va interroger la table statique `Quest`).
+
+Pour la modification des champs, il suffit d'accèder au champ et d'en modifier la valeur. Démonstration : 
+
+`Game_Quest[10].finished = true`, la quête dynamique dont l'ID est 10 aura l'attribut `finished` mis à `true`. Rien de bien compliqué.
+
+###Mapping de la base de données standard
+Histoire de faire profiter de la très agréable syntaxe du système de base de données à toutes les données RM, le script construit des tables (statiques) référentes à la base de données standard de RPG Maker. Elles sont préfixées de `VXACE_` et leur nom est en majuscule : 
+
+*    `VXACE_ACTOR`
+*    `VXACE_CLASS`
+*    `VXACE_SKILL`
+*    `VXACE_ITEM`
+*    `VXACE_WEAPON`
+*    `VXACE_ARMOR`
+*    `VXACE_ENEMY`
+*    `VXACE_TROOP`
+*    `VXACE_STATE`
+*    `VXACE_ANIMATION`
+*    `VXACE_TILESET`
+*    `VXACE_MAP`
+
+Toutes ces tables sont disponnibles et ont peut leur appliquer les mêmes fonctions qu'aux tables statiques. Pour connaitre leur champ, il suffit de se rendre dans la documentation du module `RPG` de RPG Maker VX Ace. Leur type a été inféré intelligemment et donc les données sont typées (y comprit les listes).
+
+####Spécification de la table VXACE_MAP
+Cette table est un peu particulière car elle fusionne les informations de `MapInfo` et `Map`. Il est donc possible d'accéder aux champs des deux structures via un seul record. Par exemple, obtenir les notes d'une carte revient à faire : `VXACE_MAP[ID].note`.
