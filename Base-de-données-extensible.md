@@ -190,5 +190,8 @@ Toutes ces tables sont disponnibles et ont peut leur appliquer les mêmes foncti
 ####Spécification de la table VXACE_MAP
 Cette table est un peu particulière car elle fusionne les informations de `MapInfo` et `Map`. Il est donc possible d'accéder aux champs des deux structures via un seul record. Par exemple, obtenir les notes d'une carte revient à faire : `VXACE_MAP[ID].note`.
 
+### Tables internes
+Il existe des tables internes, dont RME se sert. Par convention, elles commencent par un `i` majuscule. Par exemple `IColor` pour les couleurs enregistrées. Il vaut mieux ne pas les supprimer ! 
+
 ## Conclusion 
 Cet outil est assez compliqué à prendre en main pour un débutant, il est recommandé d'avoir une base en programmation (avec Ruby). Cependant, il peut faciliter la création de systèmes. Nous nous en servons, en interne pour plusieurs choses, comme par exemple l'outil pour afficher du texte à l'écran !
