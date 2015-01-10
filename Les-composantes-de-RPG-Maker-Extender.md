@@ -18,17 +18,17 @@ Dans le fichier : [/src/Database.rb] (https://github.com/funkywork/RME/blob/mast
 Dans le fichier : [/src/Internal.rb] (https://github.com/funkywork/RME/blob/master/src/Internal.rb)
 
 ### RME.EvEx
-> L'Event Extender, une collection d'outils pour faciliter l'Event-Making.
+> L'**Event Extender**, une collection d'outils pour faciliter l'Event-Making.
 
 Dans le fichier : [/src/EvEx.rb] (https://github.com/funkywork/RME/blob/master/src/EvEx.rb)
 
 ### RME.Commands
-> Les commandes Event Extender, soit les commandes utilisant l'Event Extender pour faciliter l'Event Making.
+> Les **commandes Event Extender**, soit les commandes utilisant l'Event Extender pour faciliter l'Event Making.
 
 Dans le fichier : [/src/Commands.rb] (https://github.com/funkywork/RME/blob/master/src/Commands.rb)
 
 ### RME.Incubator
-> L'incubateur est l'espace où sont écrits les scripts expérimentaux. Les éléments de ce fichiers sont susceptibles de changer en cours de développement.
+> L'incubateur est l'espace où sont écrits les **scripts expérimentaux**. Les éléments de ce fichiers sont susceptibles de changer en cours de développement.
 
 Dans le fichier : [/src/Incubator.rb] (https://github.com/funkywork/RME/blob/master/src/Incubator.rb)
 
