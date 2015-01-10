@@ -127,3 +127,7 @@ Si alors qu'une table à déjà été construite, on change sa structure, le nom
 
 ### Suppression d'une table 
 Si une table est supprimée, son fichier `csv` est déplacé dans `Database/backups` lui aussi. On ne perd à priori jamais de table sans le désirer. Vous vider (ou supprimer) ce dossier sans aucun soucis à tout moment. Si la table n'est pas supprimée de l'éditeur de script, un fichier de table (.csv) vierge sera recrée.
+
+### Example de création de tables et de champs en image 
+
+![Un gros gif](http://biloucorp.com/BCW/Nuki/RME/exDB.png)
