@@ -8,4 +8,9 @@ Pour être sur la même longueur d'onde, voici un résumé du vocabulaire que l'
 *   Une **table** est une structure de données dotée de caractéristique
 *   Un **champ** est une caractéristique de tables
 *   Un **enregistrement** est une entrée dans la base de données
+*   Une **clé primaire** est un champ qui sert à l'indexation des enregistrements
 *   Un type est un domaine de restriction d'une table (mais c'est plus optionnel de le savoir;)) 
+
+Par exemple, dans la base de données de RPGMaker, voici un exemple de à quoi correspondent ces mots : 
+
+![bddRM](http://biloucorp.com/BCW/Nuki/RME/db.png)
