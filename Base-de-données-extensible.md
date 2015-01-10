@@ -14,3 +14,8 @@ Pour être sur la même longueur d'onde, voici un résumé du vocabulaire que l'
 Par exemple, dans la base de données de RPGMaker, voici un exemple de à quoi correspondent ces mots : 
 
 ![bddRM](http://biloucorp.com/BCW/Nuki/RME/db.png)
+
+Et comme vous pouvez le voir, alors que l'on peut ajouter autant d'enregistrement que l'on veut, on ne peut pas altérer la structure d'une table. 
+
+## Deux types de base de données ajoutées 
+
