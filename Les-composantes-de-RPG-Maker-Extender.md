@@ -1,6 +1,6 @@
 [Retourner à l'index du Wiki](Home)
 
-**RPG Maker Extender** est une collection cohérente de scripts, compilée avec [**RMEBuilder**](https://github.com/funkywork/RMEBuilder). Voici la description de chacune des composantes :
+**RPG Maker Extender** est une collection cohérente de scripts, compilée avec [**RMEBuilder**](https://github.com/funkywork/RMEBuilder). Voici la description de chacune de ses composantes :
 
 ### RME.SDK 
 > Noyau de RME, il s'agit de la collection d'outils destinée à la construction des autres éléments de RME. C'est la couche la plus abstraite et la moins proche de l'utilisateur.
