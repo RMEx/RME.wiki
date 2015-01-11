@@ -1,9 +1,10 @@
-## Liste des modules de commandes à coder 
+**Liste des modules de commandes à coder**
 *   Commandes de Zones
 
-## Liste des commandes ponctuelles à coder 
+**Liste des commandes ponctuelles à coder**
 
-## Documentation importante à faire 
+**Documentation importante à faire**
 *   FileTools (SDK)
+*   Commandes de manipulation des micros events
 
-## Idées de tutoriels 
+**Idées de tutoriels**
