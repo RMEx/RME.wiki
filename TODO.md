@@ -11,8 +11,7 @@
 
 ---
 
-##Comparatif entre EE4 et RME 
-Et comparatif entre les méthodes de Commands.rb et les commandes documentées
+##Comparatif entre EE4, RME.doc et Commands.rb
 [RME-VS-EE.xls](http://www.biloucorp.com/BCW/Joke/RME-VS-EE.xls) (11/01/2015)
 *   Commandes que RME a en plus
 *   Commandes que l'EE4 a en plus
