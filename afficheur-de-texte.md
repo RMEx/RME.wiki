@@ -43,5 +43,7 @@ class ITextProfile < Static::Table
 end
 ```
 Il suffit de modifier le fichier `Database/tables/ITextProfile.csv`. Comme pour la couleur voici un exemple : 
+
 ![Un petit gif](http://biloucorp.com/BCW/Nuki/RME/exProfil.gif)
+
 N'hésitez pas à créer le plus de profils possibles, notamment pour les dégats, par exemple!
