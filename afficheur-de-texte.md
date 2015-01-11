@@ -27,5 +27,21 @@ Cette table est dôté d'un champ de type chaine de caractère, correspondant au
 En exécutant votre projet (depuis l'éditeur) les deux couleurs auront étés ajoutés dans la liste des couleurs disponibles.
 
 ### Construction d'un profil
+Voyons le schéma des profiles : 
 
+```ruby
+class ITextProfile < Static::Table
+  pk string :name
+  integer :size 
+  string :font 
+  string :color_name 
+  boolean :italic 
+  boolean :bold 
+  boolean :outline 
+  string :outline_color_name 
+  boolean :shadow
+end
+```
+Il suffit de modifier le fichier `Database/tables/ITextProfile.csv`. Comme pour la couleur voici un exemple : 
 ![Un petit gif](http://biloucorp.com/BCW/Nuki/RME/exProfil.gif)
+N'hésitez pas à créer le plus de profils possibles, notamment pour les dégats, par exemple!
