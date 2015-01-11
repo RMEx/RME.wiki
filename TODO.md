@@ -16,3 +16,4 @@
 *   Commandes que l'EE4 a en plus
 *   Commandes qui ont changé de nom / ont été remplacées
 *   Commandes qui n'ont pas été documentées
+*   Commandes documentées avec une faute dans le nom
