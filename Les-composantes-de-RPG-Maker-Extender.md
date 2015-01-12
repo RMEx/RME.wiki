@@ -35,7 +35,7 @@ Dans le fichier : [/src/Incubator.rb] (https://github.com/funkywork/RME/blob/mas
 ### RME.cmdsEE4
 > Il s'agit simplement de la description des commandes de l'Event Extender 4 pour produire un rapport et générer rapidement les fonctionnalités manquantes dans RME, pour offrir, au minimum, toutes les commandes de l'EE4.
 
-Dans le fichier : [/src/Incubator.rb] (https://github.com/funkywork/RME/blob/master/src/EE4Cmds.rb)
+Dans le fichier : [/src/EE4Cmds.rb] (https://github.com/funkywork/RME/blob/master/src/EE4Cmds.rb)
 
 ### RME.DocGenerator 
 > Ce module sert à générer la documentation décrite dans **RME.Documentation**. Il permet de générer une exportation de la documentation en HTML et en Markdown.
