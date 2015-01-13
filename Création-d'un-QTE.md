@@ -1,6 +1,6 @@
-> Les QuickTimeEvent, ou **QTE** consiste à limiter le joueur dans ses actions. Par exemple, un QTE sera l'attente d'une succession de touche dans un bon ordre. RME dispose d'une commande pour faciliter la création de QTE.
+Les QuickTimeEvent, ou **QTE** consiste à limiter le joueur dans ses actions. Par exemple, un QTE sera l'attente d'une succession de touche dans un bon ordre. RME dispose d'une commande pour faciliter la création de QTE.
 
-##### qte(key, time, *strict)
+##### [qte(key, time, *strict)](https://github.com/funkywork/RME/blob/master/doc/command_standard.md#qtekey-time-strict)
 
 > Attend la saisie d'une touche pendant une durée donnée. La commande renvoie true si la touche a été saisie, false sinon.
 
