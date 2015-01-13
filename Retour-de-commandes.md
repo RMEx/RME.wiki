@@ -1,6 +1,3 @@
-[Retourner à l'index du Wiki](Home)
-
-
 Une commande peut être une `Action`, par exemple `picture_show`, qui se contente d'afficher une image, mais peut aussi renvoyer une information. Par exemple `mouse_x`, qui renverra la position `x` de la souris.
 
 ## Une commande peut être liable
