@@ -1,5 +1,3 @@
-[Retourner à l'index du Wiki](Home)
-
 Cette partie présente un usage de la base de données et de deux de ses tables internes (donc définie par RME et pas par un utilisateur). 
 
 ## L'afficheur de textes à l'écran
