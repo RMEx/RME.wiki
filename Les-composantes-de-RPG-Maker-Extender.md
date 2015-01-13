@@ -1,4 +1,4 @@
-RME est composé en plusieurs parties (scripts) compilées avec [RMEBuilder](https://github.com/funkywork/RMEBuilder). 
+Contrairement à l'EventExtender, RME est décomposé en plusieurs parties (scripts) compilées avec [RMEBuilder](https://github.com/funkywork/RMEBuilder). 
 
 Afin de mieux comprendre le rôle de chaque partie (composante) ainsi que leurs relations, voici la description de de toutes les composantes de RME :
 
