@@ -61,3 +61,13 @@ Faire un QTE Infini fonctionne presque exactement de la même manière, sauf qu'
 > Nom|Type|Description  
 --- | --- | ---  
 `*elts`|`ArgsList`|éléments dans lequel piocher un élément aléatoire. Soit pick_random(a, b, c, d...etc.) soit pick_random([a,b,c,d...etc])  
+
+Par exemple : 
+
+![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTED.png)
+
+On génère l'élément de la combinaison à chaque passage dans la boucle.
+
+## Rendu en GIF 
+
+## Touches autorisées 
