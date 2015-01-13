@@ -7,7 +7,7 @@
 
 ##Manuel d'utilisation
 
-**[Introduction](https://github.com/funkywork/RME/wiki/Introduction)**
+**[Introduction](Introduction)**
 
 * Installation avec RMEBuilder
 * Installation manuelle
