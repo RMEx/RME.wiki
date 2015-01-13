@@ -12,10 +12,10 @@ Contrairement à l'EventExtender, RME est un produit issu de la collaboration :
 *    **Grim**: Père de l'EventExtender + développement secondaire
 *    **Nuki**: Chef de projet et développeur principal 
 *    **Raho**: Ecriture du SDK + développement secondaire
+*    **Joke**: Agent de nickelisation biloutative + développement secondaire
 *    **Mspawn**: Développeur secondaire
 *    **Hiino**: Débogage + développement secondaire (GUI)
 *    **Zangther**: Aide ponctuelle (+développement potentiel du RMEPackage)
-*    **Joke**: Aide rédactionnelle + aide ponctuelle (développement de la GUI)
 *    **Zeus81**: Aide inestimable 
 
 Sans oublier la participation plus externe de ParadoxII, Fabien, Siegfried, Ulis, Testament, Ralph, Lidenvice, Syporjojo, Avygeil, Roys, Gaetz, Amalrich Von Monesser, Hellper, Verehn, FalconPilote et tous les membres du groupe Skype ayant aidé de près ou de loin ! Désolé pour les personnes oubliées, n'hésitez pas à nous faire un signe pour étayer cette liste !
