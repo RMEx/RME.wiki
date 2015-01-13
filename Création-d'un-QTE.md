@@ -36,7 +36,7 @@ Cette dernière manière est tout de même peu pratique ! En effet, imaginons qu
 
 ##### random_combination(len, *keys)
 
-> Renvoi une combinaison (tableau itérable) aléatoire de la taille spécifiée en argument, composés des paramètres des touches passées en arguments. (par exemple : random_combination(5, :UP, :DOWN, :LEFT, :RIGH) )
+> Renvoi une combinaison (tableau itérable) aléatoire de la taille spécifiée en argument, composés des paramètres des touches passées en arguments. (par exemple : random_combination(5, :UP, :DOWN, :LEFT, :RIGHT ) )
 
   
 > Nom|Type|Description  
@@ -51,3 +51,13 @@ Il s'agit d'un tableau, [pour ceux qui ne s'en souviennent pas, on peut parcouri
 Concrètement, on génère une combinaison aléatoire que l'on parcourt. Ce qui permet de générer rapidement des QTE à taille variables ! 
 
 ## QTE Infini
+Faire un QTE Infini fonctionne presque exactement de la même manière, sauf qu'il ne faut pas se soucier de l'itérateur. Pour ça on se sert de la commande : 
+
+##### pick_random(*elts)
+
+> Renvoi un élément au hasard du tableau (ou de la liste d'argument)
+
+  
+> Nom|Type|Description  
+--- | --- | ---  
+`*elts`|`ArgsList`|éléments dans lequel piocher un élément aléatoire. Soit pick_random(a, b, c, d...etc.) soit pick_random([a,b,c,d...etc])  
