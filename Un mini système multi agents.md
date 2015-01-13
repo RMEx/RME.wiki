@@ -27,6 +27,24 @@ Appeler Script : invoke_event(33, 1, fresh_event_id, 1, 1)
 Effacer l'évènement
 ```
 
-La commande `fresh_event_id` garantit qu'aucun évènement n'ait le même ID. On place les 6 alliés et les deux tourelles.
+La commande `fresh_event_id` garantit qu'aucun évènement n'ait le même ID. On place les 6 alliés et les deux tourelles. Et la map sur laquelle se trouve mes deux évènements est la map `33`.
 
 ### Comportement des tourelles
+Maintenant nous allons pouvoir programmer le comportement de nos tourelles. Pour cela je me rend sur la map 33 et j'édite le code évènements de la tourelle. D'abord je le met en processus parallèle.  
+Premièrement, il faut trouver un évènement attaquable. Pour ça on se sert du sélecteur `once_event` ([référencé ici](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements#selecteurs-pour-un-seul-%C3%A9v%C3%A8nement)) : 
+
+```ruby
+SV[1] = 
+  once_event{|id| 
+      squares_between(me, id) <= 2 and 
+     (event_name(id) == "allied" or id == 0) 
+  }
+```
+A ce sélecteur, on lui demande typiquement de trouver un évènement à une distance inférieur ou égal à 2 cases (`me`référence "cet évènement, l'évènement courant), et dont le nom est soit "allied" soit son ID est 0 (pour le cas du héros).  
+Ce qui nous donne comme code évènement : 
+
+![ma](http://www.biloucorp.com/BCW/Nuki/RME/MA.png)
+
+Et voila, c'est tout ! A chaque fois qu'un évènement est dans le périmètre de la tour et qu'il s'agit d'un allié ou du héros, un message sera affiché de la console : 
+
+![ma](http://www.biloucorp.com/BCW/Nuki/RME/MA2.gif)
