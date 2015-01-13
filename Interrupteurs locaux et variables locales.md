@@ -1,5 +1,3 @@
-[Retourner à l'index du Wiki](home)
-
 Les interrupteurs locaux ne sont pas une extension de RME, cependant, comme pour les variables et les interrupteurs, ces derniers bénéficient d'une syntaxe allégée. Comme pour l'EventExender, RME est doté de variables locales.
 
 ## Les variables locales
