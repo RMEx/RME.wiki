@@ -1,6 +1,5 @@
-[Retourner à l'index du Wiki](home)
-
 Les ajouts apportés à RPG Maker par RME (les variables locales, les labels et plus d'expressivité sur les interrupteurs locaux) pose un soucis pour les déclencheurs d'évènements.  
+
 En effets, les conditions de déclenchements des évènements sont limités à l'usage de variables et d'interrupteurs. On regrette l'absence de condition `Si script` dans les conditions d'enclenchement des évènements. Pour ce faire, RME dispose d'un mécanisme de définition de condition de déclenchement personnalisé qui permet d'évaluer n'importe quelle expression Ruby valide (et donc vérifier n'importe quelle variables, variables locales, interrupteurs et même n'importe quelle commande RME renvoyant un booléen et provocant un rafraîchissement de carte).
 
 ### Ajouter une condition de déclenchement personnalisé
