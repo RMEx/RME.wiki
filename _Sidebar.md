@@ -15,9 +15,9 @@
 
 **Syntaxe revisitée**
 
-*  [Variables et interrupteurs](Syntaxe revisitée pour les variables et les interrupteurs) 
+*  [Variables et interrupteurs](Variables et interrupteurs) 
 *  [Interrupteurs locaux et variables locales](Interrupteurs locaux et variables locales)
-*  [Labels et labels locaux](https://github.com/funkywork/RME/wiki/Les-labels-et-les-labels-locaux)
+*  [Labels et labels locaux](Labels et labels locaux)
 *  [Affichage dans les messages](https://github.com/funkywork/RME/wiki/Affichage-dans-les-messages)
 
 **Commandes**
