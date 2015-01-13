@@ -46,3 +46,8 @@ Cette dernière manière est tout de même peu pratique ! En effet, imaginons qu
 
 Il s'agit d'un tableau, [pour ceux qui ne s'en souviennent pas, on peut parcourir des tableaux dans RME](https://github.com/funkywork/RME/wiki/Retour-de-commandes#acc%C3%A9der-%C3%A0-un-%C3%A9l%C3%A9ment-dun-tableau). Concrètement, il suffit de générer une combinaison, dans une variable par exemple, et de parcourir cette combinaison en affichant l'image correspondante. Démonstration : 
 
+![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEC.png)
+
+Concrètement, on génère une combinaison aléatoire que l'on parcourt. Ce qui permet de générer rapidement des QTE à taille variables ! 
+
+## QTE Infini
