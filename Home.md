@@ -17,15 +17,15 @@ Cette partie concerne la liste des ressources pour les makers soucieux d'aller p
 >Dans cette rubrique se trouve l'intégralité des ressources fondamentales à la bonne compréhension de RME. Ne pas les lire entraînerait beaucoup de difficultés à la compréhension de fonctionnalités plus avancées. Je vous recommande donc une lecture (méticuleuse, de préférence).
 Cependant, les utilisateurs de l'EventExtender y verront de très grandes similitudes avec ce qu'ils connaissent déjà.
 
-*    **[Introduction](https://github.com/funkywork/RME/wiki/Introduction)**
+*    **[Introduction](Introduction)**
      * Installation avec RMEBuilder
      * Installation manuelle
      * Démarrer avec un projet pré-RMEizé
 *    **Syntaxe revisitée**
-     *  [Variables et interrupteurs](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs) 
-     *  [Interrupteurs locaux et variables locales](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-interrupteurs-locaux-ajout-des-variables-locales)
-     *  [Labels et labels locaux](https://github.com/funkywork/RME/wiki/Les-labels-et-les-labels-locaux)
-     *  [Affichage dans les messages](https://github.com/funkywork/RME/wiki/Affichage-dans-les-messages)
+     *  [Variables et interrupteurs](Variables-et-interrupteurs) 
+     *  [Interrupteurs locaux et variables locales](Interrupteurs-locaux-ajout-des-variables-locales)
+     *  [Labels et labels locaux](Labels-et-labels-locaux)
+     *  <Affichage-dans-les-messages>
 
 *    **Commandes**
      > Cette partie est probablement le cœur de RME, il est réellement conseillé de survoler, au moins une fois, toutes les commandes disponibles dans RME, pour savoir laquelle utiliser dans quel contexte.
