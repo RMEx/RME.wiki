@@ -1,5 +1,3 @@
-[Retourner à l'index du Wiki](Home)
-
 Le principe des commandes est sans aucun doute une des plus grosses partie de ce document de référence. C'est grâce aux commandes que le maker peut s'affranchir de beaucoup de contraintes de RPG Maker.
 
 ## Qu'est ce qu'une commande ?
