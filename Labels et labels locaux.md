@@ -1,5 +1,3 @@
-[Retourner à l'index du Wiki](home)
-
 Les labels et les labels locaux **fonctionnent exactement** comme les variables et les variables locales à la différence que leur identifiant (l'identifiant de variable dans le cas des labels locaux) sont référencés par des symboles (un mot commençant par `:`, par exemple `:truc`, `:chevre`, `:point_de_vie`) et non par des nombres. 
 
 ## Syntaxe 
