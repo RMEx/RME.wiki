@@ -1,4 +1,4 @@
-RME est une collection cohérente de scripts, compilée avec [RMEBuilder](https://github.com/funkywork/RMEBuilder). 
+RME est une composition cohérente de scripts, compilée avec [RMEBuilder](https://github.com/funkywork/RMEBuilder). 
 
 Afin de mieux comprendre le rôle de chaque script (composantes) ainsi que leurs relations, voici la description de de toutes les composantes de RME :
 
