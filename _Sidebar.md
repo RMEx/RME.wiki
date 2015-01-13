@@ -1,5 +1,5 @@
 #RPG Maker Extender
-##[Home](Home)
+[Home](Home) |
 [Documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)  
 [Contribuer au projet](Contribuer-au-projet)
 
