@@ -12,7 +12,7 @@ Contrairement à l'EventExtender, RME est un produit issu de la collaboration :
 *    **Grim**: Père de l'EventExtender + développement secondaire
 *    **Nuki**: Chef de projet et développeur principal 
 *    **Raho**: Ecriture du SDK + développement secondaire
-*    **Joke**: Bilouteries + développement secondaire
+*    **Joke**: Bilou-mastering + développement secondaire
 *    **Mspawn**: Développeur secondaire
 *    **Hiino**: Débogage + développement secondaire (GUI)
 *    **Zangther**: Aide ponctuelle (+développement potentiel du RMEPackage)
