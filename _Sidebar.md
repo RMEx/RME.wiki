@@ -38,12 +38,16 @@
 * [Bases de données extensibles](https://github.com/funkywork/RME/wiki/Base-de-donn%C3%A9es-extensible)
  *  [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](https://github.com/funkywork/RME/wiki/afficheur-de-texte)
 
+---  
+
 **Exemples d'utilisation de RME**
 
 * [Créer des jauges simples](https://github.com/funkywork/RME/wiki/Exemple-d'utilisation-de-RME-:-Cr%C3%A9er-des-jauges-simples)
 * [Créer des jauges en combat](https://github.com/funkywork/RME/wiki/Exemple-d'utilisation-de-RME-:-Cr%C3%A9er-des-jauges-en-combat)
 * [Créer un QuickTime Event facilement](https://github.com/funkywork/RME/wiki/Cr%C3%A9ation-d'un-QTE)
 * [Un mini système multi-agent](https://github.com/funkywork/RME/wiki/Un-mini-syst%C3%A8me-multi-agents)
+
+---  
 
 **Pour les scripteurs**
 
