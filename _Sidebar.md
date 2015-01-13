@@ -1,7 +1,7 @@
 #Wiki RME
 
-**[Home](https://github.com/funkywork/RME/wiki)**
-
+##[Home](https://github.com/funkywork/RME/wiki)
+##[Documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
 ##Manuel d'utilisation
 
 **Introduction**
@@ -48,4 +48,3 @@
 
 * [Les composantes de RPG Maker Extender](https://github.com/funkywork/RME/wiki/Les-composantes-de-RPG-Maker-Extender)
 * [Explication des délégations et des externalisations](https://github.com/funkywork/RME/wiki/Explication-des-d%C3%A9l%C3%A9gations-et-des-externalisations)
-* [Accès à la documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
