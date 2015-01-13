@@ -31,3 +31,15 @@ Concrètement, on affiche une image (qui correspond au caractères à afficher, 
 Il faudrait évidemment effacer l'image 1 une fois que le QTE est fini. 
 
 ## Génération de combinaison
+Cette dernière manière est tout de même peu pratique ! En effet, imaginons que nous ayons 250 actions dans notre QTE ! Nous allons voir une autre commande très pratique : 
+
+
+##### random_combination(len, *keys)
+
+> Renvoi une combinaison (tableau itérable) aléatoire de la taille spécifiée en argument, composés des paramètres des touches passées en arguments. (par exemple : random_combination(5, :UP, :DOWN, :LEFT, :RIGH) )
+
+  
+> Nom|Type|Description  
+--- | --- | ---  
+`len`|`Fixnum`|Args description  
+`*keys`|`Argslist`|Liste des touches pouvant constituer la combinaison  
