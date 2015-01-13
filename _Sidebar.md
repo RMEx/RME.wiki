@@ -1,9 +1,7 @@
-#RPG Maker Extender
+##RPG Maker Extender
 
 **[Home](https://github.com/funkywork/RME/wiki)**
 
-## Ressources
-###Pour les utilisateurs
 ####Manuel d'utilisation
 
 *    **[Introduction](https://github.com/funkywork/RME/wiki/Introduction)**
