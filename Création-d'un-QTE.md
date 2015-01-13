@@ -75,3 +75,5 @@ Voici un petit rendu (trop lourd) des deux derniers exercices :
 ![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEE.gif)
 
 ## Touches autorisées 
+
+Toutes les touches décrites [ici](https://github.com/funkywork/RME/blob/master/doc/Devices__Keyboard.md#deviceskeyboard) sont autorisées. Cependant, je conseil de n'utiliser que celle de RPGMaker (c'est à dire :A, :C, :B, :UP, :DOWN, :LEFT, :RIGHT, :X, :Y, :Z, :L, :R ) car ce sont des touches pouvant être paramétrer par l'utilisateur.
