@@ -1,6 +1,6 @@
-RME est une composition cohérente de scripts, compilée avec [RMEBuilder](https://github.com/funkywork/RMEBuilder). 
+RME est composé en plusieurs parties (scripts) compilées avec [RMEBuilder](https://github.com/funkywork/RMEBuilder). 
 
-Afin de mieux comprendre le rôle de chaque script (composantes) ainsi que leurs relations, voici la description de de toutes les composantes de RME :
+Afin de mieux comprendre le rôle de chaque partie (composantes) ainsi que leurs relations, voici la description de de toutes les composantes de RME :
 
 ### RME.SDK 
 > Noyau de RME, il s'agit de la collection d'outils destinée à la construction des autres éléments de RME. C'est la couche la plus abstraite et la moins proche de l'utilisateur.
