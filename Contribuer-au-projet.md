@@ -15,7 +15,7 @@ Cette forme n'est pas "obligatoire", mais est conseillé pour minimiser les pert
 *   Une demande de features
     > Si vous estimez qu'il manque une fonction, un outil, vous pouvez créer une issue pour en parler.
 
-## Contribuer en tant que programmeur
+# Contribuer en tant que programmeur
 Vous pouvez évidemment corriger des bogues, en soumettant des "pull requests". Vous pouvez aussi construire vos propres fonctionnalités et les soumettre. 
 
 *   Toute commande ajoutée doit respecter la logique du module Commande
