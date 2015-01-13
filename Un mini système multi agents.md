@@ -1,5 +1,3 @@
-[Retourner à l'index du Wiki](Home)
-
 Ce tutoriel m'a été +- demandé par Ibiky avec l'Event-Extender 4. Voici une suggestion avec RME, l'énoncée à tout de même été simplifiée. 
 
 ## Présentation 
