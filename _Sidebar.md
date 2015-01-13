@@ -1,8 +1,8 @@
-##RPG Maker Extender
+#RPG Maker Extender
 
 **[Home](https://github.com/funkywork/RME/wiki)**
 
-####Manuel d'utilisation
+##Manuel d'utilisation
 
 *    **[Introduction](https://github.com/funkywork/RME/wiki/Introduction)**
      * Installation avec RMEBuilder
@@ -38,7 +38,7 @@
      * [Créer un QuickTime Event facilement](https://github.com/funkywork/RME/wiki/Cr%C3%A9ation-d'un-QTE)
      * [Un mini système multi-agent](https://github.com/funkywork/RME/wiki/Un-mini-syst%C3%A8me-multi-agents)
 
-###Pour les scripteurs
+##Pour les scripteurs
 *    [Les composantes de RPG Maker Extender](https://github.com/funkywork/RME/wiki/Les-composantes-de-RPG-Maker-Extender)
 *    [Explication des délégations et des externalisations](https://github.com/funkywork/RME/wiki/Explication-des-d%C3%A9l%C3%A9gations-et-des-externalisations)
 
