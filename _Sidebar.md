@@ -3,7 +3,7 @@
 [Home](Home) |
 [Documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
 
-[Contribuer au projet](Contribuer au projet)
+[Contribuer au projet](Contribuer-au-projet)
 
 ##Manuel d'utilisation
 
@@ -15,30 +15,30 @@
 
 **Syntaxe revisitée**
 
-*  [Variables et interrupteurs](Variables et interrupteurs) 
-*  [Interrupteurs locaux et variables locales](Interrupteurs locaux et variables locales)
-*  [Labels et labels locaux](Labels et labels locaux)
-*  [Affichage dans les messages](https://github.com/funkywork/RME/wiki/Affichage-dans-les-messages)
+*  [Variables et interrupteurs](Variables-et-interrupteurs) 
+*  [Interrupteurs locaux et variables locales](Interrupteurs-locaux-et-variables locales)
+*  [Labels et labels locaux](Labels-et-labels-locaux)
+*  [Affichage dans les messages](Affichage-dans-les-messages)
 
 **Commandes**
 
-*  [Principe des commandes](https://github.com/funkywork/RME/wiki/Principe-des-commandes)
- * [Valeur de retour des commandes](https://github.com/funkywork/RME/wiki/Retour-de-commandes)
+*  [Principe des commandes](Principe-des-commandes)
+ * [Valeur de retour des commandes](Retour-de-commandes)
 *  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
 *  [Comparatif RME - EventExtender4](https://github.com/funkywork/RME/blob/master/ee4_report.tsv)
 
 **Evènements enrichis**
 
-*  [Evènements internes aux cartes](https://github.com/funkywork/RME/wiki/Ev%C3%A8nements-relatifs-aux-cartes)
-*  [Déclencheurs personnalisés](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-personnalis%C3%A9s)
-*  [Déclencheurs en combat](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-en-combat)
-*  [Sélecteurs](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
-*  [Micro évènements](https://github.com/funkywork/RME/wiki/Micro-Ev%C3%A8nements) 
+*  [Evènements internes aux cartes](Evènements-relatifs-aux-cartes)
+*  [Déclencheurs personnalisés](Déclencheurs-personnalisés)
+*  [Déclencheurs en combat](Déclencheurs-en-combat)
+*  [Sélecteurs d'évènements](Selecteurs-d'évènements)
+*  [Micro Evènements](Micro-Evènements) 
 
 **Outillage avancé**
 
-* [Bases de données extensibles](https://github.com/funkywork/RME/wiki/Base-de-donn%C3%A9es-extensible)
- *  [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](https://github.com/funkywork/RME/wiki/afficheur-de-texte)
+* [Bases de données extensibles](Base-de-données-extensible)
+ *  [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](afficheur-de-texte)
 
 ---  
 
