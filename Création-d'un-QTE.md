@@ -13,3 +13,8 @@
 `time`|`Fixnum`|Durée  
 `*strict`|`Boolean`|Difficulté, si elle vaut true, aucune erreur admise, sinon erreur admises. Par défaut vaut true  
 
+Concrètement, lorsque cette commande est appelée, on attendra la saisie de la touche dans le temps impartit. Par exemple : 
+
+![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEA.png)
+
+Au déclenchement de l'évènement, attendra 60 frames. Si avant les 60 frames, le joueur appuie sur une autre touche que la touche `:A` (par défaut : `shift`), l'évènement affichera "Vous avez perdu". Si le temps est écoulé avant que le joueur ait pu appuyer sur la touche `:A`, l'évènement affichera aussi "Vous avez perdu", par contre, si le joueur appuie sur la bonne touche avant le temps impartit, l'évènement affichera "vous avez gagné".
