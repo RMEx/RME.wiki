@@ -70,4 +70,8 @@ On génère l'élément de la combinaison à chaque passage dans la boucle.
 
 ## Rendu en GIF 
 
+Voici un petit rendu (trop lourd) des deux derniers exercices : 
+
+![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEE.gif)
+
 ## Touches autorisées 
