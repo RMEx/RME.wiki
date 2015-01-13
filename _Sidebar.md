@@ -1,11 +1,11 @@
-#RPG Maker Extender
+#Wiki RME
 
 **[Home](https://github.com/funkywork/RME/wiki)**
 
 ##Manuel d'utilisation
 
-**[Introduction](https://github.com/funkywork/RME/wiki/Introduction)**
-
+**Introduction**
+* [Non-mais-qu'est-ce-que-pourquoi ?](https://github.com/funkywork/RME/wiki/Introduction)
 * Installation avec RMEBuilder
 * Installation manuelle
 * Démarrer avec un projet pré-RMEizé
