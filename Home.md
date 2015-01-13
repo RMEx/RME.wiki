@@ -26,7 +26,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
 *    **Syntaxe revisitée**
 
      *  [Variables et interrupteurs](Variables-et-interrupteurs) 
-     *  [Interrupteurs locaux et variables locales](Interrupteurs-locaux-ajout-des-variables-locales)
+     *  [Interrupteurs locaux et variables locales](Interrupteurs-locaux-et-variables-locales)
      *  [Labels et labels locaux](Labels-et-labels-locaux)
      *  [Affichage dans les messages](Affichage-dans-les-messages)
 
