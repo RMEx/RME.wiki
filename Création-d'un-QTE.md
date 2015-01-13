@@ -18,3 +18,7 @@ Concrètement, lorsque cette commande est appelée, on attendra la saisie de la 
 ![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEA.png)
 
 Au déclenchement de l'évènement, attendra 60 frames. Si avant les 60 frames, le joueur appuie sur une autre touche que la touche `:A` (par défaut : `shift`), l'évènement affichera "Vous avez perdu". Si le temps est écoulé avant que le joueur ait pu appuyer sur la touche `:A`, l'évènement affichera aussi "Vous avez perdu", par contre, si le joueur appuie sur la bonne touche avant le temps impartit, l'évènement affichera "vous avez gagné".
+
+Si l'attribut `strict` avait été mit à `false`, le joueur aurait eu le droit de faire des fautes durant le temps impartit. Cependant, je préfère les QTE's où l'on a pas droit à l'erreur !
+
+## Example avec affichage d'image
