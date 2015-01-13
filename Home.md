@@ -64,6 +64,6 @@ Cette partie des ressources concerne surtout les programmeurs désireux d'étend
 *    [Les composantes de RPG Maker Extender](https://github.com/funkywork/RME/wiki/Les-composantes-de-RPG-Maker-Extender)
 *    [Explication des délégations et des externalisations](https://github.com/funkywork/RME/wiki/Explication-des-d%C3%A9l%C3%A9gations-et-des-externalisations)
 
-###[Contribuer au projet](https://github.com/funkywork/RME/wiki/Contribuer-au-projet)
+##[Contribuer au projet](https://github.com/funkywork/RME/wiki/Contribuer-au-projet)
 
 Il existe plusieurs manière de contribuer. Elles sont toutes les bienvenues. N'ayez surtout pas peur de le faire si le projet vous intéresse.
