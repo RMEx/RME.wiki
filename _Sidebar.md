@@ -5,7 +5,7 @@
 ##Manuel d'utilisation
 
 **Introduction**
-* [Non-mais-qu'est-ce-que-pourquoi ?](https://github.com/funkywork/RME/wiki/Introduction)
+* [Qu'est-ce-que-pourquoi ?](https://github.com/funkywork/RME/wiki/Introduction)
 * Installation avec RMEBuilder
 * Installation manuelle
 * Démarrer avec un projet pré-RMEizé
