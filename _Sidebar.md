@@ -36,7 +36,7 @@
 **Outillage avancé**
 
 * [Bases de données extensibles](Base-de-données-extensible)
- *  [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](Définitions de profils et couleurs pour l'afficheur de textes à l'écran)
+ *  [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](Définitions-de-profils-et couleurs-pour-l'afficheur-de-textes-à-l'écran)
 
 ---  
 
