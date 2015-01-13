@@ -10,6 +10,7 @@
 * Installation avec RMEBuilder
 * Installation manuelle
 * Démarrer avec un projet pré-RMEizé
+* [Contribuer au projet](https://github.com/funkywork/RME/wiki/Contribuer-au-projet)
 
 **Syntaxe revisitée**
 
