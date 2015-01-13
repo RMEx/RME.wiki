@@ -1,5 +1,3 @@
-[Retourner à l'index du Wiki](Home)
-
 Dans ce tutoriel, nous allons voir étape par étape comment personnaliser le système de combat de base de RPG Maker VXAce, au moyen des évènements de combats, [les court-circuits](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-en-combat). Nous avions vu dans la [section juste au dessus](https://github.com/funkywork/RME/wiki/jauges) comment créer une jauge, nous allons mettre en pratique ce que nous avons étudié dans l'ajout des jauges en combat.
 
 ## Première difficulté
