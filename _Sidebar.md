@@ -29,7 +29,7 @@
 
 **Evènements enrichis**
 
-*  [Evènements internes aux cartes](Evènements-relatifs-aux-cartes)
+*  [Evènements relatifs aux cartes](Evènements-relatifs-aux-cartes)
 *  [Déclencheurs personnalisés](Déclencheurs-personnalisés)
 *  [Déclencheurs en combat](Déclencheurs-en-combat)
 *  [Sélecteurs d'évènements](Selecteurs-d'évènements)
