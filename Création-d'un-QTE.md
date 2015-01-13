@@ -22,3 +22,12 @@ Au déclenchement de l'évènement, attendra 60 frames. Si avant les 60 frames, 
 Si l'attribut `strict` avait été mit à `false`, le joueur aurait eu le droit de faire des fautes durant le temps impartit. Cependant, je préfère les QTE's où l'on a pas droit à l'erreur !
 
 ## Example avec affichage d'image
+Voici un example de QTE avec affichage d'image : 
+
+![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEB.png)
+
+Concrètement, on affiche une image (qui correspond au caractères à afficher, moi ici, je n'utilise que des flèches). On le fait se déplacer (je fais un zoom) de la durée du QTE, et ensuite on vérifie le QTE, et on répète cette opération pour tous les éléments de la combinaison à vérifier. J'utilise des étiquettes pour ne dire qu'une fois si on a échoué ou non. (Ce QTE est très dur car je n'ai mis que 20 frames de délai !)
+
+Il faudrait évidemment effacer l'image 1 une fois que le QTE est fini. 
+
+## Génération de combinaison
