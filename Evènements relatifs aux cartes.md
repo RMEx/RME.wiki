@@ -9,6 +9,7 @@ end
 ```
 
 Au chargement de la carte 1, toutes les commandes présentes entre `do` et `end` seront exécutées.  Vous pouvez placer autant de onload que vous le désirez.   
+
 Admettons que je désire, pour la map2, charger le panorama de la map2 et afficher un effet de lumière au chargement de cette dernière, mais aussi, par exemple, qu'en arrivant sur la map3, vous désireriez attribuer à la variable 19, la valeur 27: 
 ```ruby
 map_onload(2) do 
