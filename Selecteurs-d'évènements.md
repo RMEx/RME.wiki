@@ -46,3 +46,7 @@ V[1] = events{ |id|
    and (id%2 != 0)
 }.not(0)
 ```
+
+### Selecteurs simple
+Il existe deux sélecteurs qui renvoient un seul évènement trouvé dans la liste des évènements. Il s'agit de 
+`once_events{|id| generateur}` qui renverra le premier ID d'évènement correspondant au générateur et `once_random_event{|id| generateur}` qui renverra un ID aléatoire d'un évènement correspondant au générateur. Pour les deux commandes, si aucun évènement ne correspond au sélecteur, elles renvoient `nil`.
