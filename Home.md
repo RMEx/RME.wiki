@@ -53,7 +53,7 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
      > Cette partie propose les fonctionnalités avancées de RME, et donc, par extension, un peu plus complexe
 
      * [Bases de données extensibles](Base-de-données-extensible)
-       *  [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](Définitions-de-profils-et couleurs-pour-l'afficheur-de-textes-à-l'écran)
+       *  [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](Définitions-de-profils-et-couleurs-pour-l'afficheur-de-textes-à-l'écran)
 
 *    **Exemples d'utilisation de RME**
 
