@@ -1,5 +1,11 @@
-# RPGMaker Extender
-> Attention, RME n'est pas encore sorti en version beta. Tout ce qui est lisible ici est susceptible de changer dans les jours, semaines à venir.
+#RPG Maker Extender
+
+**RME** est le successeur de l'**[Event Extender](http://funkywork.github.io/EE)**.
+Il propose une collection d'outil pour favoriser la personnalisation d'un projet RPG Maker.
+Il est le fruit du travail de plusieurs personnes et toute contribution est la bienvenue.
+
+
+> Attention, RME n'est pas encore sorti en version beta. Tout ce qui est disponible ici est susceptible de changer dans les jours, semaines à venir.
 
 
 ## Ressources
