@@ -18,7 +18,7 @@ de choisir la manière de récupérer la taille.
 Comme pour la taille, il est possible d'accéder à un indice en particulier. Soit en utilisant la commande `get(tableau, n)` qui renvoi la `n-ième` valeur du tableau (n'oublions pas que le tableau commence à 0, la première est donc 0), soit la méthode ruby : `tableau[n]`.
 
 ### Récapitulatif
-Voici par exemple une commande qui renvoie un tableau :+1: 
+Si on prend par exemple une commande qui renvoie un tableau :
 
 **[actor_armors(id)](https://github.com/funkywork/RME/blob/master/doc/command_actors.md#actor_armorsid)**
 > renvoie le tableau des ID's des armures équipées du héros référencé par son ID  
@@ -26,6 +26,7 @@ Voici par exemple une commande qui renvoie un tableau :+1:
 > Nom|Type|Description  
 --- | --- | ---  
 `id`|`Fixnum`|ID de l'acteur 
+
 
 La ligne suivante renverra donc le tableau contenant les ID de toutes les armures équipées par le héros 1 :
 * `SV[1] = actor_armors(1)` 
