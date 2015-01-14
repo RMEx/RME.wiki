@@ -45,3 +45,6 @@ Il suffit de modifier le fichier `Database/tables/ITextProfile.csv`. Comme pour 
 ![Un petit gif](http://biloucorp.com/BCW/Nuki/RME/exProfil.gif)
 
 N'hésitez pas à créer le plus de profils possibles, notamment pour les dégats, par exemple!
+
+## Suppression des couleurs et des profils par défaut
+Si jamais vous auriez supprimé par inadvertance des éléments par défaut, vous pouvez déplacer les tables concernés dans `Database/backups` et relancer le jeu. Les tables seront reconstruites avec les éléments par défaut, et vous pourrez copier/coller les éléments ajoutés depuis le backup.
