@@ -27,16 +27,16 @@ Si on prend par exemple une commande qui renvoie un tableau :
 --- | --- | ---  
 `id`|`Fixnum`|ID de l'acteur 
 
-Et que l'on décide de stocker le tableau renvoyé par actor_armors(1) dans la variable locale SV[1] :
+Et que l'on décide de stocker le tableau renvoyé par `actor_armors(1)` dans la variable locale SV[1] :
 * `SV[1] = actor_armors(1)` 
 
-Voici alors quatre manières équivalentes de retourner la taille de ce tableau :
+Voici alors quatre manières équivalentes de retourner la taille du tableau :
 * `SV[1].length`
 * `length(SV[1])`
 * `length(actor_armors(1))`
 * `actor_armors(1).length`
 
-Et voici quatre manières équivalentes de retourner l'ID de la première armure équipée :
+Et voici quatre manières équivalentes de retourner le premier élément du tableau :
 * `SV[1][0]`
 * `get(SV[1], 0)`
 * `actor_armors(1)[0]`
