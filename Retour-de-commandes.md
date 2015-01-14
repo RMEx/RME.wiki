@@ -1,4 +1,5 @@
-Une commande peut être une `Action`, par exemple `picture_show`, qui se contente d'afficher une image, mais peut aussi renvoyer une information. Par exemple `mouse_x`, qui renverra la position `x` de la souris.
+Une commande peut être une **action**, par exemple `picture_show`, qui se contente d'afficher une image.
+Mais une commande peut aussi renvoyer une **information**, par exemple `mouse_x`, qui renverra la position x de la souris.
 
 ## Une commande peut être liable
 Il existe plusieurs types de retour de commande. La plupart des commandes renvoyant des informations, les renvoies sous forme d'entier. Elles peuvent donc être liées à une variable. Par exemple : `V[1] = mouse_x`. Les commandes renvoyant `true` ou `false` peuvent être associés à un des interrupteurs. (`true` correspondant à l'interrupteur activé, `false` à l'interrupteur désactivé).  
