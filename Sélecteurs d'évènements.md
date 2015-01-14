@@ -49,7 +49,6 @@ En général, il arrive que les sélecteurs deviennent gros, je n'hésite donc p
 # sur le même axe vertical que le héros et dont 
 # l'identifiant est impair
 V[1] = events{ |id|
-   (event_y(id) == player_y) 
-   and (id%2 != 0)
+   (event_y(id) == player_y) and (id%2 != 0)
 }.not(0)
 ```
