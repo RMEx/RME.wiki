@@ -17,7 +17,7 @@ de choisir la manière de récupérer la taille.
 #### Accéder à un élément d'un tableau 
 Comme pour la taille, il est possible d'accéder à un indice en particulier. Soit en utilisant la commande `get(tableau, n)` qui renvoi la `n-ième` valeur du tableau (n'oublions pas que le tableau commence à 0, la première est donc 0), soit la méthode ruby : `tableau[n]`.
 
-### Récapitulatif
+#### Récapitulatif
 Si on prend par exemple une commande qui renvoie un tableau :
 
 **[actor_armors(id)](https://github.com/funkywork/RME/blob/master/doc/command_actors.md#actor_armorsid)**
@@ -27,11 +27,10 @@ Si on prend par exemple une commande qui renvoie un tableau :
 --- | --- | ---  
 `id`|`Fixnum`|ID de l'acteur 
 
-
-La ligne suivante renverra donc le tableau contenant les ID de toutes les armures équipées par le héros 1 :
+Et que l'on décide de stocker le tableau renvoyé par actor_armors(1) dans la variable locale SV[1] :
 * `SV[1] = actor_armors(1)` 
 
-Voici donc quatre manières équivalentes de retourner la taille de ce tableau (donc, le nombre d'armures équipées par le héros)
+Voici alors quatre manières équivalentes de retourner la taille de ce tableau :
 * `SV[1].length`
 * `length(SV[1])`
 * `length(actor_armors(1))`
@@ -43,7 +42,7 @@ Et voici quatre manières équivalentes de retourner l'ID de la première armure
 * `actor_armors(1)[0]`
 * `get(actor_armors(1), 0)`
 
-### Exemple concret 
+#### Exemple concret 
 Imaginons que nous voudrions que le héros 1 dise toutes les armures qui lui sont équipées, voici le code évènement :
 
  ![Image de l'évènement](http://www.biloucorp.com/BCW/Nuki/RME/iterateur.png)
