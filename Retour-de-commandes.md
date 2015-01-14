@@ -15,12 +15,34 @@ Il existe deux manière de renvoyer la taille d'un tableau. La première est via
 de choisir la manière de récupérer la taille. 
 
 #### Accéder à un élément d'un tableau 
-Comme pour la taille, il est possible d'accéder à un indice en particulier. Soit en utilisant la commande `get(tableau, n)` qui renvoi la `n-ième` valeur du tableau (n'oublions pas que le tableau commence à 0, la première est donc 0), soit la méthode ruby : `tableau[n]`. Par exemple, imaginons la commande `actor_armors(ID)` renvoi la liste des armes équipées par le héros référencé par son ID : `SV[1] = actor_armors(1)` renverra dans 
-la variable locale 1 toutes les armes du héros 1, voici quelques égalités : 
-*    `SV[1].length` = `length(SV[1])` = `length(actor_armors(1))` = `actor_armors(1).length`
-*    `SV[1][0]` = `get(SV[1], 0)` = `actor_armors(1)[0]` = `get(actor_armors(1), 0)`
+Comme pour la taille, il est possible d'accéder à un indice en particulier. Soit en utilisant la commande `get(tableau, n)` qui renvoi la `n-ième` valeur du tableau (n'oublions pas que le tableau commence à 0, la première est donc 0), soit la méthode ruby : `tableau[n]`.
 
-#### Exemple concret 
+### Récapitulatif
+Voici par exemple une commande qui renvoie un tableau :+1: 
+
+**[actor_armors(id)](https://github.com/funkywork/RME/blob/master/doc/command_actors.md#actor_armorsid)**
+> renvoie le tableau des ID's des armures équipées du héros référencé par son ID  
+
+> Nom|Type|Description  
+--- | --- | ---  
+`id`|`Fixnum`|ID de l'acteur 
+
+La ligne suivante renverra donc le tableau contenant les ID de toutes les armures équipées par le héros 1 :
+* `SV[1] = actor_armors(1)` 
+
+Voici donc quatre manières équivalentes de retourner la taille de ce tableau (donc, le nombre d'armures équipées par le héros)
+* `SV[1].length`
+* `length(SV[1])`
+* `length(actor_armors(1))`
+* `actor_armors(1).length`
+
+Et voici quatre manières équivalentes de retourner l'ID de la première armure équipée :
+* `SV[1][0]`
+* `get(SV[1], 0)`
+* `actor_armors(1)[0]`
+* `get(actor_armors(1), 0)`
+
+### Exemple concret 
 Imaginons que nous voudrions que le héros 1 dise toutes les armures qui lui sont équipées, voici le code évènement :
 
  ![Image de l'évènement](http://www.biloucorp.com/BCW/Nuki/RME/iterateur.png)
