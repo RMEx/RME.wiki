@@ -46,7 +46,6 @@
 * [Créer des jauges en combat](Créer-des-jauges-en-combat)
 * [Créer un QuickTime Event facilement](Création-d'un-QTE)
 * [Un mini système multi-agent](Un-mini-système-multi-agents)
-* [Application client-serveur](Application-client-serveur)
 
 ---  
 
