@@ -29,7 +29,7 @@ La commande `fresh_event_id` garantit qu'aucun évènement n'ait le même ID. On
 
 ### Comportement des tourelles
 Maintenant nous allons pouvoir programmer le comportement de nos tourelles. Pour cela je me rends sur la map 33 et j'édite le code des évènements de la tourelle. D'abord je le mets en processus parallèle.  
-Premièrement, il faut trouver un évènement attaquable. Pour ça on se sert du sélecteur `once_event` ([référencé ici](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements#selecteurs-pour-un-seul-%C3%A9v%C3%A8nement)) : 
+Premièrement, il faut trouver un évènement attaquable. Pour ça on se sert du sélecteur `once_event` ([référencé ici](Sélecteurs-d'évènements#selecteurs-pour-un-seul-%C3%A9v%C3%A8nement)) : 
 
 ```ruby
 SV[1] = 
