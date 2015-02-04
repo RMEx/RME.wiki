@@ -16,3 +16,7 @@ Premièrement, on admet qu'un personnage nous demande notre nom.
 *   On supprime la zone 
 *   On attribue comme nom de héros le nom récupéré
 *   FIN ! 
+
+### Proposition de code 
+
+![Image pompompidou](http://www.biloucorp.com/BCW/Nuki/RME/name.png)
