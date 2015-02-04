@@ -20,3 +20,12 @@ Premièrement, on admet qu'un personnage nous demande notre nom.
 ### Proposition de code 
 
 ![Image pompompidou](http://www.biloucorp.com/BCW/Nuki/RME/name.png)
+
+#### Explication
+Le code ne demande pas beaucoup de détails, le premier appel de scripte fait un peu d’arithmétique pour positionner correctement la fenêtre de saisie. 
+
+## Rendu visuel 
+Voici un petit exemple :) 
+![Image pompompidou](http://www.biloucorp.com/BCW/Nuki/RME/name.gif)
+
+VOILA :dancer: 
