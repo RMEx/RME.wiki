@@ -4,3 +4,15 @@ La commande normale de l'EventMaking pour saisir un nom est, non seulement pas e
 Pour bien comprendre le fonctionnement des champs de textes, je vous invite à lire la documentation des commandes disponible ici : [Documentation des textfields](https://github.com/funkywork/RME/blob/master/doc/command_textfield.md)
 
 ## Fonctionnement général
+Premièrement, on admet qu'un personnage nous demande notre nom. 
+*   On affiche un message d'introduction
+*   On récupère le nom du héros 1
+*   On affiche la zone de texte
+*   On l'active 
+*   On boucle
+    *  Si la touche enter est pressée on sort de la boucle 
+*   **Une fois en dehors de la boucle**: 
+*   On récupère le contenu de la zone de texte 
+*   On supprime la zone 
+*   On attribue comme nom de héros le nom récupéré
+*   FIN ! 
