@@ -26,6 +26,7 @@ Le code ne demande pas beaucoup de détails, le premier appel de scripte fait un
 
 ## Rendu visuel 
 Voici un petit exemple :) 
+
 ![Image pompompidou](http://www.biloucorp.com/BCW/Nuki/RME/name.gif)
 
 VOILA :dancer: 
