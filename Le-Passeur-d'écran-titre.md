@@ -21,7 +21,7 @@ L'évènement est très simple, mais à vous d'imaginer ce que vous pourriez en 
 ## Un écran titre minimaliste
 Un autre exemple serait la création d'un écran titre "custom". Voici un système **extrêmement** minimaliste d'écran titre (On admet que le héros est paramétré transparent dans la base de données) : 
 
-
+![Skiptitle](http://www.biloucorp.com/BCW/Nuki/RME/skiptitle3.png)
 
 C'est biensur un exemple très simple, mais qui permet de saisir la base de la création d'un système d'écran titre. 
 
