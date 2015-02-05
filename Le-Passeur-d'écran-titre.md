@@ -6,3 +6,7 @@ Il est intéressant de relire [cette partie](Base-de-donn%C3%A9es-extensible) po
 Comme beaucoup de fonctionnalités complémentaires, la configuration du passeur d'écran titre passe par la base de données étendue. Rendez-vous dans le fichier `Database/tables/ISkipTitle.csv` de votre projet pour paramétrer le passeur d'écran titre. En effet, en ouvrant ce fichier, vous devriez voir ceci : 
 
 ![Skiptitle](http://www.biloucorp.com/BCW/Nuki/RME/skiptitle1.png)
+
+Cette table est un peu particulière car elle ne peut contenir qu'un seul enregistrement et les seuls champs modifiables sont : `activate`, `x`, `y`, `map_id`. Si vous changez le premier champ `options`, qui contient normalement `SkipTitle`, **le projet plantera !**. 
+
+Pour rendre le passeur d'écran titre efficient, il suffit de mettre le champ `activate` à true et de paramétrer la case sur laquelle le héros doit se rendre en changeant `x` et `y` ainsi que de modifier la map de départ en changeant `map_id`. Si une map n'existe pas, le passeur d'écran titre pointera vers l'écran titre classique.
