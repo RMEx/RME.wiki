@@ -10,3 +10,22 @@ Comme beaucoup de fonctionnalités complémentaires, la configuration du passeur
 Cette table est un peu particulière car elle ne peut contenir qu'un seul enregistrement et les seuls champs modifiables sont : `activate`, `x`, `y`, `map_id`. Si vous changez le premier champ `options`, qui contient normalement `SkipTitle`, **le projet plantera !**. 
 
 Pour rendre le passeur d'écran titre efficient, il suffit de mettre le champ `activate` à true et de paramétrer la case sur laquelle le héros doit se rendre en changeant `x` et `y` ainsi que de modifier la map de départ en changeant `map_id`. Si une map n'existe pas, le passeur d'écran titre pointera vers l'écran titre classique.
+
+## Créer un splash screen
+On voudrait voir apparaître le logo de notre superbe équipe avant l'écran titre. Par exemple "Biloucorp". Il suffit de paramétrer le passeur d'écran titre pour qu'il pointe vers une carte qui déclencherait, par exemple, l'évènement en processus parallèle suivant : 
+
+![Skiptitle](http://www.biloucorp.com/BCW/Nuki/RME/skiptitle2.png)
+
+L'évènement est très simple, mais à vous d'imaginer ce que vous pourriez en faire.
+
+## Un écran titre minimaliste
+Un autre exemple serait la création d'un écran titre "custom". Voici un système **extrêmement** minimaliste d'écran titre (On admet que le héros est paramétré transparent dans la base de données) : 
+
+![Skiptitle](http://www.biloucorp.com/BCW/Nuki/RME/skiptitle3.png)
+
+C'est biensur un exemple très simple, mais qui permet de saisir la base de la création d'un système d'écran titre. 
+
+## Arriver directement sur la carte où la position de départ a été définie
+Pour ça il suffit de faire un évènement en processus parallèle ou automatique sur la carte pointée par le passeur d'écran titre qui appelle la commande `start_new_game`. 
+
+> Vous pouvez évidemment désactiver le passeur d'écran titre en mettant, dans la base de données, `false` pour le champ `activate`.
