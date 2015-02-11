@@ -25,4 +25,4 @@ Contrairement à l'EventExtender, RME est un produit issu de la collaboration :
 *    **Zeus81**: Aide inestimable 
 *    **Ulis**: Multiples corrections orthographiques
 
-Sans oublier la participation plus externe de ParadoxII, Fabien, Siegfried, Testament, Ralph, Lidenvice, Syporjojo, Avygeil, Roys, Gaetz, Amalrich Von Monesser, Hellper, Verehn, FalconPilote, Ibiky et tous les membres du groupe Skype ayant aidé de près ou de loin ! Désolé pour les personnes oubliées, n'hésitez pas à nous faire un signe pour étayer cette liste !
+Sans oublier la participation plus externe de ParadoxII, Fabien, Siegfried, Testament, Ralph, Lidenvice, Spyrojojo, Avygeil, Roys, Gaetz, Amalrich Von Monesser, Hellper, Verehn, FalconPilote, Ibiky et tous les membres du groupe Skype ayant aidé de près ou de loin ! Désolé pour les personnes oubliées, n'hésitez pas à nous faire un signe pour étayer cette liste !
