@@ -1,4 +1,4 @@
-> **Attention, cette features n'est plus disponible dans RME car elle introduisait des erreurs de sauvegarde**
+> **Attention, cette features n'est plus disponible (pour le moment) dans RME car elle introduisait des erreurs de sauvegarde**
 
 
 Si je devais donner mon avis sur la plus grosse et la plus cool des nouveautés de RME, je pense que ce serait sans aucun doute celle-ci. Bien qu'elle soit l'issu d'une fusion entre tout ce que vous avez pu lire dans les pages précédentes (Déclencheurs personnalisés, commandes et sélecteurs), les micros évènements vous permettront d'économiser un nombre assez important d'évènements en processus parallèle, tout en gagnant en performance ! 
