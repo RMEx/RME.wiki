@@ -43,7 +43,7 @@ Chaque fois qu'un évènement sera cliqué, la variable 5 prendra l'ID de l'év�
 
 Un autre exemple (un peu étrange), serait : Chaque fois que je clique sur un évènement, je veux que l'image 1 reçoive un effet miroir :  
 
-`bind(:all_events, :click){|id| picture_flip(1)}`
+`bind(all_events, :click){|id| picture_flip(1)}`
 
 #### Durée de vie 
 Il est possible d'ajouter une durée de vie à un micro-évènement. En ajoutant un troisième paramètre au `bind`, comprenant le nombre d'exécution possible **par évènement**.
@@ -54,7 +54,7 @@ Il est évident que la commande `unbind` permet de délier un Micro-évènement.
 ### Construire vos propres déclencheurs
 
 *    Le nom de déclencheur est obligatoire pour pouvoir supprimer l'évènement via la commande `unbind`. 
-*    Le `trigger` est identique aux [déclencheurs personnalisés](https://github.com/funkywork/RME/wiki/D%C3%A9clencheurs-personnalis%C3%A9s), si ce n'est que la variable `id` permet de travailler sur l'évènement courant. 
+*    Le `trigger` est identique aux [déclencheurs personnalisés](Déclencheurs-personnalisés), si ce n'est que la variable `id` permet de travailler sur l'évènement courant. 
 
 ## Conclusion
 Même si l'usage des Micro-évènements peut paraître très complexe, je suis intimement convaincu qu'ils sont un véritable plus pour faciliter l'Event-Making, tout en proposant un véritable gain de performance (car ils sont plus légers à exécuter que des évènements en processus parallèles).  
