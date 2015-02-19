@@ -27,7 +27,7 @@ store_action(:name, trigger{|id| condition sur id}){|id| action sur id}
 Par exemple, si je voudrais que chaque fois que l'on clique sur un évènement la console affiche son ID on pourrait imaginer ceci : 
 
 ```ruby
-store_action(:click_to_id, trigger{|id| mouse_click_event?(id}){|id| p "Oh, l'évènement #{id} a été cliqué !"}
+store_action(:click_to_id, trigger{|id| mouse_click_event?(id)}){|id| p "Oh, l'évènement #{id} a été cliqué !"}
 ```
 Et pour démarrer le micro-évènement. Il suffit de faire cet appel de script : 
 ```ruby
