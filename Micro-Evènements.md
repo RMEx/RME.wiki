@@ -1,6 +1,6 @@
-> **Attention, cette features a été complètement revue. N'hésitez pas à relire entièrement cette page
+> **Attention**, cette feature a été complètement revue. N'hésitez pas à relire entièrement cette page
 
-*Nuki à dit :*
+**Nuki à dit :**
 > Si je devais donner mon avis sur la plus grosse et la plus cool des nouveautés de RME, je pense que ce serait sans aucun doute celle-ci. Bien qu'elle soit l'issu d'une fusion entre tout ce que vous avez pu lire dans les pages précédentes (Déclencheurs personnalisés, commandes et sélecteurs), les micros évènements vous permettront d'économiser un nombre assez important d'évènements en processus parallèle, tout en gagnant en performance ! 
 
 ## Exécuter des portions d'évènements dans certains contextes
