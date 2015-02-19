@@ -1,7 +1,7 @@
 > **Attention, cette features a été complètement revue. N'hésitez pas à relire entièrement cette page
 
 ** Nuki à dit **
-> Si je devais donner mon avis sur la plus grosse et la plus cool des nouveautés de RME, je pense que ce serait > sans aucun doute celle-ci. Bien qu'elle soit l'issu d'une fusion entre tout ce que vous avez pu lire dans les > pages précédentes (Déclencheurs personnalisés, commandes et sélecteurs), les micros évènements vous permettront > d'économiser un nombre assez important d'évènements en processus parallèle, tout en gagnant en performance ! 
+> Si je devais donner mon avis sur la plus grosse et la plus cool des nouveautés de RME, je pense que ce serait sans aucun doute celle-ci. Bien qu'elle soit l'issu d'une fusion entre tout ce que vous avez pu lire dans les pages précédentes (Déclencheurs personnalisés, commandes et sélecteurs), les micros évènements vous permettront d'économiser un nombre assez important d'évènements en processus parallèle, tout en gagnant en performance ! 
 
 ## Exécuter des portions d'évènements dans certains contextes
 L'idée qui ressort d'un Micro-évènement est de permettre de n'exécuter des portions d'évènements que sous certaines conditions ! Par exemple, je voudrais que chaque fois que je clique sur un évènement, on affiche (au moyen de `p "lol"`) "lol" dans la console. Une solution serait de faire un évènement en processus parallèle avec une boucle etc. Et il faudrait répéter ce code si on voudrait ce comportement pour plusieurs évènements. Avouez que ce n'est pas très commode ? 
@@ -13,7 +13,7 @@ Concrètement, la commande `bind` permet d'associer à des évènements (au moye
 Nous allons voir maintenant quelle est la forme de cette commande un peut particulière. Concrètement, là voici : 
 `bind(SELECTEUR, TRIGGER, *Nombre_execution)`. 
 
-*    Le sélecteur n'a rien de complexe, vous pouvez vous référer à [cette section](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
+*    Le sélecteur n'a rien de complexe, vous pouvez vous référer à [cette section](Sélecteurs-d'évènements)
 *    Nom du micro event
 *    Nombre de fois qu'il faut exécuter l'action. Par défaut, le nombre est infini
 
