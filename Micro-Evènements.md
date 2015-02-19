@@ -36,10 +36,13 @@ bind(all_events, :click_to_id)
 Une fois que cet évènement est lancé, chaque fois qu'un évènement sera cliqué, la console affichera le message.
 ##### Exemple d'utilisation
 Par exemple, si nous désirerions connaitre le dernier évènement sur laquelle la souris à cliqué, il suffirait de créer un écouteur si tous les évènements :  
+
 `bind(all_events, :click){|id| V[5] = id}`  
+
 Chaque fois qu'un évènement sera cliqué, la variable 5 prendra l'ID de l'évènement cliqué.
 
 Un autre exemple (un peu étrange), serait : Chaque fois que je clique sur un évènement, je veux que l'image 1 reçoive un effet miroir :  
+
 `bind(:all_events, :click){|id| picture_flip(1)}`
 
 #### Durée de vie 
