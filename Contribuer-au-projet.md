@@ -1,7 +1,7 @@
 Il existe plusieurs manière de contribuer. Elles sont toutes les bienvenues. N'ayez surtout pas peur de le faire si le projet vous intéresse. 
 
 # Contribuer sans être programmeur
-Il ne faut pas spécialement avoir des compétences en programmation. En effet, vous pouvez tester les commandes et envoyer un feedback au moyen de [cette section](https://github.com/funkywork/RME/issues). Vous pouvez créer une nouvelle issue pour des commandes que vous auriez testé (et dire si elles sont valides) ou pour des bogues découverts (ou même pour des fautes d'orthographe à corriger). Les issues peuvent être en français, en anglais ou en néérlandais. 
+Il ne faut pas spécialement avoir des compétences en programmation. En effet, vous pouvez tester les commandes et envoyer un feedback au moyen de [cette section](https://github.com/RMEx/RME/issues). Vous pouvez créer une nouvelle issue pour des commandes que vous auriez testé (et dire si elles sont valides) ou pour des bogues découverts (ou même pour des fautes d'orthographe à corriger). Les issues peuvent être en français, en anglais ou en néérlandais. 
 
 ## Construction des issues
 Cette forme n'est pas "obligatoire", mais est conseillé pour minimiser les pertes de temps, il y a biensur d'autre cas non pris en compte dans ce rappel, nous faisons confiance à votre jugement: 
@@ -22,6 +22,6 @@ Vous pouvez évidemment corriger des bogues, en soumettant des "pull requests". 
 *   Toute commande ajoutée doit être documentée
 *   Si une fonctionnalité expérimentale est ajoutée, elle doit l'être dans le fichier Incubator.rb
 
-Consulter également : [Wiki:Index:Pour les scripteurs](https://github.com/funkywork/RME/wiki#pour-les-scripteurs)
+Consulter également : [Wiki:Index:Pour les scripteurs](https://github.com/RMEx/RME/wiki#pour-les-scripteurs)
 
 > Ce fichier sera complété.

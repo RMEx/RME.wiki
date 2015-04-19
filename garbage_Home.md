@@ -36,8 +36,8 @@ Cependant, les utilisateurs de l'EventExtender y verront de très grandes simili
 
      *  [Principe des commandes](Principe-des-commandes)
          * [Valeur de retour des commandes](Retour-de-commandes)
-     *  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/__command_list.md)
-     *  [Comparatif RME - EventExtender4](https://github.com/funkywork/RME/blob/master/ee4_report.tsv)
+     *  [Liste des commandes RME](https://github.com/RMEx/RME/blob/master/doc/__command_list.md)
+     *  [Comparatif RME - EventExtender4](https://github.com/RMEx/RME/blob/master/ee4_report.tsv)
 
 *    **Evènements enrichis**
 
@@ -70,7 +70,7 @@ Cette partie des ressources concerne surtout les programmeurs désireux d'étend
 
 *    > La documentation des composantes de RME tente d'être exhaustive, cependant, c'est beaucoup de travail, c'est pour ça que lorsque nous implémentons quelque chose de cool, comme les délégate par exemple, nous lui dédierons une page !
 
-     [Accès à la documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
+     [Accès à la documentation](https://github.com/RMEx/RME/blob/master/doc/README.md#rme--rpg-maker-extender)
 *    [Les composantes de RPG Maker Extender](Les-composantes-de-RPG-Maker-Extender)
 *    [Explication des délégations et des externalisations](Explication-des-délégations-et-des-externalisations)
 *    [Contribuer au projet](Contribuer-au-projet)

@@ -7,7 +7,7 @@ Les conditions d'enclenchements doivent être unique par page d'évènement et �
 Donc par exemple : `trigger{V[10] > 7}` est un déclencheur qui sera valide si la variable 10 est supérieur à 7. 
 
 #### Combinaisons de plusieurs conditions 
-Comme on ne peut mettre qu'un seul déclencheur personnalisé par page, il est évidemment possible de combiner des expressions au moyen des opérateurs logiques (évoqués [ici](https://github.com/funkywork/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs#opérations-logiques)). 
+Comme on ne peut mettre qu'un seul déclencheur personnalisé par page, il est évidemment possible de combiner des expressions au moyen des opérateurs logiques (évoqués [ici](https://github.com/RMEx/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs#opérations-logiques)). 
 
 #### Relation avec les conditions d'enclenchement initiales
 Si il existe déjà une condition d'enclenchement initiale de RPGMaker, elle se combinera avec la condition personnalisées. Elles seront reliées par un `and`.

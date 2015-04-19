@@ -1,6 +1,6 @@
 #RPG Maker Extender
 [Home](Home) |
-[Documentation](https://github.com/funkywork/RME/blob/master/doc/README.md#rme--rpg-maker-extender)  
+[Documentation](https://github.com/RMEx/RME/blob/master/doc/README.md#rme--rpg-maker-extender)  
 [Contribuer au projet](Contribuer-au-projet)
 
 ##Manuel d'utilisation
@@ -22,8 +22,8 @@
 
 *  [Principe des commandes](Principe-des-commandes)
  * [Valeur de retour des commandes](Retour-de-commandes)
-*  [Liste des commandes RME](https://github.com/funkywork/RME/blob/master/doc/Liste%20des%20commandes.md)
-*  [Comparatif RME - EventExtender4](https://github.com/funkywork/RME/blob/master/ee4_report.tsv)
+*  [Liste des commandes RME](https://github.com/RMEx/RME/blob/master/doc/Liste%20des%20commandes.md)
+*  [Comparatif RME - EventExtender4](https://github.com/RMEx/RME/blob/master/ee4_report.tsv)
 
 **Evènements enrichis**
 

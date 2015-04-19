@@ -22,7 +22,7 @@ Comme les commandes ont été pensées pour n'être utiles que dans des appels d
 Maintenant, si vous souhaitez utiliser une commande RME dans l'écriture d'un script, libre à vous de choisir votre syntaxe préférée parmi les quatre premières.
 
 ### Usage de la documentation
-Toutes les commandes sont référencée dans la documentation ([disponible ici](https://github.com/funkywork/RME/blob/master/doc/__command_list.md) ) et sont organisées par catégories. Chaque commande est décrite formellement. 
+Toutes les commandes sont référencée dans la documentation ([disponible ici](https://github.com/RMEx/RME/blob/master/doc/__command_list.md) ) et sont organisées par catégories. Chaque commande est décrite formellement. 
 
 #### Arguments d'une commande
 Une commande peut prendre plusieurs arguments (ou aucun). Si une commande ne prend aucun argument, il n'est pas nécessaire d'utiliser `()` en fin de commande.
@@ -43,7 +43,7 @@ Type|Description
 `:Symbol` | il s'agit d'un mot préfixé de `:`, par exemple `:chien` ou `:chat`. En général, quand une commande attend ce genre de paramètre, la liste des symboles autorisés est spécifiés dans la documentation. Les symboles sont aussi très souvent utilisé pour référencer une touche du clavier ou de la souris.
 `:Tone` | il s'agit d'une teinte, on conseillera d'utiliser la commande `tone(r, v, b, g)` qui génère une teinte pour la passer en argument.
 `:Color` | il s'agit d'une couleur, on conseillera d'utiliser la commande `color(r, v, b, a)` qui génère une couleur pour la passer en argument.
-`:Selector` | il s'agit d'une construction pour sélectionner plusieurs évènements d'un coup, les sélecteurs sont décrit précisément [ici](https://github.com/funkywork/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
+`:Selector` | il s'agit d'une construction pour sélectionner plusieurs évènements d'un coup, les sélecteurs sont décrit précisément [ici](https://github.com/RMEx/RME/wiki/Selecteurs-d'%C3%A9v%C3%A8nements)
 
 
 #### Arguments facultatifs
