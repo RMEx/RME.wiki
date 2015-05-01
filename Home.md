@@ -1,3 +1,5 @@
+[![RMEx](http://rmex.github.io/images/rmex-shortcut.png)](http://rmex.github.io)
+
 #RPG Maker Extender
 
 **RME** est le successeur de l'**[Event Extender](http://funkywork.github.io/EE)**.
