@@ -37,7 +37,7 @@ Il existe un petit raccourcis syntaxique pour compresser certaines expressions :
 *     `x %= y` : `x = x % y`
 
 Cette notation peut être évidemment plus complexe. Par exemple : `V[1] += (10 * (V[2] ** 2))`. 
-Comme pour les opérations arithmétique classique, les parenthèses permettent de changer les priorités des opérations.
+Comme pour les opérations arithmétiques classiques, les parenthèses permettent de changer les priorités des opérations.
 
 Même si cette extension peut sembler superflue, elle permet de gagner un temps incroyable. Je vous invite à essayer de faire l'expression précédente (`V[1] += (10 * (V[2] ** 2))`) en Event Making classique, vous verrez que ça prendra beaucoup plus de lignes et de temps.
 
@@ -53,15 +53,15 @@ Alors que les variables étaient munies d'opérations arithmétiques, les interr
 *    `S[1] and S[2]`, pouvant s'écrire aussi `S[1] && S[2]` renverra une expression vraie si les deux sont vrais
 *    `!S[1]`, pouvant s'écrire aussi `not S[1]` renverra l'inverse de l'expression.
 
-Comme pour les opérations arithmétiques, les opérations logiques peuvent être composées. Par exemple une expression tel que : `(S[1] and S[2]) or (not S[3])` (strictement équivalente à `(S[1] && S[2]) || (!S[3])`) est parfaitement valide.
+Comme pour les opérations arithmétiques, les opérations logiques peuvent être composées. Par exemple une expression telle que : `(S[1] and S[2]) or (not S[3])` (strictement équivalente à `(S[1] && S[2]) || (!S[3])`) est parfaitement valide.
 
 ###Constructions de valeur pour les interrupteurs
 Dans RPGMaker, on a tendance à ne faire que "activer" ou "désactiver" des interrupteurs. Pour activer (ou désactiver) un interrupteur on utilise en général une condition. Par exemple : `Si ma variable 5 est plus grande que 6, alors j'active l'interrupteur 3, sinon je le désactive". 
 C'est assez verbeux et long, alors que concrètement, l'expression `ma variable 5 est plus grande que 6` est déjà une expression qui vaut `true` ou `false`. Donc on pourrait simplifier ce genre de comportement par : `S[3] = ma variable 5 est plus grande que 6?`. 
-Nous allons survoler, dans cette section, comment produire des valeurs valide pour un interrupteur. Combinés avec des opérateurs logiques, vous verrez qu'il sera possible de représenter énormément de cas de figure et donc d'économiser des conditions !
+Nous allons survoler, dans cette section, comment produire des valeurs valides pour un interrupteur. Combinés avec des opérateurs logiques, vous verrez qu'il sera possible de représenter énormément de cas de figure et donc d'économiser des conditions !
 
 ####Opérateurs de comparaison
-Il existe, dans Ruby, des opérateurs permettant la comparaison de valeur. Nous allons en survoler quelques un.
+Il existe, dans Ruby, des opérateurs permettant la comparaison de valeurs. Nous allons en survoler quelques uns.
 *   `x == y` : renvoie `true` si est x égal à y, `false` sinon
 *   `x != y` : renvoie `true` si est x différent de y, `false` sinon. (Donc `x != y` est identique à !(x == y)`
 *   `x > y` : renvoie `true` si est  x est strictement superieur à y, `false` sinon
@@ -69,7 +69,7 @@ Il existe, dans Ruby, des opérateurs permettant la comparaison de valeur. Nous 
 *   `x >= y` : renvoie `true` si est  x est superieur ou égal à y, `false` sinon
 *   `x <= y` : renvoie `true` si est  x est inférieur ou égal à y, `false` sinon.
 
-Au travers de ces opérateurs il est possible de composer des expressions plus complexe. Par exemple, si je veux activer un interrupteur si ma variable 13 est plus grande que ma variable 12, et que la somme de ma variable 7 et de ma variable 8 donne un multiple de deux ou simplement que l'interrupteur est déjà activé, je pourrais simplement écrire ça : `S[1] = S[1] or ((V[13] > V[12]) and (V[7] + V[8])%2 == 0)`. 
+Au travers de ces opérateurs il est possible de composer des expressions plus complexes. Par exemple, si je veux activer un interrupteur si ma variable 13 est plus grande que ma variable 12, et que la somme de ma variable 7 et de ma variable 8 donne un multiple de deux ou simplement que l'interrupteur est déjà activé, je pourrais simplement écrire ça : `S[1] = S[1] or ((V[13] > V[12]) and (V[7] + V[8])%2 == 0)`. 
 Comme vous pouvez le voir, le parenthèsage me permet de m'en sortir lors de la rédaction d'expressions complexes.
 
 ###Note sur les conditions
@@ -81,15 +81,15 @@ Sinon
      code si l'interrupteur n'est pas activé
 fin condition
 ```
-Tout ce qui a été survolé précédemment est donc toujours d'actualité dans les conditions. Par exemple, je peux tout a fait formuler une question de cette forme : 
+Tout ce qui a été survolé précédemment est donc toujours d'actualité dans les conditions. Par exemple, je peux tout à fait formuler une question de cette forme : 
 `Si Script > V[1] == 10 and (V[3] + 4 > V[10]) and (not S[5])`
-Qui en Français, correspondrait à "Si la variable 1 est égal à 10 et que la somme de la valeur de la variable 3 et 4 est plus grand que la valeur de la variable 10 et que l'interrupteur 5 est désactivé".
+Qui en français, correspondrait à "Si la variable 1 est égal à 10 et que la somme de la valeur de la variable 3 et 4 est plus grand que la valeur de la variable 10 et que l'interrupteur 5 est désactivé".
 
 ##Pointeurs
 On peut spécifier n'importe quelle expression Ruby valide qui retourne un entier comme index de variable ou d'interrupteur. Par exemple `S[1+2+3]` désigne l'interrupteur 6. Ou encore `S[V[10]]` qui désigne l'interrupteur dont l'index est défini par la valeur de la variable 10 ou encore `V[(V[10]+V[11])*3]` qui désignera la variable dont le numéro est la somme de la variable 10 et de la variable 11 multiplié par trois. 
 Quand nous verrons les commandes, dans une section suivante, vous verrez que certaines des commandes renvoient des entiers, il serait donc très original, mais possible, en utilisant, par exemple, la commande `mouse_x`, qui renvoie la position X de la souris sur l'écran, de faire une expression de cette sorte : V[mouse_x], mais je ne connais pas de cas de figure où ce serait utile !
 
 ##Jutsus complémentaires
-Nous allons voir quelques petites techniques particulières, capable de faire gagner du temps dans des cas précis. Ces techniques ne sont pas primordiales, mais permettent de comprendre quelques petits points servant l'expressivité de RME (les exemples sont donnés pour les variables et les interrupteurs mais fonctionnent toujours que ce soit pour les variables ou pour les interrupteurs).
+Nous allons voir quelques petites techniques particulières, capables de faire gagner du temps dans des cas précis. Ces techniques ne sont pas primordiales, mais permettent de comprendre quelques petits points servant l'expressivité de RME (les exemples sont donnés pour les variables et les interrupteurs mais fonctionnent toujours que ce soit pour les variables ou pour les interrupteurs).
 *   `V[1], V[2] = V[2], V[1]` intervertit les valeurs de la variable 1 et 2
 *   `S[7..29] = true` active du 7ème interrupteur au 29ème interrupteur
