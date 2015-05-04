@@ -95,7 +95,7 @@ Comme dit dans l'introduction de cette section ces types permettent de faciliter
 
 #####Le type particulier, la Liste
 Il arrive parfois qu'un champ doive être une liste de données, pour ça il existe un constructeur de type qui prend une liste : 
-*    `list :type, :nom` : Il est aussi possible d'imbriquer les listes (de faire des listes de listes de listes d'entiers par exemple), mais pour ceux qui ne veulent pas s'embêter avec de la déduction de type, vous n'avez qu'a utiliser l'__affreux type polymorphe__ :)
+*    `list :type, :nom` : Il est aussi possible d'imbriquer les listes (de faire des listes de listes de listes d'entiers par exemple), mais pour ceux qui ne veulent pas s'embêter avec de la déduction de type, vous n'avez qu'à utiliser l'__affreux type polymorphe__ :)
 
 #####Un dernier exemple pour la route
 ```ruby
