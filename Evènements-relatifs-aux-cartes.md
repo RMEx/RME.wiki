@@ -54,8 +54,8 @@ end
 ```
 Cependant, c'est **toujours** le premier onload défini qui sera exécuté en premier. Par contre les sélections universelles seront toujours appelées **en tout premier**.
 
-### Evènements continu
-Au delà de pouvoir exécuter une succession de commandes au démarrage de la carte. Il est aussi possible d'exécuter une succession de commande en parallèle, durant l'exécution d'une carte. Par exemple : 
+### Evènements continus
+Au delà de pouvoir exécuter une succession de commandes au démarrage de la carte, il est aussi possible d'exécuter une succession de commandes en parallèle, durant l'exécution d'une carte. Par exemple : 
 ```ruby
 map_onload(:all){
    picture_show(20, "cursor")
