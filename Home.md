@@ -8,6 +8,8 @@ Il est le fruit du travail de plusieurs personnes et toute contribution est la b
 
 > Attention, RME n'est pas encore sorti en version beta. Tout ce qui est disponible ici est susceptible de changer dans les jours, semaines à venir.
 
+![Youhou](http://i19.servimg.com/u/f19/17/21/39/59/final13.png)
+
 ## Principe général
 L'idée reposant derrière RME (et avant derrière l'EventExtender) est d'utiliser la commande `appeler Script` pour étendre les fonctionnalités offertes par les outils d'évènements. Le fait de passer par l'appel de script permet plus de flexibilité dans les commandes, par exemple, le fait de pouvoir passer des variables à la place de tous les arguments.  
 Une collection d'outils complémentaires se greffent au logiciel, et ils seront tous évoqué sur ce site. 
