@@ -9,9 +9,7 @@
 
 **Introduction**
 
-* Installation avec RMEBuilder
-* Installation manuelle
-* Démarrer avec un projet pré-RMEizé
+* [Installation avec RMEBuilder](Installation-avec-RMEBuilder)
 
 **Syntaxe revisitée**
 
