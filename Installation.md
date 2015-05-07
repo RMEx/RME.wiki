@@ -28,6 +28,7 @@ Essayer RMEBuilder, c'est l'adopter.
 **2)** Tapez la commande `target` pour vérifier ou modifier le répertoire du projet cible  
 **3)** Tapez la commande `add RME`  
 > Fermez votre projet s'il est ouvert dans RPG Maker.  
+
 **4)** Tapez la commande `build`  
 
 Voilà, c'est fait, vous pouvez constater que RME s'est rajouté dans les scripts de votre projet.  
