@@ -10,6 +10,7 @@
 **Introduction**
 
 * [Installation](Installation)
+* [Mise à jour](Mise-à-jour)
 
 **Syntaxe revisitée**
 
