@@ -1,6 +1,6 @@
-RME est un script qui évolue, il peut toujours y avoir des mise à jour pour ajouter des commandes, des fonctions, ou effectuer des corrections.
+RME est un script qui évolue, il peut toujours y avoir des mises à jour pour ajouter des commandes, des fonctions, ou effectuer des corrections.
 
-Tout comme l'[installation](installation), la mise à jour est très rapide à faire avec RMEBuilder.
+Tout comme l'[installation](installation), les mises à jour sont très rapide à effectuer avec RMEBuilder.
 
 ##Voir les mise à jour disponibles
 
