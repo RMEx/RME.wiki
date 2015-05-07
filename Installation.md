@@ -22,7 +22,7 @@ Mais non, vraiment, la méthode suivante ne prend que quelques secondes.
 
 ##Installation avec RMEBuilder
 
-Grâce à **RMEBuilder**, RME est extrêmement simple à installer et mettre à jour pour vos projets.  
+Avec **RMEBuilder**, RME est simple à installer et **mettre à jour** pour vos projets.  
 
 **1)** [Télécharger, installer et lancer RMEBuilder](http://rmex.github.io/RMEBuilder/)
 
@@ -37,7 +37,7 @@ Voilà, c'est fait, vous pouvez constater que RME s'est rajouté dans les script
 
 ***
 
-Si vous rencontrez un problème, rendez vous sur [la communauté RMEx](http://rmex.forumactif.org/).
+Si vous rencontrez un problème, rendez vous sur [la communauté RMEx](http://rmex.forumactif.org/).  
 [RMEBuilder (github)](https://github.com/RMEx/RMEBuilder)  
 [Page de présentation de RMEBuilder](http://rmex.github.io/RMEBuilder/)  
 [Présentation de RMEBuilder sur YouTube](https://www.youtube.com/watch?v=FdTdr9Jw7qA)  
