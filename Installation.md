@@ -34,10 +34,6 @@ Avec **RMEBuilder**, RME est simple à installer et **mettre à jour** pour vos 
 **4)** Tapez la commande `build`
 
 Voilà, c'est fait, vous pouvez constater que RME s'est rajouté dans les scripts de votre projet.  
-
-***
-
 Si vous rencontrez un problème, rendez vous sur [la communauté RMEx](http://rmex.forumactif.org/).  
-[RMEBuilder (github)](https://github.com/RMEx/RMEBuilder)  
-[Page de présentation de RMEBuilder](http://rmex.github.io/RMEBuilder/)  
-[Présentation de RMEBuilder sur YouTube](https://www.youtube.com/watch?v=FdTdr9Jw7qA)  
+ 
+[Vidéo de présentation de RMEBuilder et installation de RME](https://www.youtube.com/watch?v=FdTdr9Jw7qA)  
