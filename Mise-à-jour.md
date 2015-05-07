@@ -9,6 +9,6 @@ Au lancement de RMEBuilder, la console vous prévient quans une mise à jour est
 ##Mise à jour de RME avec RMEBuilder
 
 **1)** Lancez RMEBuilder  
-**2)** tapez la commande `target` pour vérifier ou modifier le répertoire du projet cible  
-**3)** tapez la commande `update RME`  
-**4)** tapez la commande `build`
+**2)** Tapez la commande `target` pour vérifier ou modifier le répertoire du projet cible  
+**3)** Tapez la commande `update RME`  
+**4)** Tapez la commande `build`
