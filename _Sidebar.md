@@ -1,7 +1,8 @@
 #RPG Maker Extender
-[Home](Home) |
-[Documentation](https://github.com/RMEx/RME/blob/master/doc/README.md#rme--rpg-maker-extender)  
-[Contribuer au projet](Contribuer-au-projet)
+
+##[Home](Home)  
+##[Documentation](https://github.com/RMEx/RME/blob/master/doc/README.md#rme--rpg-maker-extender)  
+##[Contribuer au projet](Contribuer-au-projet)
 
 ##Manuel d'utilisation
 
