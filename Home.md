@@ -1,6 +1,4 @@
-[![RMEx](http://rmex.github.io/images/rmex-shortcut.png)](http://rmex.github.io)
-
-#RPG Maker Extender
+#[![RMEx](http://rmex.github.io/images/rmex-shortcut.png)](http://rmex.github.io) RPG Maker Extender
 
 **RME** est le successeur de l'**[Event Extender](http://funkywork.github.io/EE)**.
 Il propose une collection d'outils pour favoriser la personnalisation d'un projet RPG Maker.
