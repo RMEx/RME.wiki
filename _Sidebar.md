@@ -9,7 +9,7 @@
 
 **Introduction**
 
-* [Installation avec RMEBuilder](Installation-avec-RMEBuilder)
+* [Installation](Installation)
 
 **Syntaxe revisitée**
 
