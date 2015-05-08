@@ -10,7 +10,7 @@ Il est le fruit du travail de plusieurs personnes et toute contribution est la b
 
 ## Principe général
 L'idée reposant derrière RME (et avant derrière l'EventExtender) est d'utiliser la commande `appeler Script` pour étendre les fonctionnalités offertes par les outils d'évènements. Le fait de passer par l'appel de script permet plus de flexibilité dans les commandes, par exemple, le fait de pouvoir passer des variables à la place de tous les arguments.  
-Une collection d'outils complémentaires se greffent au logiciel, et ils seront tous évoqué sur ce site. 
+Une collection d'outils complémentaires se greffent au logiciel, et ils seront tous évoqués sur ce site. 
 
 ### Pourquoi changer de nom
 Le véritable problème était que le nom EventExtender n'était plus tout à fait pertinent car il étendait plus que la simple couche d'évènement. Suite à une discussion interne, nous avons décidé de limiter l'EventExtender à une simple couche dans un logiciel plus ambitieux.
