@@ -23,7 +23,7 @@ Un autre exemple serait la création d'un écran titre "custom". Voici un systè
 
 ![Skiptitle](http://www.biloucorp.com/BCW/Nuki/RME/skiptitle3.png)
 
-C'est biensur un exemple très simple, mais qui permet de saisir la base de la création d'un système d'écran titre. 
+C'est bien sûr un exemple très simple, mais qui permet de saisir la base de la création d'un système d'écran titre. 
 
 ## Arriver directement sur la carte où la position de départ a été définie
 Pour ça il suffit de faire un évènement en processus parallèle ou automatique sur la carte pointée par le passeur d'écran titre qui appelle la commande `start_new_game`. 
