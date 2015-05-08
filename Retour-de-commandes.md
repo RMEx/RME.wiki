@@ -2,21 +2,18 @@ Une commande peut être une **action**, par exemple `picture_show`, qui se conte
 Mais une commande peut aussi renvoyer une **information**, par exemple `mouse_x`, qui renverra la position x de la souris.
 
 ## Une commande peut être liable
-Il existe plusieurs types de retour de commande. La plupart des commandes renvoyant des informations, les renvoies sous forme d'entier. Elles peuvent donc être liées à une variable. Par exemple : `V[1] = mouse_x`. Les commandes renvoyant `true` ou `false` peuvent être associés à un des interrupteurs. (`true` correspondant à l'interrupteur activé, `false` à l'interrupteur désactivé).  
-Ils peuvent aussi être directement lié à une condition. Par exemple : `Si Script : mouse_x > 15` ou encore `Si Script : actor_has_weapon?(1)`.  
-Par convention, une commande renvoyant `true` ou `false` termine par un point d'interrogation. 
+Il existe plusieurs types de retour de commande. La plupart des commandes renvoyant des informations, les renvoient sous forme d'entiers. Elles peuvent donc être liées à une variable. Par exemple : `V[1] = mouse_x`. Les commandes renvoyant `true` ou `false` peuvent être associées à un des interrupteurs. (`true` correspondant à l'interrupteur activé, `false` à l'interrupteur désactivé).  
+Elles peuvent aussi être directement liées à une condition. Par exemple : `Si Script : mouse_x > 15` ou encore `Si Script : actor_has_weapon?(1)`.  
+Par convention, une commande renvoyant `true` ou `false` se termine par un point d'interrogation. 
 
 ### Commandes renvoyant des tableaux
-Il arrive qu'un commande renvoie une structure de données un peu plus complexe qu'une valeur simple. En effet, il 
-est possible de renvoyer un tableau de données. Un tableau données est, comme son nom l'indique, une valeur qui 
-en contient plusieurs autres, indexée par un entier. Un tableau commence toujours à l'indice zéro et fini à l'indice de la taille - 1. Il existe plusieurs manière d'accéder à des informations sur les tableaux. 
+Il arrive qu'un commande renvoie une structure de données un peu plus complexe qu'une valeur simple. En effet, il est possible de renvoyer un tableau de données. Un tableau de données est, comme son nom l'indique, une valeur qui en contient plusieurs autres, indexées par un entier. Un tableau commence toujours à l'indice zéro et finit à l'indice de la taille - 1. Il existe plusieurs manières d'accéder à des informations sur les tableaux. 
 
 #### Renvoyer la taille d'un tableau
-Il existe deux manière de renvoyer la taille d'un tableau. La première est via la commande `length(tableau)`, qui renvoi la taille d'un tableau passé en argument. La seconde est propre à Ruby : `tableau.length`. Vous êtes libre 
-de choisir la manière de récupérer la taille. 
+Il existe deux manières de renvoyer la taille d'un tableau. La première est via la commande `length(tableau)`, qui renvoie la taille d'un tableau passé en argument. La seconde est propre à Ruby : `tableau.length`. Vous êtes libre de choisir la manière de récupérer la taille. 
 
 #### Accéder à un élément d'un tableau 
-Comme pour la taille, il est possible d'accéder à un indice en particulier. Soit en utilisant la commande `get(tableau, n)` qui renvoi la `n-ième` valeur du tableau (n'oublions pas que le tableau commence à 0, la première est donc 0), soit la méthode ruby : `tableau[n]`.
+Comme pour la taille, il est possible d'accéder à un indice en particulier. Soit en utilisant la commande `get(tableau, n)` qui renvoie la `n-ième` valeur du tableau (n'oublions pas que le tableau commence à 0, la première est donc 0), soit la méthode ruby : `tableau[n]`.
 
 #### Récapitulatif
 Si on prend par exemple une commande qui renvoie un tableau :
