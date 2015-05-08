@@ -1,4 +1,4 @@
-Dans cette section, nous allons évoquer deux concepts permettant, dans certains cas, de diminuer fortement votre nombre de ligne. Il s'agit des délégations, pour déléguer à un attribut, une méthode, et des externalisation, pour importer un objet Callable comme une méthode de la classe.
+Dans cette section, nous allons évoquer deux concepts permettant, dans certains cas, de diminuer fortement votre nombre de ligne. Il s'agit des délégations, pour déléguer à un attribut, une méthode, et des externalisations, pour importer un objet Callable comme une méthode de la classe.
 
 ## Délégation
 La délégation consiste à déléguer, au sein d'une classe, une méthode pointée par une instance. Par exemple, imaginons ces deux classes : 
@@ -22,7 +22,7 @@ end
 
 > Comment faire pour que le conducteur puisse klaxonner? 
 
-Il existe plusieurs manière. La première serait de rendre l'attribut `@vehicule` accessible, au moyen de `attr_reader`. Et il suffirait de faire `monInstanceDeConducteur.vehicule.klaxonner`. Ou alors créer une méthode qui appellerait la méthode klaxonner du véhicule. Par exemple : 
+Il existe plusieurs manières. La première serait de rendre l'attribut `@vehicule` accessible, au moyen de `attr_reader`. Et il suffirait de faire `monInstanceDeConducteur.vehicule.klaxonner`. Ou alors créer une méthode qui appellerait la méthode klaxonner du véhicule. Par exemple : 
 
 ```ruby
 # Humain conduisant 
@@ -92,7 +92,7 @@ class Viewport
   delegate :rect, :height=
 end
 ```
-Cependant, c'est un peu trop redondant à mon goût, c'est pour ça que RME est dôté d'une généralisation sur les accesseurs et les mutateurs : 
+Cependant, c'est un peu trop redondant à mon goût, c'est pour ça que RME est doté d'une généralisation sur les accesseurs et les mutateurs : 
 
 ```ruby
 # Extension de la classe Viewport
@@ -188,7 +188,7 @@ end
 Concrètement, dans RME, généralement, on ne se sert des externalisations que pour séparer les constantes qui pointent vers des appels de `Win32API` et produire une conversion en méthode.
 
 ## Isolation du code
-Voici la portion de code correspondante à l'insertion des Délégations et des Externalizations, il suffit de l'insérer dans un projet pour bénéficier de ces outils. (Si vous travaillez sur RME, ils sont déjà inclus et il n'est pas nécéssaire de les répéter):
+Voici la portion de code correspondant à l'insertion des Délégations et des Externalizations, il suffit de l'insérer dans un projet pour bénéficier de ces outils. (Si vous travaillez sur RME, ils sont déjà inclus et il n'est pas nécéssaire de les répéter):
 
 ```ruby
 
