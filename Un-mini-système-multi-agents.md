@@ -1,7 +1,7 @@
 Ce tutoriel m'a été +- demandé par Ibiky avec l'Event-Extender 4. Voici une suggestion avec RME, l'énoncé a tout de même été simplifié. 
 
 ## Présentation 
-L'idée générale est que sur une carte, on peut avoir des tourelles, et des PNJ. Les tourelles visent les PNJ et le héros si ces derniers sont dans un périmètre de visibilité des tourelles. On part du principe que ce périmètre vaut 2. La problématique générale est que les tourelles et les PNJ sont invoqués dynamiquement et que l'on ne peut pas savoir combien de tourelles ou de PNJ seront présents sur la carte. 
+L'idée générale est que sur une carte, on peut avoir des tourelles, et des PNJ. Les tourelles visent les PNJ et le héros si ces derniers sont dans un périmètre de visibilité des tourelles. On part du principe que ce périmètre vaut 2 cases. La problématique générale est que les tourelles et les PNJ sont invoqués dynamiquement et que l'on ne peut pas savoir combien de tourelles ou de PNJ seront présents sur la carte. 
 
 L'évènement 1 sera nommé `allied` et l'évènement 2 sera nommé `tower`.
 
@@ -9,7 +9,7 @@ L'évènement 1 sera nommé `allied` et l'évènement 2 sera nommé `tower`.
 Les évènements tourelles et Pnj seront en fait des clones de deux évènements stockés sur une autre carte. Sur cette autre carte, mon évènement 1 sera un PNJ par défaut, dont le simple comportement sera de marcher dans des directions aléatoire (ou en suivant le héros :) ), et l'évènement 2 sera une tourelle. Nous nous occuperons de son code plus tard. 
 
 ### Invocation des évènements
-Une fois arrivé sur la carte, il faut invoquer les évènements. On va invoquer, par exemple 4,5 alliés et 2 tourelles. Pour ce faire, on fait un évènement automatique (car on ne peut pas invoquer d'évènement dans un processus parallèle qui boucle) et on crée les commandes suivantes : 
+Une fois arrivé sur la carte, il faut invoquer les évènements. On va invoquer, par exemple 4 ou 5 alliés et 2 tourelles. Pour ce faire, on fait un évènement automatique (car on ne peut pas invoquer d'évènement dans un processus parallèle qui boucle) et on crée les commandes suivantes : 
 
 ```ruby
 Appeler Script : invoke_event(33, 1, fresh_event_id, 1, 1)
