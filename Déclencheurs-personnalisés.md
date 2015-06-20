@@ -14,3 +14,6 @@ Si il existe déjà une condition d'enclenchement initiale de RPGMaker, elle se 
 
 #### Ignorer la condition initiale
 Par défaut, un déclencheur personnalisé complète le déclencheur initial. Il est possible d'occulter le déclencheur initial en utilisant `ignore_left{condition}`, à la place de `trigger`. Dans les évènements classiques, ce n'est absolument pas utile, cependant, plus tard dans ce didacticiel, vous en comprendrez l'utilité.
+
+##### Référencer l'identifiant du receveur
+Il est possible en utilisant `trigger{|id| ... }` ou `ignore_left{|id| ... }` qui rendra au sein du déclencheur la variable `id` accessible. (Qui référence l'ID de l'évènement qui exécute le déclencheur).
