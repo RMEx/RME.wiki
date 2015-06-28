@@ -3,7 +3,7 @@
 * [Home](Home)  
 * [Contribuer au projet](Contribuer-au-projet)  
 
-##[Documentation](https://github.com/RMEx/RME/blob/master/doc/README.md#rme--rpg-maker-extender)  
+##[Documentation](http://rmex.github.io/RMEDoc/)  
 
 ##Manuel d'utilisation
 
@@ -54,5 +54,6 @@
 
 **Pour les scripteurs**
 
+* [Classes et modules](https://github.com/RMEx/RME/blob/master/doc/Classes%20et%20modules.md)
 * [Les composantes de RPG Maker Extender](Les-composantes-de-RPG-Maker-Extender)
 * [Explication des délégations et des externalisations](Explication-des-délégations-et-des-externalisations)
