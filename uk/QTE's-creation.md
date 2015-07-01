@@ -1,25 +1,27 @@
-Les QuickTimeEvent, ou **QTE**, consistent à limiter le joueur dans ses actions. Par exemple, un QTE peut être une succession de touches à presser dans un bon ordre.
 
-RME dispose d'une commande très simple pour faciliter la création de QTE :
+Quick Time Events, or **QTE**, are a way to limit players' actions. Usually, a QTE consists in a series of keys that the user has to press in the correct order.
+
+RME provides a handy command to make QTE's creation easier:
 
 ##### [qte(key, time, *strict)](https://github.com/RMEx/RME/blob/master/doc/command_standard.md#qtekey-time-strict)
 
-> Attend la saisie d'une touche pendant une durée donnée. La commande renvoie true si la touche a été saisie, false sinon.
+> Waits the trigger of a key, during a certain period of time. The command returns true if the correct key has been triggered, false otherwise.
 
 
-> Nom|Type|Description
+> Name|Type|Description
 --- | --- | ---
-`key`|`Symbol`|Touche qu'il faut presser avant la fin
-`time`|`Fixnum`|Durée
-`*strict`|`Boolean`|Difficulté, si elle vaut true, aucune erreur admise, sinon erreurs admises. Par défaut vaut true;
+`key`|`Symbol`|Key that the player has to press before the period's end
+`time`|`Fixnum`|Period
+`*strict`|`Boolean`|Hardness, if this equals true, no mistake accepted, otherwise mistakes are allowed. By default this equals true.
 
-Concrètement, lorsque cette commande est appelée, on attendra la saisie de la touche dans le temps imparti. Par exemple :
+
+Concretely, when this command is called, we wait the key's triggering until the alloted time ends. For instance:
 
 ![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEA.png)
 
-Au déclenchement de l'évènement, attendra 60 frames. Si avant les 60 frames, le joueur appuie sur une autre touche que la touche `:A` (par défaut : `shift`), l'évènement affichera "Vous avez perdu". Si le temps est écoulé avant que le joueur ait pu appuyer sur la touche `:A`, l'évènement affichera aussi "Vous avez perdu", par contre, si le joueur appuie sur la bonne touche avant le temps imparti, l'évènement affichera "vous avez gagné".
+When the event starts, we will wait 60 frames. During these 60 frames, if the player presses a key which is not `:A` (by default, this key is set as : `:shift`), the event will display "Vous avez perdu". This same message will be displayed if the player has not pressed any key during these 60 frames. On the other side, if the key `:A` is indeed pressed before time runs out, the event will display "Vous avez gagné".
 
-Si l'attribut `strict` avait été mis à `false`, le joueur aurait eu le droit de faire des fautes durant le temps imparti. Cependant, je préfère les QTE où l'on n'a pas droit à l'erreur !
+If the `strict` attribute has been set to `false`, the player will have the opportunity to make several mistakes during the elapsed time. However, we prefer QTE where no mistakes are admitted !
 
 ## Exemple avec affichage d'image
 Voici un exemple de QTE avec affichage d'image :
