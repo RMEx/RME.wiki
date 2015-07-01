@@ -11,24 +11,24 @@ RME dispose d'une commande très simple pour faciliter la création de QTE :
 --- | --- | ---
 `key`|`Symbol`|Touche qu'il faut presser avant la fin
 `time`|`Fixnum`|Durée
-`*strict`|`Boolean`|Difficulté, si elle vaut true, aucune erreur admise, sinon erreurs admises. Par défaut vaut true;
+`*strict`|`Boolean`|Difficulté, si elle vaut true, aucune erreur n'est admise, sinon les erreurs sont admises. Par défaut, `strict` vaut true;
 
 Concrètement, lorsque cette commande est appelée, on attendra la saisie de la touche dans le temps imparti. Par exemple :
 
 ![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEA.png)
 
-Au déclenchement de l'évènement, attendra 60 frames. Si avant les 60 frames, le joueur appuie sur une autre touche que la touche `:A` (par défaut : `shift`), l'évènement affichera "Vous avez perdu". Si le temps est écoulé avant que le joueur ait pu appuyer sur la touche `:A`, l'évènement affichera aussi "Vous avez perdu", par contre, si le joueur appuie sur la bonne touche avant le temps imparti, l'évènement affichera "vous avez gagné".
+Lorsque l'événement sera déclenché, celui-ci sera bloqué en mode QTE pendant 60 secondes. Si avant les 60 frames, le joueur appuie sur une autre touche que la touche `:A` (par défaut : `shift`), l'évènement affichera "Vous avez perdu". Si le temps est écoulé avant que le joueur n'ait pu appuyer sur la touche `:A`, l'évènement affichera aussi "Vous avez perdu"; par contre, si le joueur appuie sur la bonne touche avant le temps imparti, l'évènement affichera "vous avez gagné".
 
 Si l'attribut `strict` avait été mis à `false`, le joueur aurait eu le droit de faire des fautes durant le temps imparti. Cependant, je préfère les QTE où l'on n'a pas droit à l'erreur !
 
-## Exemple avec affichage d'image
-Voici un exemple de QTE avec affichage d'image :
+## Exemple avec affichage d'images
+Voici un exemple de QTE avec affichage d'images :
 
 ![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEB.png)
 
-Concrètement, on affiche une image (qui correspond au caractère à afficher, moi ici, je n'utilise que des flèches). On le fait se déplacer (je fais un zoom) de la durée du QTE, et ensuite on vérifie le QTE, et on répète cette opération pour tous les éléments de la combinaison à vérifier. J'utilise des étiquettes pour ne dire qu'une fois si on a échoué ou non. (Ce QTE est très dur car je n'ai mis que 20 frames de délai !)
+Concrètement, on affiche une image (qui correspond ici à la touche fléchée sur laquelle le joueur devra appuyer). On la fait se déplacer (ici, il s'agit d'un zoom) pendant 20 frames, la durée du QTE (mais on peut bien évidemment spécifier une durée différente de celle du QTE). On définit ensuite la nature du QTE (comme vu précédement) dont on va vérifier la validité ou non pour effectuer des actions particulières. Enfin, on répète cette opération pour tous les éléments de la combinaison à vérifier. J'utilise des étiquettes pour ne dire qu'une fois si on a échoué ou non. (Ce QTE est très dur car je n'ai mis que 20 frames de délai !)
 
-Il faudrait évidemment effacer l'image 1 une fois que le QTE est fini.
+Il faudrait évidemment effacer l'image n°1, une fois le QTE fini.
 
 ## Génération de combinaison
 Cette dernière manière est tout de même peu pratique ! En effet, imaginons que nous ayons 250 actions dans notre QTE ! Nous allons voir une autre commande très pratique :
@@ -36,15 +36,15 @@ Cette dernière manière est tout de même peu pratique ! En effet, imaginons qu
 
 ##### random_combination(len, *keys)
 
-> Renvoie une combinaison (tableau itérable) aléatoire de la taille spécifiée en argument, composée des paramètres des touches passées en arguments. (par exemple : random_combination(5, :UP, :DOWN, :LEFT, :RIGHT ) )
+> Renvoie une combinaison aléatoire (sous la forme d'un tableau itérable) de la taille spécifiée en argument, composée des paramètres des touches passées en arguments. (par exemple : random_combination(5, :UP, :DOWN, :LEFT, :RIGHT ) )
 
 
 > Nom|Type|Description
 --- | --- | ---
-`len`|`Fixnum`|Args description
+`len`|`Fixnum`|Nombre de combinaisons à générer
 `*keys`|`Argslist`|Liste des touches pouvant constituer la combinaison
 
-Il s'agit d'un tableau, [pour ceux qui ne s'en souviennent pas, on peut parcourir des tableaux dans RME](https://github.com/RMEx/RME/wiki/Retour-de-commandes#acc%C3%A9der-%C3%A0-un-%C3%A9l%C3%A9ment-dun-tableau). Concrètement, il suffit de générer une combinaison, dans une variable par exemple, et de parcourir cette combinaison en affichant l'image correspondante. Démonstration :
+Il s'agit d'un tableau, [pour ceux qui ne s'en souviennent pas, on peut parcourir des tableaux dans RME](https://github.com/RMEx/RME/wiki/Retour-de-commandes#acc%C3%A9der-%C3%A0-un-%C3%A9l%C3%A9ment-dun-tableau). En pratique, il suffit de générer une combinaison, dans une variable par exemple, et de parcourir cette combinaison en affichant l'image correspondante. Démonstration :
 
 ![QTEA](http://www.biloucorp.com/BCW/Nuki/RME/QTEC.png)
 
@@ -76,4 +76,4 @@ Voici un petit rendu (trop lourd) des deux derniers exercices :
 
 ## Touches autorisées
 
-Toutes les touches décrites [ici](https://github.com/RMEx/RME/blob/master/doc/Devices__Keyboard.md#deviceskeyboard) sont autorisées. Cependant, je conseille de n'utiliser que celles de RPGMaker (c'est à dire :A, :C, :B, :UP, :DOWN, :LEFT, :RIGHT, :X, :Y, :Z, :L, :R ) car ce sont des touches pouvant être paramétrées par l'utilisateur.
+Toutes les touches décrites [ici](https://github.com/RMEx/RME/blob/master/doc/Devices__Keyboard.md#deviceskeyboard) sont autorisées. Cependant, je conseille de n'utiliser que celles de RPGMaker (__i.e:__ `:A`, `:C`, `:B`, `:UP`, `:DOWN`, `:LEFT`, `:RIGHT`, `:X`, `:Y`, `:Z`, `:L`, `:R`) car ce sont des touches pouvant être paramétrées par l'utilisateur.
