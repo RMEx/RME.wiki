@@ -51,7 +51,7 @@ Boucle
 Fin_boucle
 ```
 
-Le label `L[:iterator]` sera toujours compris entre zéro et le Afnombre d'ennemi (-1, car on commence à zéro). Cet itérateur nous permettra donc de faire des boucles qui ne se focaliseront que sur les ennemis, étape par étape.
+Le label `L[:iterator]` sera toujours compris entre zéro et le nombre d'ennemis (il est au début fixé à -1, car on réalise l'incrémentation au début de chaque tour de boucle). Cet itérateur nous permettra donc de faire des boucles qui ne se focaliseront que sur les ennemis, étape par étape.
 
 ## Afficher les jauges
 L'enjeu de cette partie est assez important car elle va permettre de comprendre l'intérêt de l'itérateur. Ici nous allons devoir afficher toutes les jauges pleines au dessus des monstres.  Pour ça, il va falloir boucler sur tous les monstres du groupe que l'on combat dans un évènement commun `[BattleGauge]DisplayGauges`:
