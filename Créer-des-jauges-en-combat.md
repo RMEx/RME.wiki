@@ -57,9 +57,9 @@ Le label `L[:iterator]` sera toujours compris entre zéro et le nombre d'ennemis
 L'enjeu de cette partie est assez important car elle va permettre de comprendre l'intérêt de l'itérateur. Ici nous allons devoir afficher toutes les jauges pleines au dessus des monstres.  Pour ça, il va falloir boucler sur tous les monstres du groupe que l'on combat dans un évènement commun `[BattleGauge]DisplayGauges`:
 
 ![Code](http://www.biloucorp.com/BCW/Nuki/RME/BJD.png)
-> Note, une petite modification dans la documentation fait que la commande monster_battler_height n'a pas plus besoin de l'ID du groupe en premier argument :), il n'est donc pas nécéssaire de l'utiliser.
+> Note, une petite modification dans la documentation fait que la commande monster_battler_height n'a pas plus besoin de l'ID du groupe en premier argument :), il n'est donc pas nécéssaire de l'utiliser. (L'image va être modifiée sous peu pour éviter toute confusion)
 
-Cette partie n'est pas vraiment complexe (même si elle le parait). Concrètement, on calcule les positions des jauges. Comme vous pouvez le voir, on se sert d'une addition d'un offset avec l'itérateur pour récupérer le bon identifiant d'image. Il y a quelques ajustements pour positionner correctement les jauges. Le `-33` est pour centrer la jauges au dessus de l'ennemi (la jauge fait 66pixels de large). L'usage de `max` permet de garantir que la jauge sera toujours visible, si un ennemi est trop grand et qu'elle doit sortir, elle sera affichée collée contre le haut de l'écran.
+Cette partie n'est pas vraiment complexe (même si elle le paraît). Concrètement, on calcule les positions des jauges. Comme vous pouvez le voir, on se sert d'une addition d'un offset avec l'itérateur pour récupérer le bon identifiant d'image. Il y a quelques ajustements pour positionner correctement les jauges. Le `-33` est là pour centrer la jauge au-dessus de l'ennemi (la jauge fait 66 pixels de large). L'usage de `max` permet de garantir que la jauge sera toujours visible, si un ennemi est trop grand et qu'elle doit sortir, elle sera affichée collée contre le haut de l'écran.
 
 On en profite aussi pour préparer les variables propres à chaque monstre qui stockent leurs points de vie.
 
