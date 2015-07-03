@@ -1,6 +1,6 @@
 > Cet élément fait partie de l'**incubateur**, il n'est donc pas "techniquement" achevé et validé.
 
-Cet ajout rend la customisation du système de combat de base possible. Il ne s'agit que d'une annotation pour dire qu'un évènement commun s'exécute en **comme un évènement en processus parallèle** durant un combat. On appelle ça un **court-circuitage** car on peut injecter des évènements riches (comme des affichages d'images) en cours de combat.
+Cet ajout rend la customisation du système de combat de base possible. Il ne s'agit que d'une annotation pour dire qu'un évènement commun s'exécute **comme un évènement en processus parallèle** durant un combat. On appelle ça un **court-circuitage** car on peut injecter des évènements riches (comme des affichages d'images) en cours de combat.
 
 ## Transformer un évènement commun en court-circuit
 Il est important de noter, comme dit dans l'introduction de ce paragraphe, que si on définit un évènement commun comme un court-circuit, il devient automatiquement "processus parallèle" durant le combat.
