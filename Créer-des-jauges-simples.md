@@ -43,7 +43,7 @@ Personnellement, voici le résultat que j'obtiens avec ce code :
 ![Rendu](http://www.biloucorp.com/BCW/Nuki/RME/renderJauge.gif)
 
 ### Utilisation des évènements de cartes
-Il est possible de se servir [des évènements](https://github.com/RMEx/RME/wiki/Ev%C3%A8nements-relatifs-aux-cartes) de cartes pour construire les jauges de manière plus automatique, pour ne pas avoir à répéter les évènements sur toutes les cartes nécessitant l'affichage de jauges (et que ce soit moins gourmand qu'un des évènements communs en processus parallèle). Par exemple, dans un script situé en dessous des scripts de RME, vous pouvez créer un script vierge "Map Events" dans lequel vous pourriez mettre :
+Il est possible de se servir [des évènements](https://github.com/RMEx/RME/wiki/Ev%C3%A8nements-relatifs-aux-cartes) de cartes pour construire les jauges de manière plus automatique, pour ne pas avoir à répéter les évènements sur toutes les cartes nécessitant l'affichage de jauges (et que ce soit moins gourmand que des évènements communs en processus parallèle). Par exemple, dans un script situé en dessous des scripts de RME, vous pouvez créer un script vierge "Map Events" dans lequel vous pourriez mettre :
 ```ruby
 map_onload(5, 6, 7, 8, 9, 39){
   picture_show(1, "jaugeB", 10, 10) # On affiche le fond de la jauge
