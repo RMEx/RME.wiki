@@ -21,7 +21,7 @@ Imaginons une carte (numéro 23) sur laquelle on peut trouver plusieurs évènem
 *    `SV[12, 3, 1]`, ici toutes les informations sont données, on appelle donc la variable n°1 de l'évènement 3, se trouvant sur la carte numéro 12
 
 ### Opérations sur les variables locales
-Tous les opérateurs présentés dans [la section sur les variables](https://github.com/RMEx/RME/wiki/Syntaxe-revisit%C3%A9e-pour-les-variables-et-les-interrupteurs#op%C3%A9rations-arithm%C3%A9tiques) sont compatibles avec les variables locales. Par exemple :
+Tous les opérateurs présentés dans [la section sur les variables](https://github.com/RMEx/RME/wiki/Variables-et-interrupteurs#Op%C3%A9rations-arithm%C3%A9tiques) sont compatibles avec les variables locales. Par exemple :
 *    `SV[5] += V[6]` : Ajoute à la variable locale 5 (située dans un évènement quelconque) la valeur de la variable 6
 *    `SV[1,2,3], V[2] = V[2], SV[1,2,3]` : intervertit les valeurs de la locale 3 située dans l'évènement 2 de la carte n°1 avec la valeur de la variable 2.
 
