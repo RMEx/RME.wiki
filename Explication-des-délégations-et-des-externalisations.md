@@ -48,7 +48,7 @@ class Conducteur
   end
 end
 ```
-A l'usage, il est possible de faire : `instanceDeConducteur.klaxonner`.
+À l'usage, il est possible de faire : `instanceDeConducteur.klaxonner`.
 Il est possible d'ajouter un paramètre à la méthode `delegate` qui changera le nom de la méthode au moment de la délégation. Par exemple :
 
 
