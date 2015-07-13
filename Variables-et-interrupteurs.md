@@ -56,14 +56,14 @@ Alors que les variables étaient munies d'opérations arithmétiques, les interr
 Comme pour les opérations arithmétiques, les opérations logiques peuvent être composées. Par exemple une expression telle que : `(S[1] and S[2]) or (not S[3])` (strictement équivalente à `(S[1] && S[2]) || (!S[3])`) est parfaitement valide.
 
 ###Constructions de valeur pour les interrupteurs
-Dans RPGMaker, on a tendance à ne faire que "activer" ou "désactiver" des interrupteurs. Pour activer (ou désactiver) un interrupteur on utilise en général une condition. Par exemple : `Si ma variable 5 est plus grande que 6, alors j'active l'interrupteur 3, sinon je le désactive".
+Dans RPGMaker, on a tendance à ne faire que "activer" ou "désactiver" des interrupteurs. Pour activer (ou désactiver) un interrupteur on utilise en général une condition. Par exemple : "Si ma variable 5 est plus grande que 6, alors j'active l'interrupteur 3, sinon je le désactive".
 C'est assez verbeux et long, alors que concrètement, l'expression `ma variable 5 est plus grande que 6` est déjà une expression qui vaut `true` ou `false`. Donc on pourrait simplifier ce genre de comportement par : `S[3] = ma variable 5 est plus grande que 6?`.
 Nous allons survoler, dans cette section, comment produire des valeurs valides pour un interrupteur. Combinés avec des opérateurs logiques, vous verrez qu'il sera possible de représenter énormément de cas de figure et donc d'économiser des conditions !
 
 ####Opérateurs de comparaison
 Il existe, dans Ruby, des opérateurs permettant la comparaison de valeurs. Nous allons en survoler quelques uns.
 *   `x == y` : renvoie `true` si est x égal à y, `false` sinon
-*   `x != y` : renvoie `true` si est x différent de y, `false` sinon. (Donc `x != y` est identique à !(x == y)`
+*   `x != y` : renvoie `true` si est x différent de y, `false` sinon. (Donc `x != y` est identique à !(x == y)`)
 *   `x > y` : renvoie `true` si est  x est strictement superieur à y, `false` sinon
 *   `x < y` : renvoie `true` si est  x est strictement inférieur à y, `false` sinon
 *   `x >= y` : renvoie `true` si est  x est superieur ou égal à y, `false` sinon
@@ -76,13 +76,13 @@ Comme vous pouvez le voir, le parenthèsage me permet de m'en sortir lors de la 
 Une condition (en Ruby ou dans un évènement) n'est exécutée que si son entrée vaut `true`. Sinon, elle rentre dans le `Sinon`, le `else`. Donc comme un interrupteur est, en amont, toujours égal à `true` ou `false`, la condition ne s'exécutant que si un interrupteur est activé peut se limiter à :
 ```
 Si Script : S[1] alors
-     code si l'interrupteur est acitvé
+     code si l'interrupteur est activé
 Sinon
      code si l'interrupteur n'est pas activé
 fin condition
 ```
 Tout ce qui a été survolé précédemment est donc toujours d'actualité dans les conditions. Par exemple, je peux tout à fait formuler une question de cette forme :
-`Si Script > V[1] == 10 and (V[3] + 4 > V[10]) and (not S[5])`
+`Si Script : V[1] == 10 and (V[3] + 4 > V[10]) and (not S[5])`
 Qui en français, correspondrait à "Si la variable 1 est égal à 10 et que la somme de la valeur de la variable 3 et 4 est plus grand que la valeur de la variable 10 et que l'interrupteur 5 est désactivé".
 
 ##Pointeurs
