@@ -80,7 +80,7 @@ Prenons la commande `picture_show` comme exemple (parce qu'elle est longue, et u
 `id`|`Fixnum`|ID de l'image
 `name`|`String`|Nom de l'image (sans l'extension)
 `*x`|`Fixnum`|Position en X de l'image (par défaut 0)
-`*y`|`Fixnum`|Position en X de l'image (par défaut 0)
+`*y`|`Fixnum`|Position en Y de l'image (par défaut 0)
 `*origin`|`Fixnum`|Origine de l'image, 0 = Haut gauche, 1 = centré, [x,y] = orienté autours de X,Y, par défaut, zéro
 `*zoom_x`|`Fixnum`|Zoom sur la largeur de l'image par défaut 100 (pour 100%)
 `*zoom_y`|`Fixnum`|Zoom sur la hauteur de l'image par défaut 100 (pour 100%)
