@@ -31,7 +31,7 @@
 *  [Evènements relatifs aux cartes](Evènements-relatifs-aux-cartes)
 *  [Déclencheurs personnalisés](Déclencheurs-personnalisés)
 *  [Déclencheurs en combat](Déclencheurs-en-combat)
-*  [Sélecteurs d'évènements](Sélecteurs-d'évènements)
+*  [Sélecteurs](Sélecteurs)
 *  [Micro Evènements](Micro-Evènements) 
 
 **Outillage avancé**
