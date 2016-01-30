@@ -33,7 +33,7 @@ Il est aussi possible, très simplement, de créer un sélecteur qui comprend l'
 
 ### Selecteurs pour un seul évènement
 Il existe deux sélecteurs qui renvoient un seul évènement trouvé dans la liste des évènements. Il s'agit de 
-`once_events{|id| generateur}` qui renverra le premier ID d'évènement correspondant au générateur et `once_random_event{|id| generateur}` qui renverra un ID aléatoire d'un évènement correspondant au générateur. Pour les deux commandes, si aucun évènement ne correspond au sélecteur, elles renvoient `nil`.
+`once_event{|id| generateur}` qui renverra le premier ID d'évènement correspondant au générateur et `once_random_event{|id| generateur}` qui renverra un ID aléatoire d'un évènement correspondant au générateur. Pour les deux commandes, si aucun évènement ne correspond au sélecteur, elles renvoient `nil`.
 
 ###Exclure des évènements
 Parfois, les générateurs prennent un peu trop d'évènements à notre goût et nous aimerions pouvoir en retirer quelques un. Pour ça on peut se servir de `not`. Par exemple, `all_events.not(0)` renverra un sélecteur comprenant tous les évènements **sauf** le héros. Comme pour le sélecteur simple, on peut passer à `not` une infinité d'identifiant. Par exemple : `get_events{|id| id%2 == 0}.not(2, 4, 16, 38)` est un sélecteur qui sélectionnera tous les évènements dont les ID's sont paires sauf les évènements 2, 4, 16 et 38.  
