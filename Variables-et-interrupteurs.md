@@ -23,7 +23,7 @@ Il existe une série d'opérateur en plus de `+` et `*`, voici une liste rapide 
 
 *    `+` Addition, par exemple `V[1] = V[2] + V[3]`
 *    `-` Soustraction, par exemple `V[5] = V[3] - 3`
-*    `*` Multiplication, par exemple `V[10] = 7 * V[9]`
+*    `*` Multavaitiplication, par exemple `V[10] = 7 * V[9]`
 *    `/` Division entière (5/2 = 2), par exemple `V[8] = 2/4 + (V[11] / 3)`
 *    `**` Puissance (3 ** 2 = 9), par exemple `V[6] = V[1] ** V[2]`
 *    `%` Modulo, le reste de la division entière, par exemple `V[1] = V[2] % 4`
@@ -55,12 +55,12 @@ Alors que les variables étaient munies d'opérations arithmétiques, les interr
 
 Comme pour les opérations arithmétiques, les opérations logiques peuvent être composées. Par exemple une expression telle que : `(S[1] and S[2]) or (not S[3])` (strictement équivalente à `(S[1] && S[2]) || (!S[3])`) est parfaitement valide.
 
-###Constructions de valeur pour les interrupteurs
+### Constructions de valeur pour les interrupteurs
 Dans RPGMaker, on a tendance à ne faire que "activer" ou "désactiver" des interrupteurs. Pour activer (ou désactiver) un interrupteur on utilise en général une condition. Par exemple : `Si ma variable 5 est plus grande que 6, alors j'active l'interrupteur 3, sinon je le désactive". 
 C'est assez verbeux et long, alors que concrètement, l'expression `ma variable 5 est plus grande que 6` est déjà une expression qui vaut `true` ou `false`. Donc on pourrait simplifier ce genre de comportement par : `S[3] = ma variable 5 est plus grande que 6?`. 
 Nous allons survoler, dans cette section, comment produire des valeurs valides pour un interrupteur. Combinés avec des opérateurs logiques, vous verrez qu'il sera possible de représenter énormément de cas de figure et donc d'économiser des conditions !
 
-####Opérateurs de comparaison
+#### Opérateurs de comparaison
 Il existe, dans Ruby, des opérateurs permettant la comparaison de valeurs. Nous allons en survoler quelques uns.
 *   `x == y` : renvoie `true` si est x égal à y, `false` sinon
 *   `x != y` : renvoie `true` si est x différent de y, `false` sinon. (Donc `x != y` est identique à !(x == y)`
@@ -72,7 +72,7 @@ Il existe, dans Ruby, des opérateurs permettant la comparaison de valeurs. Nous
 Au travers de ces opérateurs il est possible de composer des expressions plus complexes. Par exemple, si je veux activer un interrupteur si ma variable 13 est plus grande que ma variable 12, et que la somme de ma variable 7 et de ma variable 8 donne un multiple de deux ou simplement que l'interrupteur est déjà activé, je pourrais simplement écrire ça : `S[1] = S[1] or ((V[13] > V[12]) and (V[7] + V[8])%2 == 0)`. 
 Comme vous pouvez le voir, le parenthèsage me permet de m'en sortir lors de la rédaction d'expressions complexes.
 
-###Note sur les conditions
+### Note sur les conditions
 Une condition (en Ruby ou dans un évènement) n'est exécutée que si son entrée vaut `true`. Sinon, elle rentre dans le `Sinon`, le `else`. Donc comme un interrupteur est, en amont, toujours égal à `true` ou `false`, la condition ne s'exécutant que si un interrupteur est activé peut se limiter à : 
 ```
 Si Script : S[1] alors
