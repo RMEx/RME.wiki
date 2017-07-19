@@ -1,8 +1,8 @@
-##Installation manuelle (non recommandée)
+## Installation manuelle (non recommandée)
 
 Concrètement, vous pourriez vous rendre dans le répertoire [RME/src](https://github.com/RMEx/RME/tree/master/src), et copier-coller **dans l'ordre ci-dessous** le contenu de chacun des fichiers .rb du répertoire... dans les scripts de vos projets... au-dessus de Main...
 
->```
+```
 * SDK
 * Database
 * Internal
@@ -20,7 +20,7 @@ Mais non, vraiment, la méthode suivante ne prend que quelques secondes.
 
 ***
 
-##Installation avec RMEBuilder
+## Installation avec RMEBuilder
 
 Essayer RMEBuilder, c'est l'adopter.  
 
