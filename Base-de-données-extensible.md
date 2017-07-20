@@ -54,10 +54,10 @@ end
 Où la clé primaire serait l'id de la Quête représenté statiquement.
 Chaque champ doit impérativement être typé pour qu'à chaque insertion, il y ait une conversion dans le bon type (si possible).
 
-####A propos de la clé primaire
+#### A propos de la clé primaire
 La clé primaire correspond à l'index d'un enregistrement. Elle doit donc toujours impérativement être définie (et à l'insertion nous verrons qu'elle doit toujours être unique !)
 
-####Survol des types possibles
+#### Survol des types possibles
 Les types sont une petite coquetterie (mise en place par éthique et morale !) qui permettent plus de fiabilité dans la réalisation d'une base de données. Avant de se lancer dans la création d'une table, il est donc nécéssaire de bien réfléchir à son système de type :)
 
 *    `integer` type qui représente les nombre entiers
@@ -75,7 +75,7 @@ Les types sont une petite coquetterie (mise en place par éthique et morale !) q
 *    `poly` type qui représente une donnée RGSS/Ruby quelconque (donc un affreux type qui peut prendre n'importe quel type... beurk)
      * _Autre nom_ : `polymorphic` `script` `rgss`
 
-#####Types issus du RGSS
+##### Types issus du RGSS
 Les types du RGSS sont un petit peu particuliers, car ils stockent juste l'ID d'un élément de la base de données originale et lorsque on les appelle, ils donnent l'objet Ruby s'y référant. (C'est un outil pratique pour faire des relations avec la base de données de RM de manière propre)
 
 *    `actor` type qui représente un actor (un héros)
@@ -93,11 +93,11 @@ Les types du RGSS sont un petit peu particuliers, car ils stockent juste l'ID d'
 
 Comme dit dans l'introduction de cette section ces types permettent de faciliter l'accès à des données statiques de RPG Maker. Ils ne peuvent pas être utilisés comme des clés primaires.
 
-#####Le type particulier, la Liste
+##### Le type particulier, la Liste
 Il arrive parfois qu'un champ doive être une liste de données, pour ça il existe un constructeur de type qui prend une liste : 
 *    `list :type, :nom` : Il est aussi possible d'imbriquer les listes (de faire des listes de listes de listes d'entiers par exemple), mais pour ceux qui ne veulent pas s'embêter avec de la déduction de type, vous n'avez qu'à utiliser l'__affreux type polymorphe__ :)
 
-#####Un dernier exemple pour la route
+##### Un dernier exemple pour la route
 ```ruby
 # Une table super cheloue
 class Table_Louche < Static::Table
@@ -110,7 +110,7 @@ class Table_Louche < Static::Table
 end
 ```
 
-#####Connaitre le schéma d'une table
+##### Connaitre le schéma d'une table
 InGame, il est possible de connaître le schéma d'une table, sans devoir aller le lire dans l'éditeur de script. En effet, il suffit de faire : `Table.schema`, où Table est le nom de la table. Par exemple, pour notre exemple précédent, il faudrait faire `Table_Louche.schema`. 
 
 ## Insertion dans la base de données dynamique
@@ -131,18 +131,18 @@ Si une table est supprimée, son fichier `csv` est déplacé dans `Database/back
 ![Un gros gif](http://biloucorp.com/BCW/Nuki/RME/exDB.gif)
 
 
-###Accès aux champs
+### Accès aux champs
 >Pour cette partie, une connaissance des `tableaux`/`hash` est fortemment conseillée ;)
 
 C'est bien mignon de pouvoir faire des insertions, mais si l'on ne peut récupérer des informations d'une table, ça ne sert pas à grand chose : 
 
-#####Nombre d'enregistrement dans une table
+##### Nombre d'enregistrement dans une table
 Il est très facile de connaître le nombre d'enregistrements d'une table, il suffit d'utiliser la méthode `count` sur cette table. Par exemple, pour avoir le nombre de quêtes sauvées : `Quest.count`. 
 
-#####Accéder à un record en particulier
+##### Accéder à un record en particulier
 Pour cela, il suffit de faire : `Table[Sa clé primaire]`. Par exemple, `Quest[1]` renverra l'objet Quest `(1, "Tuer les slimes", "Il faut tuer 10 slimes", 100, 200)`. De même, pour accéder à un champ, il suffit de le faire suivre du champ. Si je veux le nom de la Quête 1, je n'ai qu'a faire `Quest[1].name`.
 
-#####Itération sur une table
+##### Itération sur une table
 Il est possible d'effectuer une itération sur une table, au moyen de `Table.each{|pk, record| faite ce que vous voulez ici}`, par exemple, pour afficher le nom de toutes les quêtes via leur clé primaire, il suffit de faire : 
 ```ruby
 Quest.each do |pk, record|
@@ -151,10 +151,10 @@ end
 ```
 L'itération sur une table fonctionne comme l'itération sur un Hash, ou l'index est la clé primaire du record.
 
-#####Renvoyer tous les records
+##### Renvoyer tous les records
 Il suffit d'utiliser `Table.all`, par exemple : `Quest.all` renvoie tous les objets quests.
 
-###Cas particuliers dans le mode Dynamique
+### Cas particuliers dans le mode Dynamique
 Comme il a été dit dans les sections précédentes, la base de données __dynamique__ permet, a contrario de la base de données __statique__ de tenir en compte les changements en cours de jeu. Il est donc possible de modifier les enregistrements. Ajouter/Supprimer/Editer des records. La procédure d'insertion est la même que pour la base de données statique. Mais elle peut être utilisée partout et sauvegarde les changements.
 
 *    `Table.delete(Primary_key)` Supprimera de la table le record correspondant à la clé primaire passée en argument.
@@ -167,7 +167,7 @@ Pour la modification des champs, il suffit d'accèder au champ et d'en modifier 
 
 `Game_Quest[10].finished = true`, la quête dynamique dont l'ID est 10 aura l'attribut `finished` mis à `true`. Rien de bien compliqué.
 
-###Mapping de la base de données standard
+### Mapping de la base de données standard
 Histoire de faire profiter de la très agréable syntaxe du système de base de données à toutes les données RM, le script construit des tables (statiques) référentes à la base de données standard de RPG Maker. Elles sont préfixées de `VXACE_` et leur nom est en majuscule : 
 
 *    `VXACE_ACTOR`
@@ -185,7 +185,7 @@ Histoire de faire profiter de la très agréable syntaxe du système de base de 
 
 Toutes ces tables sont disponnibles et ont peut leur appliquer les mêmes fonctions qu'aux tables statiques. Pour connaître leur champ, il suffit de se rendre dans la documentation du module `RPG` de RPG Maker VX Ace. Leur type a été inféré intelligemment et donc les données sont typées (y compris les listes).
 
-####Spécification de la table VXACE_MAP
+#### Spécification de la table VXACE_MAP
 Cette table est un peu particulière car elle fusionne les informations de `MapInfo` et `Map`. Il est donc possible d'accéder aux champs des deux structures via un seul record. Par exemple, obtenir les notes d'une carte revient à faire : `VXACE_MAP[ID].note`.
 
 ### Tables internes
