@@ -7,7 +7,7 @@ RME dispose d'une commande très simple pour faciliter la création de QTE :
 > Attend la saisie d'une touche pendant une durée donnée. La commande renvoie true si la touche a été saisie, false sinon.
 
 
-> Nom|Type|Description  
+Nom|Type|Description  
 --- | --- | ---  
 `key`|`Symbol`|Touche qu'il faut presser avant la fin  
 `time`|`Fixnum`|Durée  
@@ -38,8 +38,7 @@ Cette dernière manière est tout de même peu pratique ! En effet, imaginons qu
 
 > Renvoie une combinaison (tableau itérable) aléatoire de la taille spécifiée en argument, composée des paramètres des touches passées en arguments. (par exemple : random_combination(5, :UP, :DOWN, :LEFT, :RIGHT ) )
 
-
-> Nom|Type|Description  
+Nom|Type|Description  
 --- | --- | ---  
 `len`|`Fixnum`|Args description  
 `*keys`|`Argslist`|Liste des touches pouvant constituer la combinaison  
@@ -57,8 +56,7 @@ Faire un QTE infini fonctionne presque exactement de la même manière, sauf qu'
 
 > Renvoie un élément au hasard du tableau (ou de la liste d'argument)
 
-
-> Nom|Type|Description  
+Nom|Type|Description  
 --- | --- | ---  
 `*elts`|`ArgsList`|éléments dans lesquels piocher un élément aléatoire. Soit pick_random(a, b, c, d...etc.) soit pick_random([a,b,c,d...etc])  
 
