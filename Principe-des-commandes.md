@@ -70,12 +70,12 @@ Cependant pas de panique, la documentation spécifie chaque fois la valeur par d
 #### Exemple de lecture de la documentation pour une commande
 Prenons la commande `picture_show` comme exemple (parce qu'elle est longue, et utilise plusieurs types d'arguments !)
 
-> ##### picture_show(id, name, *x, *y, *origin, *zoom_x, *zoom_y, *opacity, *blend_type)
+##### picture_show(id, name, *x, *y, *origin, *zoom_x, *zoom_y, *opacity, *blend_type)
 
-> > Affiche une image à l'écran
+> Affiche une image à l'écran
 
   
-> > Nom|Type|Description  
+> Nom|Type|Description  
 --- | --- | ---  
 `id`|`Fixnum`|ID de l'image  
 `name`|`String`|Nom de l'image (sans l'extension)  
@@ -90,7 +90,7 @@ Prenons la commande `picture_show` comme exemple (parce qu'elle est longue, et u
 On voit que ses arguments minimes sont `id` et `name`. Donc pour afficher l'image "lol.png", en tant qu'image 1, il me suffit de faire : `picture_show(1, "lol")`.   
 
 Maintenant voyons plusieurs cas de figure : 
-*    `picture_show(1, "lol", 10, 20)`  
+*    `picture_show(1, "lol", 10, 20)`  > > 
 Affichera l'image 1, le fichier "lol", à 10 pixels de la gauche et 20 pixels du haut
 *    `picture_show(1, "lol", 10, 20, 1)`   
 La même chose, sauf que l'image sera positionnée par rapport à son centre (origine : 1 = centré)
