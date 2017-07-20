@@ -21,7 +21,7 @@ Si on prend par exemple une commande qui renvoie un tableau :
 **[actor_armors(id)](https://github.com/RMEx/RME/blob/master/doc/command_actors.md#actor_armorsid)**
 > renvoie le tableau des ID's des armures équipées du héros référencé par son ID  
 
-> Nom|Type|Description  
+Nom|Type|Description  
 --- | --- | ---  
 `id`|`Fixnum`|ID de l'acteur 
 
