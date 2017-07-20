@@ -110,7 +110,7 @@ Notre système ne tient pas compte des monstres cachés et leur affiche tout de 
 > renvoie true si l'ennemi en combat référencé par sa position en combat est invisble, false sinon
 
   
-> Nom|Type|Description  
+Nom|Type|Description  
 --- | --- | ---  
 `position`|`Fixnum`|Position du monstre en combat (0 = premier) (attention ce n'est pas l'ID du monstre dans la base de données!!!)  
 
