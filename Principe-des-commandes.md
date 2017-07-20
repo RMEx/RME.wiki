@@ -75,7 +75,7 @@ Prenons la commande `picture_show` comme exemple (parce qu'elle est longue, et u
 > Affiche une image à l'écran
 
   
-> Nom|Type|Description  
+Nom|Type|Description  
 --- | --- | ---  
 `id`|`Fixnum`|ID de l'image  
 `name`|`String`|Nom de l'image (sans l'extension)  
