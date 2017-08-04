@@ -46,5 +46,7 @@ Il suffit de modifier le fichier `Database/tables/ITextProfile.csv`. Comme pour 
 
 N'hésitez pas à créer le plus de profils possibles, notamment pour les dégats, par exemple!
 
+> Attention, la taille doit être comprise entre 7 et 96 (ni plus ni moins) !
+
 ## Suppression des couleurs et des profils par défaut
 Si jamais vous auriez supprimé par inadvertance des éléments par défaut, vous pouvez déplacer les tables concernées dans `Database/backups` et relancer le jeu. Les tables seront reconstruites avec les éléments par défaut, et vous pourrez copier/coller les éléments ajoutés depuis le backup.
