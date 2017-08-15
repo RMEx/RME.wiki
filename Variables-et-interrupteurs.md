@@ -30,11 +30,11 @@ Il existe une série d'opérateur en plus de `+` et `*`, voici une liste rapide 
 
 ### Simplification syntaxique 
 Il existe un petit raccourcis syntaxique pour compresser certaines expressions : 
-*     `x += y` : `x = x + y`
-*     `x -= y` : `x = x - y`
-*     `x /= y` : `x = x / y`
-*     `x *= y` : `x = x * y`
-*     `x %= y` : `x = x % y`
+*  `x += y` : `x = x + y`
+*  `x -= y` : `x = x - y`
+*  `x /= y` : `x = x / y`
+*  `x *= y` : `x = x * y`
+*  `x %= y` : `x = x % y`
 
 Cette notation peut être évidemment plus complexe. Par exemple : `V[1] += (10 * (V[2] ** 2))`. 
 Comme pour les opérations arithmétiques classiques, les parenthèses permettent de changer les priorités des opérations.
