@@ -4,8 +4,6 @@
 Il propose une collection d'outils pour favoriser la personnalisation d'un projet RPG Maker.
 Il est le fruit du travail de plusieurs personnes et toute contribution est la bienvenue.
 
-> Attention, RME n'est pas encore sorti en version beta. Tout ce qui est disponible ici est susceptible de changer dans les jours, semaines à venir.
-
 ![Youhou](http://i19.servimg.com/u/f19/17/21/39/59/final13.png)
 
 ## Principe général
