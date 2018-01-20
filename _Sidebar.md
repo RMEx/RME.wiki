@@ -24,7 +24,6 @@
 *  [Principe des commandes](Principe-des-commandes)
  * [Valeur de retour des commandes](Retour-de-commandes)
 *  [Liste des commandes RME](http://rmex.github.io/RMEDoc)
-*  [Comparatif RME - EventExtender4](https://github.com/RMEx/RME/blob/master/ee4_report.tsv)
 
 **Evènements enrichis**
 
