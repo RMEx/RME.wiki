@@ -9,8 +9,7 @@
 
 **Introduction**
 
-* [Installation](Installation)
-* [Mise à jour](Mise-à-jour)
+* [Installation & mise à jour](Installation)
 
 **Syntaxe revisitée**
 
