@@ -52,6 +52,6 @@
 
 **Pour les scripteurs**
 
-* [Classes et modules](https://github.com/RMEx/RME/blob/master/doc/Classes%20et%20modules.md)
+* [Notes pour les scripteurs](https://github.com/RMEx/RME/blob/master/src/README.md)
 * [Les composantes de RPG Maker Extender](Les-composantes-de-RPG-Maker-Extender)
 * [Explication des délégations et des externalisations](Explication-des-délégations-et-des-externalisations)
