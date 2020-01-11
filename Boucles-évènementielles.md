@@ -6,6 +6,7 @@
 Quand on construit des systèmes évènementiels, on manipule très souvent des boucles. Même si les boucles RPGMaker permettent de faire énormément, elles sont tout de même très verbeuses. En effet, on ne dispose que de deux primitives pour construire des boucles : 
 - `Créer une boucle` ;
 - `Sortir de la boucle` (ou encore `Aller à l'étiquette`).
+
 Dans beaucoup de cas, c'est parfaitement suffisant. Par exemple si je veux effectuer un système complexe en évènement, il est possible d'économiser les pages en respectant cette structure : 
 
 ![Un système classique](http://rmex.github.io/images/loop-1.png)
