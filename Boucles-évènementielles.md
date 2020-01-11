@@ -121,4 +121,32 @@ De même qu'il existe des commandes RME qui renvoie des tableaux. Par exemple, l
 [team_members](http://rmex.github.io/RMEDoc/#team_members), qui renverra, dans un tableau, la liste 
 de tous les identifiants de l'équipe. Avec un peu d'astuce, il est possible de faire très facilement des systèmes relativement complexes : 
 
-![Say Hello to the RMEx Team](https://rmex.github.io/images/loop-8.png)
+![Iteration sur l'équipe](https://rmex.github.io/images/loop-8.png)
+
+### `loop_for` et les Selecteurs
+
+Les [Selecteurs](https://github.com/RMEx/RME/wiki/S%C3%A9lecteurs) sont une fonctionnalité puissante de RME,
+ils permettent d'appliquer des "batches" de modification à plusieurs évènements, images etc. Cependant, 
+pour qu'il selecteur puisse être utiliser avec une commande, il faut que la commande ait été prévue pour. Or,
+il existe beaucoup de commandes qui n'ont pas été pensées pour fonctionner avec les sélecteurs. Par exemple,
+la commande [event_jump](http://rmex.github.io/RMEDoc/#event_jump).
+
+Pas de panique, les boucles, et spécifiquement `loop_for` permet de palier très facilement à ce problème. 
+En effet, la boucle `loop_for` peut parfaitement prendre un selecteur en argument ! Par exemple, imaginons
+que je veuille faire sauter l'ensemble des événements sur place ! Rien de plus simple : 
+
+![Tout le monde saute](https://rmex.github.io/images/loop-9.png)
+
+### Pour conclure !
+
+Les décorateurs de boucles sont une fonctionnalité puissante qui permet de réduire énormément de lignes de 
+code évènementiel tout en restant, selon moi, lisible. De plus, ils se marient parfaitement avec les 
+sélecteurs et offrent plus de fonctionnalités ! N'hésitez pas à vous en servir et surtout, si vous trouvez
+des soucis (ou des problèmes d'ergonomies), n'hésitez surtout pas 
+[à nous le communiquer](https://github.com/RMEx/RME/issues/new/choose) pour que l'on puisse le corriger au
+plus vite. (Poussez le système dans ses limites en  imbriquant des boucles). 
+
+#### Inspiration
+
+Ce système à été initalement implémenté par @Grim dans PICOMV, et je me suis grandement inspiré de son
+implémentation et de ses choix de designs (avec son accord). Merci à lui ! 
