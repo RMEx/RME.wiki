@@ -21,9 +21,12 @@
 **Commandes**
 
 *  [Principe des commandes](Principe-des-commandes)
- * [Valeur de retour des commandes](Retour-de-commandes)
+*  [Valeur de retour des commandes](Retour-de-commandes)
 *  [Liste des commandes RME](http://rmex.github.io/RMEDoc)
+
+**Valeurs constantes**
 *  [Touches du clavier](https://github.com/RMEx/RME/wiki/Touches-clavier)
+*  [Fonctions d'interpolation](https://github.com/RMEx/RME/wiki/Fonctions-d'interpolation)
 
 **Evènements enrichis**
 
@@ -36,7 +39,7 @@
 **Outillage avancé**
 
 * [Bases de données extensibles](Base-de-données-extensible)
- *  [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](Définitions-de-profils-et-couleurs-pour-l'afficheur-de-textes-à-l'écran)
+* [Définitions de profils et couleurs pour l'afficheur de textes à l'écran](Définitions-de-profils-et-couleurs-pour-l'afficheur-de-textes-à-l'écran)
 
 ---  
 
