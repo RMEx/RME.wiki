@@ -108,3 +108,17 @@ il suffit d'inverser nos deux paramètres de `loop_range(x, y)`. Par exemple :
 ![Un système de comptage avec loop_range et loop_state](https://rmex.github.io/images/loop-6.png)
 
 Simple !
+
+### Aller plus loin avec `loop_for`
+
+Actuellement, nous n'avions que manipulé des intervalles numériques. La commande `loop_for` prend un tableau et 
+`loop_state` aura la valeur de chaque cellule du tableau. Par exemple, si je voulais que notre compteur "dise
+bonjour à Joke, Grim et Zangther", je pourrais faire quelque chose comme ça : 
+
+![Say Hello to the RMEx Team](https://rmex.github.io/images/loop-7.png)
+
+De même qu'il existe des commandes RME qui renvoie des tableaux. Par exemple, la commande 
+[team_members](http://rmex.github.io/RMEDoc/#team_members), qui renverra, dans un tableau, la liste 
+de tous les identifiants de l'équipe. Avec un peu d'astuce, il est possible de faire très facilement des systèmes relativement complexes : 
+
+![Say Hello to the RMEx Team](https://rmex.github.io/images/loop-8.png)
