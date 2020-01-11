@@ -99,3 +99,12 @@ nous utilisons `loop_state` avec `loop_range(12, 22)`, a la première étape, `l
 Sans plus attendre, réécrivons notre système avec `loop_range` ! 
 
 ![Un système de comptage avec loop_range et loop_state](https://rmex.github.io/images/loop-5.png)
+
+Cette fois-ci, nous n'avons plus besoin du "+1" qui nous ennuyait dans les exemples précédents ! C'est le 
+décorateur qui va aller "piocher" la bonne valeur dans l'intervalle. Imaginons maintenant que nous voudrions...
+pour une raison obscure, que notre compteur parte du nombre choisi et déscende jusqu'a 1 ? Rien de plus simple,
+il suffit d'inverser nos deux paramètres de `loop_range(x, y)`. Par exemple :
+
+![Un système de comptage avec loop_range et loop_state](https://rmex.github.io/images/loop-6.png)
+
+Simple !
