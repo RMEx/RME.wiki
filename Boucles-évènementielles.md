@@ -46,9 +46,25 @@ incrémentation) :
 
 La logique d'incrémentation du compteur est encodé dans la fonction `loop_step`, il ne faut donc plus s'en
 soucier ! Par contre, pour ceux qui essaient le code, vous remarquerez qu'au premier passage, `loop_step` vaut
-`0`. C'est parce que la commande compte le nombre de fois que l'on a "traversé" la boucle.
+`0`. C'est parce que la commande compte le nombre de fois que l'on a "traversé" la boucle. Pour avoir
+exactement le même comportement que dans la version "pure event-making", il faudrait modifier l'attribution
+de la variable de cette manière : `V[2] = loop_step + 1`. Mais c'est du détail !
 
 > Il est bien sûr possible d'imbriquer des boucles, la commande restera cohérente (et si ce n'est pas le cas, 
 > c'est un bug, et il en faut pas hésiter [à nous le communiquer](https://github.com/RMEx/RME/issues/new/choose)
 > pour que nous puissions le corriger !
 
+Bon, c'est "un peu plus court", mais je dois toujours gérer la logique "de sortie de la boucle". Heureusement, RME offre **des décorateurs aux boucles pour construire des boucles plus expressives**. 
+
+
+### Une boucle qui implémente un compteur
+
+Essayons de raccourcir notre système en utilisant la commande `loop_times`. Cette commande est un **décorateur**
+**de boucles**. Il doit **impérativement** être utilisé juste avant une boucle, et il va "modifier" le
+comportement de la boucle. Ici, la commande `loop_times(N)` va permettre de dire à la boucle : 
+
+> J'aimerais que tu t'exécutes N fois avant de sortir
+
+De ce fait, plus besoin d'écrire nos conditions de sorties. Essayons de voir ce que cela donne : 
+
+![Un système de comptage](http://rmex.github.io/images/loop-4.png)
