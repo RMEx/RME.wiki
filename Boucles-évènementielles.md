@@ -68,3 +68,6 @@ comportement de la boucle. Ici, la commande `loop_times(N)` va permettre de dire
 De ce fait, plus besoin d'écrire nos conditions de sorties. Essayons de voir ce que cela donne : 
 
 ![Un système de comptage](http://rmex.github.io/images/loop-4.png)
+
+Cette fois-ci, on n'a plus du tout de conditions dans notre boucle. Par contre, rien ne vous empêche de tout
+de même sortir de la boucle. Sachez juste que quand vous "reviendrez" dans la boucle, elle repartira de zéro.
