@@ -25,5 +25,7 @@ Concrètement, notre système est très proche du squelette présenté précéde
 - la boucle de calcul ;
 - après la boucle, la phase de conclusion.
 
-Dans le cas des compteurs, il faut d'abord avoir *une variable* qui représente *l'objectif*, ensuite *une autre variable* qui représente *l'état courant* (on appelle souvent ça un *itérateur*). 
-Ensuite, dans la boucle on défini une *condition de sortie* pour définir quand le système à fini de compter. Ensuite on a le corps du système, *l'action qui doit être répétée*. Et après notre boucle, la *phase de conclusion*.
+Dans le cas des compteurs, il faut d'abord avoir **une variable** qui représente **l'objectif**, 
+ensuite **une autre variable** qui représente **l'état courant** (on appelle souvent ça un *itérateur*). 
+Ensuite, dans la boucle on défini une **condition de sortie** pour définir quand le système à fini de compter. Ensuite on a le corps du système, **l'action qui doit être répétée**. Et après notre boucle, 
+la **phase de conclusion**.
