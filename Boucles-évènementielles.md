@@ -10,14 +10,14 @@ Quand on construit des systèmes évènementiels, on manipule très souvent des 
 
 Dans beaucoup de cas, c'est parfaitement suffisant. Par exemple si je veux effectuer un système complexe en évènement, il est possible d'économiser les pages en respectant cette structure : 
 
-![Un système classique](http://rmex.github.io/images/loop-1.png)
+![Un système classique](https://rmex.github.io/images/loop-1.png)
 
 Même si c'est une approche commode de procéder, il arrive parfois que dès lors que l'on veuille travailler sur des boucles un peu plus spécifiques, par exemple, des boucles qui doivent maintenir un compteur, il faille écrire plus de code. On arrive souvent à des boucles très verbeuses/longues pour, au final, n'exécuter qu'une toute petite tâche. 
 
 ### Un premier scénario
 Imaginons que nous voudrions faire compter un personnage jusqu'à un nombre décidé par le joueur. Voici comment il serait possible de procéder naïvement : 
 
-![Un système de comptage](http://rmex.github.io/images/loop-2.png)
+![Un système de comptage](https://rmex.github.io/images/loop-2.png)
 
 Concrètement, notre système est très proche du squelette présenté précédemment, on retrouve : 
 
@@ -42,7 +42,7 @@ correspond à "rien du tout"), et elle compte le nombre de fois que l'on travers
 par un `sortir de la boucle`. Elle nous permet donc de supprimer la variable `compteur` (et son
 incrémentation) : 
 
-![Un système de comptage](http://rmex.github.io/images/loop-3.png)
+![Un système de comptage avec loop_step](https://rmex.github.io/images/loop-3.png)
 
 La logique d'incrémentation du compteur est encodé dans la fonction `loop_step`, il ne faut donc plus s'en
 soucier ! Par contre, pour ceux qui essaient le code, vous remarquerez qu'au premier passage, `loop_step` vaut
@@ -67,7 +67,7 @@ comportement de la boucle. Ici, la commande `loop_times(N)` va permettre de dire
 
 De ce fait, plus besoin d'écrire nos conditions de sorties. Essayons de voir ce que cela donne : 
 
-![Un système de comptage](http://rmex.github.io/images/loop-4.png)
+![Un système de comptage avec loop_times et loop_step](https://rmex.github.io/images/loop-4.png)
 
 Cette fois-ci, on n'a plus du tout de conditions dans notre boucle. Par contre, rien ne vous empêche de tout
 de même sortir de la boucle. Sachez juste que quand vous "reviendrez" dans la boucle, elle repartira de zéro.
