@@ -71,3 +71,31 @@ De ce fait, plus besoin d'écrire nos conditions de sorties. Essayons de voir ce
 
 Cette fois-ci, on n'a plus du tout de conditions dans notre boucle. Par contre, rien ne vous empêche de tout
 de même sortir de la boucle. Sachez juste que quand vous "reviendrez" dans la boucle, elle repartira de zéro.
+
+### Après `loop_step`, `loop_state` !
+
+Comme je vous l'ai dit, `loop_step` donne le nombre de passage dans une boucle. Cependant, parfois, on voudrait
+ne pas faire "que" des boucles qui vont de `0` à `x`. Parfois, on voudrait parcourir d'autres valeurs. Dans 
+nos exemples précédents, nous ajoutions `1` à `loop_step` pour mimer le comportement de notre système en 
+"event-making pur`. Voyons de quelle manière il serait possible de dire à la boucle : 
+
+> J'aimerais que tu boucles de `x` à `y`.
+
+Pour cela, nous allons utiliser un autre décorateur de boucle. Comme pour `loop_times`, il doit impérativement
+se trouver au dessus de la boucle qu'il va décorer. Je vous présenter `loop_range(a, b)`. Ce décorateur va 
+aller de `a` à `b` (où `a` et `b` sont inclus). Donc dans notre cas, nous pourrions faire `loop_range(1, V[1])`
+au dessus de notre boucle. 
+
+Mais la subtilité ne s'arrête pas là. Comme je vous l'ai dit, `loop_step` compte le nombre de fois que l'on
+est passé dans la boucle. Donc peu importe que l'on demande à notre boucle d'aller de `1` à `x+1` ou de 
+`0` à `x`, notre `loop_step` aura toujours la même valeur ! 
+
+Heureusement, la commande `loop_state` arrive à la rescousse ! Elle ressemble beaucoup à `loop_step` si ce
+n'est que c'est le décorateur qui va définir quelle valeur elle doit avoir. Dans le cas où l'on a pas de 
+décorateur ou qu'on utilise `loop_times`, `loop_step` et `loop_state` ont la même valeur. Si par contre 
+nous utilisons `loop_state` avec `loop_range(12, 22)`, a la première étape, `loop_state` vaudra `12`, ensuite
+`13`, ensuite `14` ... pour finir à `22` !
+
+Sans plus attendre, réécrivons notre système avec `loop_range` ! 
+
+![Un système de comptage avec loop_range et loop_state](https://rmex.github.io/images/loop-5.png)
