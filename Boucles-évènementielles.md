@@ -29,3 +29,26 @@ Dans le cas des compteurs, il faut d'abord avoir **une variable** qui représent
 ensuite **une autre variable** qui représente **l'état courant** (on appelle souvent ça un *itérateur*). 
 Ensuite, dans la boucle on défini une **condition de sortie** pour définir quand le système à fini de compter. Ensuite on a le corps du système, **l'action qui doit être répétée**. Et après notre boucle, 
 la **phase de conclusion**.
+
+Tout ce code nécéssaire pour construire *un simple compteur* s'appelle, dans le jargon des programmeurs, du 
+*boilerplate*. Quand on veut construire des systèmes ambitieux, ces petits détails récurents peuvent parfois
+ralentir l'ambition. C'est pour cela que RME introduit des commandes pour enrichir les boucles !
+
+### Un compteur implicite derrière chaque boucles
+
+La première commande que nous allons observer est `loop_step`. Cette petite commande, qui ne prend pas
+d'arguments *doit impérativement s'utiliser dans une boucle* (sinon elle renverra `nil`, ce qui 
+correspond à "rien du tout"), et elle compte le nombre de fois que l'on traverse une boucle sans passer
+par un `sortir de la boucle`. Elle nous permet donc de supprimer la variable `compteur` (et son
+incrémentation) : 
+
+![Un système de comptage](http://rmex.github.io/images/loop-3.png)
+
+La logique d'incrémentation du compteur est encodé dans la fonction `loop_step`, il ne faut donc plus s'en
+soucier ! Par contre, pour ceux qui essaient le code, vous remarquerez qu'au premier passage, `loop_step` vaut
+`0`. C'est parce que la commande compte le nombre de fois que l'on a "traversé" la boucle.
+
+> Il est bien sûr possible d'imbriquer des boucles, la commande restera cohérente (et si ce n'est pas le cas, 
+> c'est un bug, et il en faut pas hésiter [à nous le communiquer](https://github.com/RMEx/RME/issues/new/choose)
+> pour que nous puissions le corriger !
+
