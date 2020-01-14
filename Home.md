@@ -1,6 +1,6 @@
 # RPG Maker Extender
 
-> *RME* est *script* pour RPGMaker VXAce. Il ajoute près de 1000 commandes complémentaires
+> *RME* est un *script* pour RPGMaker VXAce. Il ajoute près de 1000 commandes complémentaires
 > utilisables dans les évènements pour faciliter le développement de jeux originaux.
 
 Bienvenue sur le Wiki de RME. Sur cette page, vous trouverez toutes les informations relatives 
