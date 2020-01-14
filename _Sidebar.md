@@ -1,7 +1,7 @@
 # RPG Maker Extender
 
 * [Home](Home)
-* [FAQ](faq)
+* [FAQ](https://github.com/RMEx/RME/wiki/Foire-aux-questions)
 * [Contribuer au projet](Contribuer-au-projet)
 
 ## [Documentation](http://rmex.github.io/RMEDoc/)  
