@@ -22,6 +22,6 @@ Vous pouvez évidemment corriger des bogues, en soumettant des "pull requests". 
 *   Toute commande ajoutée doit être documentée
 *   Si une fonctionnalité expérimentale est ajoutée, elle doit l'être dans le fichier Incubator.rb
 
-Consulter également : [Wiki:Index:Pour les scripteurs](https://github.com/RMEx/RME/wiki#pour-les-scripteurs)
+Consulter également : [Wiki:Index:Pour les scripteurs](https://github.com/RMEx/RME/blob/master/src/README.md)
 
 > Ce fichier sera complété.
