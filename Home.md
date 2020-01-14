@@ -17,4 +17,5 @@ toutes sortes de cas d'usages, en voici une liste non-exhaustive :
 
 ## Accès rapide
 - [Comment installer et mettre à jour RME](https://github.com/RMEx/RME/wiki/Installation)
+- [Foire aux questions](Foire-aux-questions)
 - [Liste des commandes](https://rmex.github.io/RMEDoc/)
