@@ -45,14 +45,15 @@
 
 ---  
 
-**Exemples d'utilisation de RME**
+**Tutoriels**
 
 * [Créer des jauges simples](Créer-des-jauges-simples)
-* [Créer des jauges en combat](Créer-des-jauges-en-combat)
 * [Créer un QuickTime Event facilement](Création-d'un-QTE)
+* [Un système d'infiltration](Un-syst%C3%A8me-d'infiltration)
 * [Un mini système multi-agent](Un-mini-système-multi-agents)
 * [Un système de saisie de nom custom](Système-de-saisie-de-nom-personnalisée)
 * [Le passeur d'écran titre](Le-Passeur-d'écran-titre)
+* [Créer des jauges en combat](Créer-des-jauges-en-combat)
 
 ---  
 
